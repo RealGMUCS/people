@@ -3,11 +3,11 @@
     "check": {
         "faculty": {
             "size": 10,
-            "next": "duminda-wijesekera"
+            "next": "ghada-abdelmoumin"
         },
         "students": {
             "size": 20,
-            "next": "andre-abadie"
+            "next": "aohan-zhao"
         }
     },
     "honors": {
