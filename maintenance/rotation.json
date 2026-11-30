@@ -13,14 +13,14 @@
     "honors": {
         "faculty": {
             "size": 15,
-            "next": "heidi-reichert",
+            "next": "lannan-lisa-luo",
             "wrap": false
         }
     },
     "discover": {
         "advisors": {
             "size": 6,
-            "next": "constantinos-kolias"
+            "next": "daniel-barbara"
         }
     },
     "former": {
@@ -36,7 +36,8 @@
             "Jonathan Warrell": "Announced CS hire ('arriving Spring 2022', one Nov 2021 listing) who never took up the appointment; his homepage omits GMU. (2026-10-30)",
             "Cem Evrendilek": "Effectively visiting: Izmir University of Economics faculty since 2007, taught at GMU in Spring 2024 only. (2026-10-30)",
             "Massimiliano Albanese": "GMU faculty outside CS (Information Sciences and Technology / CSIS); co-advised a CS PhD. (2026-10-30)",
-            "James Jones": "GMU faculty outside CS (digital forensics / cyber security); advised a CS PhD. (2026-10-30)"
+            "James Jones": "GMU faculty outside CS (digital forensics / cyber security); advised a CS PhD. (2026-10-30)",
+            "James H. Jones": "Spelling variant of James Jones (above): GMU faculty outside CS (digital forensics / cyber security); advised CS PhDs (Ahmed Abdullah Bahjat). (2026-11-29)"
         }
     }
 }
