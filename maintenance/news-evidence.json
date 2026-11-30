@@ -18,7 +18,7 @@
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
             "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant.",
-            "lastTried": "2026-11-20"
+            "lastTried": "2026-11-23"
         },
         {
             "title": "Gheorghe Tecuci: Volgenau School of Engineering Outstanding Research Faculty Award (2005)",
@@ -46,6 +46,15 @@
             "sourceUrl": "https://erionplaku.github.io/",
             "reason": "Per-year best-paper award; his employer in 2017 not confirmed as GMU, so it may predate his Mason appointment. Hold.",
             "lastTried": "2026-11-16"
+        },
+        {
+            "title": "Huzefa Rangwala: Lawrence Cranberry Faculty Fellow (2019-2024), Smithsonian Institution Fellow (2021), Outstanding Researcher Award (2018)",
+            "people": [
+                "Huzefa Rangwala"
+            ],
+            "sourceUrl": "https://rangwala.github.io/",
+            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source.",
+            "lastTried": "2026-11-23"
         },
         {
             "title": "Ziwei Zhu: WSDM 2027 paper (Interpretable Classification via a Rule Network with Selective Logical Operators)",
