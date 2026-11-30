@@ -8,8 +8,8 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated.",
-            "lastTried": "2026-11-20"
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her.",
+            "lastTried": "2026-11-30"
         },
         {
             "title": "NSF funds Kai Zeng’s secure ISAC work (resource grid obfuscation)",
@@ -17,8 +17,8 @@
                 "Kai Zeng"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
-            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant.",
-            "lastTried": "2026-11-20"
+            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-11-30: NSF Award API search by PI at George Mason since 2026-06-01 again found nothing; the entry is exactly $25,000 (not over the news threshold).",
+            "lastTried": "2026-11-30"
         },
         {
             "title": "Gheorghe Tecuci: Volgenau School of Engineering Outstanding Research Faculty Award (2005)",
@@ -26,8 +26,8 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards).",
-            "lastTried": "2026-11-20"
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-30: page still returns 403.",
+            "lastTried": "2026-11-30"
         },
         {
             "title": "Porfirio: HRI 2026 Student Design Competition Honorable Mention (Nose Knows)",
@@ -35,17 +35,17 @@
                 "David Porfirio"
             ],
             "sourceUrl": "https://ari-lab-gmu.github.io/",
-            "reason": "CV lists it as an honorable mention; the lab page credits HFAC students (Tiger, Kannan, Henley, Williamson) and Porfirio's role is unclear (CV marks him 'faculty mentor' in the honors list). Hold until the student names are confirmed on students.json or the HRI award list.",
-            "lastTried": "2026-11-16"
+            "reason": "CV lists it as an honorable mention; the lab page credits HFAC students (Tiger, Kannan, Henley, Williamson) and Porfirio's role is unclear (CV marks him 'faculty mentor' in the honors list). Hold until the student names are confirmed on students.json or the HRI award list. 2026-11-30: HRI 2026 pages did not list the honorable mention; the four HFAC students are not on students.json.",
+            "lastTried": "2026-11-30"
         },
         {
-            "title": "Plaku: ICAPS 2017 Best Robotics Paper (Le and Plaku)",
+            "title": "Lishan Yang: ICSE 2027 paper “Naturally Resilient Code” (with Bohan Zhang, Guanpeng Li)",
             "people": [
-                "Erion Plaku"
+                "Lishan Yang"
             ],
-            "sourceUrl": "https://erionplaku.github.io/",
-            "reason": "Per-year best-paper award; his employer in 2017 not confirmed as GMU, so it may predate his Mason appointment. Hold.",
-            "lastTried": "2026-11-16"
+            "sourceUrl": "https://lishanyang.github.io/",
+            "reason": "Homepage lists it as ICSE 2027 (5.0% acceptance); the ICSE 2027 research-track page did not list it on 2026-11-30 and the track/cycle is unconfirmed. Hold until the conference program or DOI confirms a research-track paper.",
+            "lastTried": "2026-11-30"
         }
     ],
     "discrepancies": [
@@ -99,6 +99,24 @@
                 "Amarda Shehu"
             ],
             "reason": "2026-11-16 feeds: Han's 4-page CSCW paper (companion) and Shehu's 6-page KDD paper (perspective/short) are not full main-track papers."
+        },
+        {
+            "people": [
+                "Erion Plaku"
+            ],
+            "reason": "2026-11-30: ICAPS 2017 Best Robotics Paper predates his Mason appointment (Year started at GMU 2020; his homepage says he held tenured appointments at Mason and the Catholic University of America, where he was in 2017). Per-year best paper, not a Mason honor; dropped."
+        },
+        {
+            "people": [
+                "Xuesu Xiao"
+            ],
+            "reason": "2026-11-30: lab homepage (11/28/2026) says postdoc Francesco Cancelliere is leaving for a future job at Field AI; a planned job is not a started job and Cancelliere is not on the roster (playbook §3). Not a story."
+        },
+        {
+            "people": [
+                "Ziyu Yao"
+            ],
+            "reason": "2026-11-30: EMNLP 2026 Findings paper (Khan et al., arXiv 2606.24026) is Findings, not main track; not news on its own. The main-track paper has a story."
         }
     ],
     "historicalCoverage": "Coverage is uneven because some faculty maintain deep news archives and others publish little news or have inaccessible/dead pages. Empty searches are not evidence that a person has no achievements.",
