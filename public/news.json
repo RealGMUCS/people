@@ -6034,5 +6034,66 @@
         "sourceUrl": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=9409697",
         "lastModified": "2026-11-05",
         "lastVerified": "2026-11-05"
+    },
+    {
+        "id": "yao-yan-emnlp-2026-code-safety",
+        "title": "Yao and Hao Yan's code-safety steering paper accepted to EMNLP 2026 main conference",
+        "summary": "Hao Yan and Ziyu Yao introduce DuoSteer, which localizes attention heads tied to code safety in LLMs and steers them to reduce vulnerable code generation, in an EMNLP 2026 main-conference paper.",
+        "date": "2026-08",
+        "category": "paper",
+        "people": [
+            "Ziyu Yao",
+            "Hao Yan"
+        ],
+        "tags": [
+            "EMNLP",
+            "Mechanistic interpretability",
+            "Code generation",
+            "AI safety"
+        ],
+        "sourceName": "ACL Anthology",
+        "sourceUrl": "https://aclanthology.org/2026.emnlp-main.923/",
+        "lastModified": "2026-11-30",
+        "lastVerified": "2026-11-30"
+    },
+    {
+        "id": "luke-aiide-2026-dota-draft",
+        "title": "Luke's Dota 2 draft-strategy paper appears at AIIDE 2026",
+        "summary": "Sean Luke and Dengfangzhou Cheng present a unified pipeline for learning Dota 2 draft strategies in the full technical track of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment.",
+        "date": "2026-11",
+        "category": "paper",
+        "people": [
+            "Sean Luke",
+            "Dengfangzhou Cheng"
+        ],
+        "tags": [
+            "AIIDE",
+            "Games AI",
+            "Reinforcement learning"
+        ],
+        "sourceName": "AAAI Press (AIIDE 2026 proceedings)",
+        "sourceUrl": "https://doi.org/10.1609/aiide.v22i1.43563",
+        "lastModified": "2026-11-30",
+        "lastVerified": "2026-11-30"
+    },
+    {
+        "id": "yang-fang-amazon-trainium-2026",
+        "title": "Lishan Yang is co-PI on an Amazon Research Award (Build on Trainium)",
+        "summary": "Lishan Yang, with lead PI Bo Fang of the University of Texas at Arlington, is co-PI on an Amazon Research Award (Build on Trainium, Spring 2026) for STRATA, a project on roll-forward recovery with hierarchical checkpoint/restart for Trainium post-training; her CV lists the project total as $200,000 in AWS credits.",
+        "date": "2026",
+        "category": "grant",
+        "people": [
+            "Lishan Yang",
+            "Bo Fang"
+        ],
+        "tags": [
+            "Amazon Research Award",
+            "AWS Trainium",
+            "Resilience"
+        ],
+        "sourceName": "Lishan Yang’s CV",
+        "sourceUrl": "https://lishanyang.github.io/CV_LishanYang.pdf",
+        "lastModified": "2026-11-30",
+        "lastVerified": "2026-11-30"
     }
 ]
