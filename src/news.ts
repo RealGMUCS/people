@@ -78,7 +78,7 @@ async function fetchJson(path: string): Promise<unknown> {
 }
 async function init() {
     const [raw, faculty, students] = await Promise.all([fetchJson('news.json'), fetchJson('faculty.json'), fetchJson('students.json')]);
-    const names = (rows: unknown) => (rows as Record<string, string>[]).map(row => `${row['First Name']} ${row['Last Name']}`.trim());
+    const names = (rows: unknown) => (rows as Record<string, string>[]).map(row => `${row['First Name'] || ''} ${row['Last Name'] || ''}`.trim()).filter(Boolean);
     const errors = validateNews(raw, new Set(names(faculty)));
     if (errors.length) throw new Error(errors.join('\n'));
     items = raw as NewsItem[];

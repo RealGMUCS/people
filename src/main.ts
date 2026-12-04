@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { loadFaculty } from './data';
-import { esc, resolvePictureUrl, renderAchievementGroups, setupAchievementsToggle, createSearchController, setupSearchHelp, sample, renderSearchExamples, setupSearchExamplesClick, showCommandOutput, hideCommandOutput, createSharedCommandHandler, finishPageSetup, renderProfileIcons, renderEmailBadge, activateEmailBadges, annotateOptionCounts, isGmuInstitution, gmuYears } from './common';
+import { loadFaculty, personPath } from './data';
+import { esc, resolvePictureUrl, renderAchievementGroups, setupAchievementsToggle, createSearchController, setupSearchHelp, sample, renderSearchExamples, setupSearchExamplesClick, showCommandOutput, hideCommandOutput, createSharedCommandHandler, finishPageSetup, renderProfileIcons, renderEmailBadge, activateEmailBadges, annotateOptionCounts, isGmuInstitution, gmuYears, setSelectValue } from './common';
 import './style.css';
 
 let allFaculty = [];
@@ -306,13 +306,13 @@ function getFiltered() {
         list = interestIndex.get(activeInterest) || [];
     }
 
-    // Dropdown filters. Former faculty stay out of the default listing; a search (so advisor and
-    // award links resolve) or the Former option brings them in.
-    const includeFormer = rankFilter === 'Former' || Boolean(query);
+    // Dropdown filters. Former faculty stay out of the default listing; a search (so advisor,
+    // award, and now: links resolve) or the Former option brings them in.
+    const kw = search.effectiveSearch();
+    const includeFormer = rankFilter === 'Former' || Boolean(query) || Boolean(kw);
     list = list.filter(f => (includeFormer || !f.former) && rankMatches(f, rankFilter) && typeMatches(f, typeFilter));
 
     // Search query or keyword filter
-    const kw = search.effectiveSearch();
     if (kw) {
         if (kw.query) {
             list = list.filter(f => String(kw.getField(f) || '').toLowerCase().includes(kw.query));
@@ -387,9 +387,9 @@ function restoreFromUrl() {
     // Missing params reset to defaults, so Back/Forward fully restores an earlier entry.
     currentView = params.get('view') === 'awards' ? 'awards' : 'directory';
     search.setSearchValue(params.get('q') ?? '');
-    document.getElementById('rank-filter').value = params.get('rank') ?? 'all';
-    document.getElementById('type-filter').value = params.get('type') ?? 'all';
-    if (document.getElementById('sort-order')) document.getElementById('sort-order').value = params.get('sort') ?? 'name-asc';
+    setSelectValue(document.getElementById('rank-filter'), params.get('rank'), 'all');
+    setSelectValue(document.getElementById('type-filter'), params.get('type'), 'all');
+    setSelectValue(document.getElementById('sort-order'), params.get('sort'), 'name-asc');
     activeInterest = params.get('interest');
     document.getElementById('active-filter').style.display = activeInterest ? 'flex' : 'none';
     if (activeInterest) document.getElementById('active-filter-text').textContent = `Research: ${activeInterest}`;
@@ -513,13 +513,17 @@ function renderCard(f) {
     const picture = resolvePictureUrl(f.picture) || defaultPortrait;
     const profileIcons = renderProfileIcons(fullName, { website: f.website, labWebsite: f.labWebsite, scholar: f.scholar, linkedin: f.linkedin });
 
+    const updatedHtml = f.lastModified
+        ? `<time class="entry-updated" datetime="${esc(f.lastModified)}" title="Record last modified ${esc(f.lastModified)}">Updated ${esc(f.lastModified)}</time>`
+        : '';
+
     return `
     <div class="entry entry-with-portrait">
-      <img class="entry-portrait" src="${picture}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.src='${defaultPortrait}'">
+      <img class="entry-portrait" src="${picture}" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${defaultPortrait}'">
       <div class="entry-content">
         <div class="entry-name-row">
-          <a class="entry-name" href="${import.meta.env.BASE_URL}people/${f.slug}.html">${esc(fullName)}</a>${profileIcons}
-          <time class="entry-updated" datetime="${esc(f.lastModified || '')}" title="Record last modified ${esc(f.lastModified || '')}">Updated ${esc(f.lastModified || '')}</time>
+          <a class="entry-name" href="${esc(personPath(f.slug))}">${esc(fullName)}</a>${profileIcons}
+          ${updatedHtml}
         </div>
         ${metaParts.length ? `<div class="entry-meta">${metaParts.join(' · ')}</div>` : ''}
         ${nowLine}

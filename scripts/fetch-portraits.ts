@@ -45,23 +45,38 @@ function guessExtension(url: string): string {
 // won't trust by default; retry over a connection that skips verification
 // rather than failing outright, mirroring what a browser+"proceed anyway" or
 // `curl -k` would do for these known-internal academic hosts.
-function insecureDownload(url: string): Promise<Buffer> {
+function insecureDownload(url: string, redirects = 0): Promise<Buffer> {
+  if (redirects > 5) return Promise.reject(new Error('Too many redirects'));
   return new Promise((resolvePromise, reject) => {
     const mod = url.startsWith('https') ? https : http;
-    mod.get(url, {
+    const req = mod.get(url, {
       rejectUnauthorized: false,
+      timeout: 20_000,
       headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GMUCSDirectoryBot/1.0)' },
     }, res => {
       if (res.statusCode && res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
-        insecureDownload(new URL(res.headers.location, url).toString()).then(resolvePromise, reject);
+        res.resume();
+        let next: URL;
+        try { next = new URL(res.headers.location, url); } catch (e) { reject(e); return; }
+        if (next.protocol !== 'https:' && next.protocol !== 'http:') {
+          reject(new Error(`Unsupported redirect protocol ${next.protocol}`));
+          return;
+        }
+        insecureDownload(next.href, redirects + 1).then(resolvePromise, reject);
         return;
       }
-      if (!res.statusCode || res.statusCode >= 400) { reject(new Error(`HTTP ${res.statusCode}`)); return; }
+      if (!res.statusCode || res.statusCode >= 400) {
+        res.resume();
+        reject(new Error(`HTTP ${res.statusCode}`));
+        return;
+      }
       const chunks: Buffer[] = [];
       res.on('data', chunk => chunks.push(chunk));
       res.on('end', () => resolvePromise(Buffer.concat(chunks)));
       res.on('error', reject);
-    }).on('error', reject);
+    });
+    req.on('timeout', () => { req.destroy(new Error('Request timed out')); });
+    req.on('error', reject);
   });
 }
 
@@ -69,8 +84,14 @@ async function downloadToFile(url: string, destPath: string): Promise<void> {
   const resolved = preferOriginalAsset(url);
   let buf: Buffer;
   try {
-    const res = await fetch(resolved, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GMUCSDirectoryBot/1.0)' } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const res = await fetch(resolved, {
+      signal: AbortSignal.timeout(20_000),
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GMUCSDirectoryBot/1.0)' },
+    });
+    if (!res.ok) {
+      await res.body?.cancel().catch(() => {});
+      throw new Error(`HTTP ${res.status}`);
+    }
     buf = Buffer.from(await res.arrayBuffer());
   } catch (err) {
     const cause = err instanceof Error && err.cause instanceof Error ? err.cause.message : '';
@@ -91,11 +112,11 @@ function convertToWebp(sourcePath: string, destPath: string): void {
     // asset paths serve AVIF even at what looks like the "original" file path
     // — decode with ffmpeg to an intermediate PNG first, then convert as usual.
     const pngPath = `${sourcePath}.decoded.png`;
-    execFileSync('ffmpeg', ['-y', '-i', sourcePath, '-frames:v', '1', pngPath], { stdio: 'pipe' });
     try {
+      execFileSync('ffmpeg', ['-y', '-i', sourcePath, '-frames:v', '1', pngPath], { stdio: 'pipe' });
       execFileSync('magick', [pngPath, '-auto-orient', '-strip', '-resize', '1200x1200>', '-quality', '86', destPath], { stdio: 'pipe' });
     } finally {
-      unlinkSync(pngPath);
+      if (existsSync(pngPath)) unlinkSync(pngPath);
     }
   }
 }

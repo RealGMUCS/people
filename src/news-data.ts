@@ -43,13 +43,14 @@ export function validNewsDate(value: string): boolean {
     const date = new Date(`${full}T00:00:00Z`);
     return !Number.isNaN(date.valueOf()) && date.toISOString().slice(0, 10) === full;
 }
+const NEWS_MONTH_FORMAT = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+const NEWS_DAY_FORMAT = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
 export function formatNewsDate(value: string): string {
     if (!validNewsDate(value)) return '';
     if (value.length === 4) return value;
-    return new Intl.DateTimeFormat('en-US', {
-        month: 'short', year: 'numeric', timeZone: 'UTC',
-        ...(value.length === 10 ? { day: 'numeric' as const } : {}),
-    }).format(new Date(`${value.length === 7 ? `${value}-01` : value}T00:00:00Z`));
+    const date = new Date(`${value.length === 7 ? `${value}-01` : value}T00:00:00Z`);
+    return (value.length === 10 ? NEWS_DAY_FORMAT : NEWS_MONTH_FORMAT).format(date);
 }
 export function newsField(item: NewsItem, key: string): string {
     switch (key) {
@@ -65,7 +66,8 @@ export function newsField(item: NewsItem, key: string): string {
 export function csNewsFacultyNames(rows: Record<string, string>[]): Set<string> {
     return new Set(rows
         .filter(row => !['Affiliate', 'Staff'].includes(row['Tenure-Track/Teaching/Staff'] || ''))
-        .map(row => `${row['First Name']} ${row['Last Name']}`.trim()));
+        .map(row => `${row['First Name'] || ''} ${row['Last Name'] || ''}`.trim())
+        .filter(Boolean));
 }
 export function filterNews(items: NewsItem[], options: { query?: string; scope?: string; category?: string; year?: string; sort?: string; facultyNames?: ReadonlySet<string> }): NewsItem[] {
     const query = normalizeText((options.query || '').trim().replace(/^#/, ''));
