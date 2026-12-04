@@ -8,8 +8,8 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her.",
-            "lastTried": "2026-11-27"
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi.",
+            "lastTried": "2026-12-04"
         },
         {
             "title": "NSF funds Kai Zeng’s secure ISAC work (resource grid obfuscation)",
@@ -17,8 +17,8 @@
                 "Kai Zeng"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
-            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant.",
-            "lastTried": "2026-11-23"
+            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry.",
+            "lastTried": "2026-12-04"
         },
         {
             "title": "Gheorghe Tecuci: Volgenau School of Engineering Outstanding Research Faculty Award (2005)",
@@ -26,26 +26,8 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it.",
-            "lastTried": "2026-11-27"
-        },
-        {
-            "title": "Porfirio: HRI 2026 Student Design Competition Honorable Mention (Nose Knows)",
-            "people": [
-                "David Porfirio"
-            ],
-            "sourceUrl": "https://ari-lab-gmu.github.io/",
-            "reason": "CV lists it as an honorable mention; the lab page credits HFAC students (Tiger, Kannan, Henley, Williamson) and Porfirio's role is unclear (CV marks him 'faculty mentor' in the honors list). Hold until the student names are confirmed on students.json or the HRI award list.",
-            "lastTried": "2026-11-16"
-        },
-        {
-            "title": "Plaku: ICAPS 2017 Best Robotics Paper (Le and Plaku)",
-            "people": [
-                "Erion Plaku"
-            ],
-            "sourceUrl": "https://erionplaku.github.io/",
-            "reason": "Per-year best-paper award; his employer in 2017 not confirmed as GMU, so it may predate his Mason appointment. Hold.",
-            "lastTried": "2026-11-16"
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read.",
+            "lastTried": "2026-12-04"
         },
         {
             "title": "Huzefa Rangwala: Lawrence Cranberry Faculty Fellow (2019-2024), Smithsonian Institution Fellow (2021), Outstanding Researcher Award (2018)",
@@ -53,8 +35,8 @@
                 "Huzefa Rangwala"
             ],
             "sourceUrl": "https://rangwala.github.io/",
-            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source.",
-            "lastTried": "2026-11-23"
+            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source. 2026-12-04: retried (web search); a search found no GMU or Smithsonian page for the fellowships; the Scholar profile spells it 'Lawrence Cranberg' (not 'Cranberry'); still self-reported only.",
+            "lastTried": "2026-12-04"
         },
         {
             "title": "Ziwei Zhu: WSDM 2027 paper (Interpretable Classification via a Rule Network with Selective Logical Operators)",
@@ -73,6 +55,33 @@
             "sourceUrl": "https://csis.gmu.edu/ksun/",
             "reason": "Sun's homepage claims it; the NDSS paper page (ndss-symposium.org) shows no award mention (2026-11-27). Hold until the NDSS award list confirms it.",
             "lastTried": "2026-11-27"
+        },
+        {
+            "title": "Missy Cummings: AIAA Fellow (2016)",
+            "people": [
+                "Missy Cummings"
+            ],
+            "sourceUrl": "https://www.gmu.edu/profiles/cummings",
+            "reason": "The official GMU profile says she is an AIAA Fellow without a year; a search result attributes 2016 to the AIAA Fellow roster, but aiaa.org returned 403 and the roster PDF has no text layer. No awards.json category fits (ACM and IEEE Fellows only). Hold until the year is read at AIAA.",
+            "lastTried": "2026-12-04"
+        },
+        {
+            "title": "Özlem Uzuner: Fellow, American College of Medical Informatics (2018)",
+            "people": [
+                "Özlem Uzuner"
+            ],
+            "sourceUrl": "https://amia.org/membership/ozlem-uzuner-phd",
+            "reason": "A search result attributes ACMI fellowship, elected 2018, to her AMIA profile; amia.org returned 403 and her GMU profile lists no honors. Hold until the AMIA or ACMI roster is read (Other Lifetime Achievement Awards).",
+            "lastTried": "2026-12-04"
+        },
+        {
+            "title": "Peter Denning (former): ACM Fellow, ACM Distinguished Service Award (1989), SIGCSE Outstanding Educator (1999), 2002 GMU SITE Best Teacher and Teaching Excellence Awards",
+            "people": [
+                "Peter Denning"
+            ],
+            "sourceUrl": "https://nps.edu/faculty-profiles/-/cv/pjd",
+            "reason": "Only search snippets of his NPS CV were available (the CV text did not load) and the ACM Fellow year conflicts (1993 on the NPS CV, 1994 in the ACM database; awards.acm.org returned 403). Only awards won during his GMU years (1991-2002), such as the two 2002 Mason awards, would qualify. Hold until the NPS CV or ACM page can be read.",
+            "lastTried": "2026-12-04"
         }
     ],
     "discrepancies": [
@@ -85,7 +94,7 @@
         {
             "person": "Mingrui Liu",
             "topic": "Cisco award year",
-            "note": "Faculty archive lists 2023 while the departmental honors page lists 2024. News retains the direct faculty archive year; the discrepancy remains recorded.",
+            "note": "Faculty archive lists 2023 while the departmental honors page lists 2024. News retains the direct faculty archive year; the discrepancy remains recorded. 2026-12-04: his awards page lists 2023 again; the awards.json Cisco row stays 2024 pending the Cisco source.",
             "sourceUrl": "https://mingrliu.github.io/news.html"
         }
     ],
@@ -126,6 +135,12 @@
                 "Amarda Shehu"
             ],
             "reason": "2026-11-16 feeds: Han's 4-page CSCW paper (companion) and Shehu's 6-page KDD paper (perspective/short) are not full main-track papers."
+        },
+        {
+            "people": [
+                "Erion Plaku"
+            ],
+            "reason": "2026-12-04: ICAPS 2017 Best Robotics Track Paper (Le and Plaku) is confirmed on https://icaps17.icaps-conference.org/awards.html, but the roster has Plaku at GMU 2020-2023, so the award predates his Mason appointment."
         }
     ],
     "historicalCoverage": "Coverage is uneven because some faculty maintain deep news archives and others publish little news or have inaccessible/dead pages. Empty searches are not evidence that a person has no achievements.",
@@ -155,6 +170,12 @@
             "resolved": "2026-11-16",
             "outcome": "news: stein-4va-digital-twin-construction-2025, maddox-4va-accountable-genai-writing-2025, gopalkrishna-4va-cs108-redesign-2025 (plus zhu-4va-fair-decision-systems-2025)",
             "evidence": "George Mason news release dated October 9, 2025: https://content.gmu.edu/news/2025-10/george-mason-faculty-awarded-14-grants-4-va"
+        },
+        {
+            "title": "Porfirio: HRI 2026 Student Design Competition Honorable Mention (Nose Knows)",
+            "resolved": "2026-12-04",
+            "outcome": "news: porfirio-nose-knows-hri-2026-honorable-mention",
+            "evidence": "HRI 2026 awards page lists David Porfirio among the authors of the Nose Knows honourable mention: https://humanrobotinteraction.org/2026/award-nominees/"
         }
     ]
 }

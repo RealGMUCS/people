@@ -1,8 +1,8 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-12-04",
     "summary": {
-        "stories": 317,
+        "stories": 320,
         "earliestYear": "1994",
         "latestYear": "2026",
         "facultyWithStories": 70,
@@ -1522,22 +1522,160 @@
             "checked": "2026-11-27",
             "status": "checked",
             "note": "Baseline/deep re-read: static lab page last updated 2008, no news."
+        },
+        {
+            "url": "https://csis.gmu.edu/ksun",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: Shiyu Sun PhD defense and EHP placement (story added); TPC invitations are service, not news; ATC 2026 and SecureComm best paper already covered."
+        },
+        {
+            "url": "https://mingrliu.github.io/awards.html",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: Amazon Research Award 2026 line (story and awards row added). Awards page re-read: KAUST Rising Star, AAAI New Faculty Highlights, ORIEI Award added to awards.json; NAIRR, Stearns Thank-A-Teacher, and per-paper spotlights skipped; Cisco shown as 2023 here vs 2024 in awards.json."
+        },
+        {
+            "url": "https://lishanyang.github.io",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: new lines are SIGMETRICS 2027 TeaPACS workshop organizing and venue list; service, not news."
+        },
+        {
+            "url": "https://roars.dev",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: new line adds a honorary lab member; no news."
+        },
+        {
+            "url": "https://schar.gmu.edu/profiles/tmonroew",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: new line 'Career Launchpad' is a page label; no news."
+        },
+        {
+            "url": "https://tvn.roars.dev/cv/cv.pdf",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: new CV lines are reference and publication entries (NSF awards, VNN-COMP, Amazon items) already covered; no news."
+        },
+        {
+            "url": "https://cs.gmu.edu/news",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: new items are university-wide and non-CS; no CS faculty story."
+        },
+        {
+            "url": "https://cec.gmu.edu/news",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: items are a traffic-engineering student prize, a parking app, and a student cyber team; no roster-faculty story."
+        },
+        {
+            "url": "https://www.gmu.edu/news/all",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Watch: no CS faculty story."
+        },
+        {
+            "url": "https://andrianmarcus.net",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-04: only new item is an FSE 2026 New Faculty Symposium talk (invited talk, not news); awards already covered."
+        },
+        {
+            "url": "https://antonisa.github.io",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-04: news page last updated Nov 2025; CAREER and CIRC already covered."
+        },
+        {
+            "url": "https://ari-lab-gmu.github.io",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-04: HRI honorable mention (story added from the HRI awards page, resolving a held candidate); other items already covered."
+        },
+        {
+            "url": "https://ateniese.github.io",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-04: no new items; honors listed on the page are already in awards.json."
+        },
+        {
+            "url": "https://cnslab.cs.gmu.edu",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-04: news page stops in 2019; no new items."
+        },
+        {
+            "url": "https://cs.gmu.edu/people/faculty/awards-and-honors",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: compared every listed honor with awards.json; nothing missing."
+        },
+        {
+            "url": "https://phpathak.com",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: homepage, group page, and CV read; MobiSys 2022 best paper added to awards.json; CCI/IDIA fellowships and per-paper DSAA/INC best papers skipped."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~zeng/",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: homepage read; all items already covered."
+        },
+        {
+            "url": "https://www.gmu.edu/profiles/cummings",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: bio names AIAA Fellow without a year; held."
+        },
+        {
+            "url": "https://www.noramcdonald.net",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: no news or honors beyond those already covered."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~rtikekar/",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: no honors listed."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~pideng/",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: no honors listed."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~pammann/",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: emeritus page; no honors listed."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~pwang/",
+            "checked": "2026-12-04",
+            "status": "checked",
+            "note": "Backfill 2026-12-04: link page only."
         }
     ],
     "facultyWithoutSources": [
         {
             "person": "Ghada Abdelmoumin",
-            "checked": "2026-11-20",
+            "checked": "2026-12-04",
             "query": "\"Ghada Abdelmoumin\" George Mason University computer science",
             "status": "searched",
-            "note": "Re-searched 2026-11-20: only GMU profile pages; no lab or personal site."
+            "note": "Re-searched 2026-12-04: GMU profile, Scholar, LinkedIn, and course syllabi only; no lab or personal site."
         },
         {
             "person": "Archange Destiné",
-            "checked": "2026-11-20",
+            "checked": "2026-12-04",
             "query": "\"Archange Destiné\" George Mason University computer science",
             "status": "searched",
-            "note": "Searched 2026-11-20: only GMU CEC profile (adestine); no personal or lab site."
+            "note": "Searched 2026-12-04: GMU CEC profile (adestine), Scholar, LinkedIn only; no personal or lab site."
         },
         {
             "person": "Sapna Gambhir",
