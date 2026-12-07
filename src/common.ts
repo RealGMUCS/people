@@ -3,13 +3,18 @@ import * as kit from './vietprofs/search-kit.ts';
 import { setupBackToTop } from './vietprofs/back-to-top.ts';
 import { escapeHtml } from './utils.ts';
 
-export { escapeHtml as esc, formatRosterDate, gmuYears, showToast } from './utils.ts';
-export { normalizeText, parseKeywordQuery } from './vietprofs/search-kit.ts';
+export { escapeHtml as esc, gmuYears } from './utils.ts';
 
-// Only allow http(s) URLs in href/src attributes
+// Only allow valid http(s) URLs in href/src attributes
 export function safeUrl(url: unknown): string | null {
-  if (typeof url !== 'string') return null;
-  return /^https?:\/\//i.test(url) ? escapeHtml(url) : null;
+  if (typeof url !== 'string' || !url.trim()) return null;
+  const trimmed = url.trim();
+  try {
+    const parsed = new URL(trimmed);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? escapeHtml(trimmed) : null;
+  } catch {
+    return null;
+  }
 }
 
 // A person's `picture` field is either a full external URL (hotlinked, only
@@ -19,6 +24,7 @@ export function safeUrl(url: unknown): string | null {
 export function resolvePictureUrl(picture: unknown): string | null {
   if (typeof picture !== 'string' || !picture) return null;
   if (/^https?:\/\//i.test(picture)) return safeUrl(picture);
+  if (!/^portraits\/[a-z0-9._-]+$/i.test(picture)) return null;
   return escapeHtml(`${import.meta.env.BASE_URL}${picture}`);
 }
 
@@ -49,26 +55,41 @@ export function renderProfileIcons(name: string, { website, labWebsite, scholar,
 // Email addresses are shown as a canvas-rendered image (drawn client-side from
 // obfuscated parts, never present as plain text in the served HTML/JS) to deter
 // naive scraping, while staying clickable for real visitors.
+const UTF8_ENC = new TextEncoder();
+const UTF8_DEC = new TextDecoder();
+
 function obfuscate(s: string) {
-  return btoa(unescape(encodeURIComponent(s))).split('').reverse().join('');
+  let binary = '';
+  for (const byte of UTF8_ENC.encode(s)) binary += String.fromCharCode(byte);
+  return btoa(binary).split('').reverse().join('');
 }
 function deobfuscate(s: string) {
-  return decodeURIComponent(escape(atob(s.split('').reverse().join(''))));
+  try {
+    const binary = atob(s.split('').reverse().join(''));
+    const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
+    return UTF8_DEC.decode(bytes);
+  } catch {
+    return '';
+  }
 }
 
 export function renderEmailBadge(email?: string) {
   if (!email || !email.includes('@')) return '';
   const parts = email.split('@');
-  const user = parts[0] || '';
-  const domain = parts[1] || '';
+  const user = parts[0]?.trim() || '';
+  const domain = parts[1]?.trim() || '';
+  if (!user || !domain) return '';
   return `<span class="email-badge" data-u="${obfuscate(user)}" data-d="${obfuscate(domain)}" role="button" tabindex="0" title="Click to email"></span>`;
 }
 
 // Call once after any render pass that may have inserted .email-badge spans.
 export function activateEmailBadges(root: ParentNode = document) {
   root.querySelectorAll<HTMLElement>('.email-badge:not([data-ready])').forEach(badge => {
-    const address = `${deobfuscate(badge.dataset.u || '')}@${deobfuscate(badge.dataset.d || '')}`;
+    const user = deobfuscate(badge.dataset.u || '');
+    const domain = deobfuscate(badge.dataset.d || '');
     badge.dataset.ready = '1';
+    if (!user || !domain) return;
+    const address = `${user}@${domain}`;
 
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
@@ -154,23 +175,24 @@ export function splitList(v?: string): string[] {
   return v ? v.split(';').map(x => x.trim()).filter(Boolean) : [];
 }
 
+export function isPlainClick(e: MouseEvent): boolean {
+  return e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
+}
+
+export function setSelectValue(select: HTMLSelectElement | null, value: string | null, fallback = 'all') {
+  if (!select) return;
+  const candidate = value ?? fallback;
+  select.value = Array.from(select.options).some(opt => opt.value === candidate) ? candidate : fallback;
+}
+
 // Renders the "Try: ..." row of example search queries, shared by both pages.
 export function renderSearchExamples(examples: Array<{ label: string; query: string }>) {
   const container = document.getElementById('examples');
-  if (container) {
-    container.innerHTML = `
-      <span class="examples-label">Try:</span>
-      ${examples.map(ex => `<button type="button" class="example-chip" data-search-example="${escapeHtml(ex.query)}">${escapeHtml(ex.label)}</button>`).join('')}
-    `;
-    return;
-  }
-  const fixed = document.getElementById('search-example-fixed');
-  const items = document.getElementById('search-example-items');
-  if (!fixed || !items) return;
-  fixed.innerHTML = '<span class="examples-label">Try:</span>';
-  items.innerHTML = examples
-    .map(ex => `<button type="button" class="example-chip" data-search-example="${escapeHtml(ex.query)}">${escapeHtml(ex.label)}</button>`)
-    .join('');
+  if (!container) return;
+  container.innerHTML = `
+    <span class="examples-label">Try:</span>
+    ${examples.map(ex => `<button type="button" class="example-chip" data-search-example="${escapeHtml(ex.query)}">${escapeHtml(ex.label)}</button>`).join('')}
+  `;
 }
 
 // Wires clicks on any "Try:" example button to a page-supplied handler.

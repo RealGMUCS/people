@@ -8,7 +8,7 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her.",
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her.",
             "lastTried": "2026-11-30"
         },
         {
@@ -26,7 +26,7 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-30: page still returns 403.",
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-11-30: page still returns 403.",
             "lastTried": "2026-11-30"
         },
         {
@@ -37,6 +37,33 @@
             "sourceUrl": "https://ari-lab-gmu.github.io/",
             "reason": "CV lists it as an honorable mention; the lab page credits HFAC students (Tiger, Kannan, Henley, Williamson) and Porfirio's role is unclear (CV marks him 'faculty mentor' in the honors list). Hold until the student names are confirmed on students.json or the HRI award list. 2026-11-30: HRI 2026 pages did not list the honorable mention; the four HFAC students are not on students.json.",
             "lastTried": "2026-11-30"
+        },
+        {
+            "title": "Huzefa Rangwala: Lawrence Cranberry Faculty Fellow (2019-2024), Smithsonian Institution Fellow (2021), Outstanding Researcher Award (2018)",
+            "people": [
+                "Huzefa Rangwala"
+            ],
+            "sourceUrl": "https://rangwala.github.io/",
+            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source.",
+            "lastTried": "2026-11-23"
+        },
+        {
+            "title": "Ziwei Zhu: WSDM 2027 paper (Interpretable Classification via a Rule Network with Selective Logical Operators)",
+            "people": [
+                "Ziwei Zhu"
+            ],
+            "sourceUrl": "https://zziwei.github.io/",
+            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news).",
+            "lastTried": "2026-11-27"
+        },
+        {
+            "title": "Kun Sun: NDSS 2024 Distinguished Paper Award (Heimdall, with Zhisheng Yan)",
+            "people": [
+                "Kun Sun"
+            ],
+            "sourceUrl": "https://csis.gmu.edu/ksun/",
+            "reason": "Sun's homepage claims it; the NDSS paper page (ndss-symposium.org) shows no award mention (2026-11-27). Hold until the NDSS award list confirms it.",
+            "lastTried": "2026-11-27"
         },
         {
             "title": "Lishan Yang: ICSE 2027 paper “Naturally Resilient Code” (with Bohan Zhang, Guanpeng Li)",

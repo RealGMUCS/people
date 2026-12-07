@@ -46,9 +46,14 @@ const match = (full: string) => roster.get(nameKey(full));
 
 async function getJson(url: string): Promise<any> {
     for (let attempt = 0; ; attempt++) {
-        const response = await fetch(url, { headers: { 'User-Agent': 'GMU-CS-Directory news feeds' } });
-        if (response.ok) return response.json();
-        if (attempt >= 2 || ![429, 500, 502, 503, 504].includes(response.status)) throw new Error(`HTTP ${response.status} for ${url.replace(/api_key=[^&]+/, 'api_key=…')}`);
+        try {
+            const response = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'User-Agent': 'GMU-CS-Directory news feeds' } });
+            if (response.ok) return response.json();
+            await response.body?.cancel().catch(() => {});
+            if (attempt >= 2 || ![429, 500, 502, 503, 504].includes(response.status)) throw new Error(`HTTP ${response.status} for ${url.replace(/api_key=[^&]+/, 'api_key=…')}`);
+        } catch (err) {
+            if (attempt >= 2 || (err instanceof Error && /^HTTP 4(?!29)/.test(err.message))) throw err;
+        }
         await new Promise(resolve => setTimeout(resolve, 5000 * (attempt + 1)));
     }
 }
@@ -79,8 +84,11 @@ async function nsf(): Promise<NsfItem[]> {
 
 // The CEC grants list; see cecEntries in news-watch-lib.ts.
 async function cec(): Promise<CecItem[]> {
-    const response = await fetch(CEC_GRANTS, { headers: { 'User-Agent': 'Mozilla/5.0 (GMU-CS-Directory news feeds)' } });
-    if (!response.ok) throw new Error(`HTTP ${response.status} for ${CEC_GRANTS}`);
+    const response = await fetch(CEC_GRANTS, { signal: AbortSignal.timeout(30_000), headers: { 'User-Agent': 'Mozilla/5.0 (GMU-CS-Directory news feeds)' } });
+    if (!response.ok) {
+        await response.body?.cancel().catch(() => {});
+        throw new Error(`HTTP ${response.status} for ${CEC_GRANTS}`);
+    }
     // The list sometimes uses a longer or shorter first name ("Antonis", "Alexander") than the
     // roster: accept the same last name with the same first four letters.
     const loose = (key: string) => roster.get(key) ?? [...roster].find(([k]) => {

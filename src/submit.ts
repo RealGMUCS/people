@@ -26,12 +26,14 @@ function facultyToText(f) {
         ['Research interests', f.interests.join(', ')],
         ['Office (building and room #)', f.office],
         ['Year started at GMU', f.yearStarted],
+        ...(f.isFormer ? [['Former', 'Yes'], ['Year left GMU', f.yearLeft], ['Current Position', f.currentPosition], ...(f.yearOfDeath ? [['Year of death', f.yearOfDeath]] : [])] : []),
         ['Undergrad from', f.undergradFrom],
         ['Undergrad Year', f.undergradYear],
         ['MS from', f.msFrom],
         ['MS Year', f.msYear],
         ['PhD from', f.phdFrom],
         ['PhD Year', f.phdYear],
+        ...(f.jdFrom || f.jdYear ? [['JD from', f.jdFrom], ['JD Year', f.jdYear]] : []),
         ['Postdoc from', f.postdocFrom],
         ['Postdoc Year', f.postdocYear],
         ['Last Modified', today],
@@ -287,16 +289,20 @@ async function init() {
     const params = new URLSearchParams(window.location.search);
     if (params.has('list')) {
         const listVal = params.get('list');
-        const radio = document.querySelector(`input[name="list"][value="${listVal}"]`);
-        if (radio) radio.checked = true;
+        if (listVal === 'faculty' || listVal === 'students') {
+            const radio = document.querySelector(`input[name="list"][value="${listVal}"]`);
+            if (radio) radio.checked = true;
+        }
     }
 
     refreshByName();
 
     if (params.has('purpose') || params.has('name')) {
         const purposeVal = params.get('purpose') || (params.has('name') ? 'update' : 'add');
-        const radio = document.querySelector(`input[name="purpose"][value="${purposeVal}"]`);
-        if (radio) radio.checked = true;
+        if (purposeVal === 'add' || purposeVal === 'update') {
+            const radio = document.querySelector(`input[name="purpose"][value="${purposeVal}"]`);
+            if (radio) radio.checked = true;
+        }
     }
 
     applyPurpose();
@@ -309,7 +315,6 @@ async function init() {
     form.addEventListener('submit', e => {
         e.preventDefault();
         const purpose = getRadio('purpose');
-        const list = currentList();
         const name = nameInput.value.trim();
         const text = details.value.trim();
 

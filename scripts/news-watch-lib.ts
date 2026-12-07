@@ -15,8 +15,11 @@ export const canonical = (raw: string) => {
 };
 
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '-', mdash: '-', rsquo: "'", lsquo: "'", ldquo: '"', rdquo: '"' };
-export const decode = (text: string) => text.replace(/&(#\d+|#x[\da-f]+|\w+);/gi, (m, e: string) =>
-    e[0] === '#' ? String.fromCodePoint(e[1]?.toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : Number(e.slice(1))) : ENTITIES[e.toLowerCase()] ?? m);
+export const decode = (text: string) => text.replace(/&(#\d+|#x[\da-f]+|\w+);/gi, (m, e: string) => {
+    if (e[0] !== '#') return ENTITIES[e.toLowerCase()] ?? m;
+    const cp = e[1]?.toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : Number(e.slice(1));
+    return Number.isInteger(cp) && cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : m;
+});
 export const toLines = (text: string) => [...new Set(text.split('\n').map(line => line.replace(/\s+/g, ' ').trim()).filter(line => line.length >= 15))];
 export const htmlLines = (html: string) => toLines(decode(html
     .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ')
@@ -52,11 +55,19 @@ export function metaRefresh(html: string, base: string): string | undefined {
         if (!/http-equiv\s*=\s*["']?refresh/i.test(tag)) continue;
         const target = tag.match(/content\s*=\s*["'][^"']*?url\s*=\s*['"]?\s*([^"'>\s]+)/i)?.[1];
         if (!target) continue;
-        try { return new URL(decode(target), base).href; } catch { return undefined; }
+        try {
+            const url = new URL(decode(target), base);
+            return /^https?:$/.test(url.protocol) ? url.href : undefined;
+        } catch { return undefined; }
     }
     // A domain-forwarding frameset (torabi.org frames satorabi.github.io).
     const frame = html.match(/<frame\b[^>]*\bsrc\s*=\s*["']([^"']+)["']/i)?.[1];
-    if (frame) try { return new URL(decode(frame), base).href; } catch { /* malformed src */ }
+    if (frame) {
+        try {
+            const url = new URL(decode(frame), base);
+            if (/^https?:$/.test(url.protocol)) return url.href;
+        } catch { /* malformed src */ }
+    }
     return undefined;
 }
 
@@ -67,7 +78,7 @@ export function scriptSources(html: string, base: string): string[] {
     for (const [, src] of html.matchAll(/<script\b[^>]*\bsrc\s*=\s*["']([^"']+)["']/gi)) {
         try {
             const url = new URL(decode(src), base);
-            if (url.host === host) found.add(url.href);
+            if (/^https?:$/.test(url.protocol) && url.host === host) found.add(url.href);
         } catch { /* malformed src */ }
     }
     return [...found];

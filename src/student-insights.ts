@@ -1,32 +1,21 @@
 // @ts-nocheck
 // Pure analytics helpers for the student directory.
+import { isGmuInstitution } from './common.ts';
+
+const ACADEMIA_ROLES = ['professor', 'prof.', 'prof ', 'postdoc', 'postdoctoral', 'faculty', 'lecturer', 'instructor', 'tenure'];
+const ACADEMIA_INSTS = ['university', 'college', 'univ', 'tu delft', 'eth zurich', 'epfl', 'mit ', 'stanford'];
+const GOV_LAB_RE = /\b(?:nasa|jpl|jet propulsion laboratory|oak ridge|ornl|national lab|national laboratory|mitre|rand corp|rand corporation|nih|dod|navy|naval|air force|army|defense|darpa|nist|sandia|argonne|llnl|lanl|pnnl|inl|lbl|lawrence livermore|lawrence berkeley|los alamos|pacific northwest|fermilab|slac|nrel|brookhaven|nrl|cisa|usda|usgs|fda|epa|department of defense|department of energy|department of state|department of homeland security|dept of defense|government)\b/i;
+
 export function isAcademiaJob(text) {
     if (!text) return false;
     const t = text.toLowerCase();
-    const roles = ['professor', 'prof.', 'prof ', 'postdoc', 'postdoctoral', 'faculty', 'lecturer', 'instructor', 'tenure'];
-    const insts = ['university', 'college', 'univ', 'tu delft', 'eth zurich', 'epfl', 'mit ', 'stanford'];
-    if (roles.some(r => t.includes(r))) return true;
-    if (insts.some(i => t.includes(i)) && (t.includes('researcher') || t.includes('fellow') || t.includes('scholar'))) return true;
+    if (ACADEMIA_ROLES.some(r => t.includes(r))) return true;
+    if (ACADEMIA_INSTS.some(i => t.includes(i)) && (t.includes('researcher') || t.includes('fellow') || t.includes('scholar'))) return true;
     return false;
 }
 
 export function isGovLabJob(text) {
-    if (!text) return false;
-    const t = text.toLowerCase();
-    const keywords = [
-        'nasa', 'jpl', 'jet propulsion laboratory', 'oak ridge', 'ornl', 'national lab',
-        'national laboratory', 'mitre', 'rand corp', 'rand corporation', 'nih', 'dod',
-        'navy', 'naval', 'air force', 'army', 'defense', 'darpa', 'nist', 'sandia',
-        'argonne', 'llnl', 'lanl', 'pnnl', 'inl', 'lbl', 'lawrence livermore',
-        'lawrence berkeley', 'los alamos', 'pacific northwest', 'fermilab', 'slac',
-        'nrel', 'brookhaven', 'nrl', 'cisa', 'usda', 'usgs', 'fda', 'epa',
-        'department of defense', 'department of energy', 'department of state',
-        'department of homeland security', 'dept of defense', 'government'
-    ];
-    return keywords.some(k => {
-        const regex = new RegExp(`\\b${k.replace(/[.*+?^${}()|[\\]\\]/g, '\\$&')}\\b`, 'i');
-        return regex.test(t);
-    });
+    return Boolean(text && GOV_LAB_RE.test(text));
 }
 
 export function isIndustryJob(text) {
@@ -35,13 +24,12 @@ export function isIndustryJob(text) {
 }
 
 export function isGmuFacultyJob(job) {
-    if (!job) return false;
+    if (!job || !isGmuInstitution(job)) return false;
     const j = job.toLowerCase();
-    return (j.includes('gmu') || j.includes('george mason')) &&
-        (j.includes('professor') || j.includes('prof') || j.includes('faculty') || j.includes('lecturer') || j.includes('instructor'));
+    return j.includes('professor') || j.includes('prof') || j.includes('faculty') || j.includes('lecturer') || j.includes('instructor');
 }
 
-export function nameKey(first, last) {
+function nameKey(first, last) {
     const full = `${first || ''} ${last || ''}`.toLowerCase();
     if (full.includes('samudio')) return 'samudio';
     return full.replace(/[^a-z]/g, '');
@@ -53,8 +41,7 @@ export function getGmuAlumniFaculty(studentsSubset, allFaculty, allStudents) {
     const studentKeys = new Set(studentsSubset.map(s => nameKey(s.firstName, s.lastName)));
 
     allFaculty.forEach(f => {
-        const phd = (f.phdFrom || '').toLowerCase();
-        if (phd.includes('gmu') || phd.includes('george mason')) {
+        if (isGmuInstitution(f.phdFrom)) {
             const key = nameKey(f.firstName, f.lastName);
             if (studentKeys.has(key) || studentsSubset.length === allStudents.length) {
                 if (!seen.has(key)) {

@@ -1,6 +1,6 @@
 // @ts-nocheck
-import { loadFaculty, loadStudents } from './data';
-import { esc, resolvePictureUrl, createSearchController, setupSearchHelp, uniqueNonEmpty, splitList, sample, renderSearchExamples, setupSearchExamplesClick, showCommandOutput, hideCommandOutput, createSharedCommandHandler, finishPageSetup, renderProfileIcons, annotateOptionCounts } from './common';
+import { loadFaculty, loadStudents, personPath } from './data';
+import { esc, resolvePictureUrl, createSearchController, setupSearchHelp, uniqueNonEmpty, splitList, sample, renderSearchExamples, setupSearchExamplesClick, showCommandOutput, hideCommandOutput, createSharedCommandHandler, finishPageSetup, renderProfileIcons, annotateOptionCounts, setSelectValue } from './common';
 import './style.css';
 import { isAcademiaJob, isGovLabJob, isIndustryJob, isGmuFacultyJob, getGmuAlumniFaculty, extractOrg, topCounts } from './student-insights';
 
@@ -512,10 +512,10 @@ function restoreFromUrl() {
     // Missing params reset to defaults, so Back/Forward fully restores an earlier entry.
     currentView = params.get('view') === 'insights' ? 'insights' : 'directory';
     search.setSearchValue(params.get('q') ?? '');
-    document.getElementById('degree-filter').value = params.get('degree') ?? 'all';
-    if (document.getElementById('placement-filter')) document.getElementById('placement-filter').value = params.get('placement') ?? 'all';
-    document.getElementById('status-filter').value = params.get('status') ?? 'all';
-    if (document.getElementById('sort-order')) document.getElementById('sort-order').value = params.get('sort') ?? 'random';
+    setSelectValue(document.getElementById('degree-filter'), params.get('degree'), 'all');
+    setSelectValue(document.getElementById('placement-filter'), params.get('placement'), 'all');
+    setSelectValue(document.getElementById('status-filter'), params.get('status'), 'all');
+    setSelectValue(document.getElementById('sort-order'), params.get('sort'), 'random');
     activeTopic = params.get('topic');
     document.getElementById('active-filter').style.display = activeTopic ? 'flex' : 'none';
     if (activeTopic) document.getElementById('active-filter-text').textContent = `Topic: ${activeTopic}`;
@@ -566,7 +566,7 @@ function render() {
         if (advisorName.toLowerCase() === 'none') {
             countEl.textContent = `${countText} with no designated advisor (None / Coursework MS)`;
         } else {
-            const facultyUrl = `index.html?q=name: ${encodeURIComponent(advisorName)}`;
+            const facultyUrl = `index.html?${new URLSearchParams({ q: `name: ${advisorName}` })}`;
             countEl.innerHTML = `${countText} advised by <a href="${esc(facultyUrl)}">${esc(advisorName)}</a>`;
         }
     } else {
@@ -631,14 +631,18 @@ function renderStudentRow(s) {
         : '';
     const profileIcons = renderProfileIcons(fullName, { website: s.website, scholar: s.scholar, linkedin: s.linkedin });
 
+    const updatedHtml = s.lastModified
+        ? `<time class="entry-updated" datetime="${esc(s.lastModified)}" title="Record last modified ${esc(s.lastModified)}">Updated ${esc(s.lastModified)}</time>`
+        : '';
+
     return `
     <div class="entry entry-with-portrait">
-      <img class="entry-portrait" src="${picture}" alt="${esc(fullName)}" width="64" height="64" loading="lazy" decoding="async" onerror="this.src='${defaultPortrait}'">
+      <img class="entry-portrait" src="${picture}" alt="${esc(fullName)}" width="64" height="64" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${defaultPortrait}'">
       <div class="entry-content">
         <div class="entry-name-row">
-          <a class="entry-name" href="${import.meta.env.BASE_URL}people/${s.slug}.html">${esc(fullName)}</a>${profileIcons}
+          <a class="entry-name" href="${esc(personPath(s.slug))}">${esc(fullName)}</a>${profileIcons}
           ${locationBadge}
-          <time class="entry-updated" datetime="${esc(s.lastModified || '2026-09-04')}" title="Record last modified ${esc(s.lastModified || '2026-09-04')}">Updated ${esc(s.lastModified || '2026-09-04')}</time>
+          ${updatedHtml}
         </div>
         ${metaParts.length ? `<div class="entry-meta">${metaParts.join(' · ')}</div>` : ''}
         ${dissertationHtml}
