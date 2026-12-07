@@ -1,8 +1,8 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-12-07",
     "summary": {
-        "stories": 317,
+        "stories": 318,
         "earliestYear": "1994",
         "latestYear": "2026",
         "facultyWithStories": 70,
@@ -1522,22 +1522,142 @@
             "checked": "2026-11-27",
             "status": "checked",
             "note": "Baseline/deep re-read: static lab page last updated 2008, no news."
+        },
+        {
+            "url": "https://andrianmarcus.net",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Deep re-read: news ends with FSE 2026 New Faculty Symposium talk (invited talk, not news); NSF program director role since 2024."
+        },
+        {
+            "url": "https://antonisa.github.io",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Deep re-read: news ends Nov 2025; CAREER, CIRC, EMNLP covered; DIALECTBENCH ACL 2024 Societal Impact Award already recorded."
+        },
+        {
+            "url": "https://ari-lab-gmu.github.io",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Deep re-read: Puqi Zhou scholarship, UIST 2026, HRI honorable mention already stories; nothing new since 11.6."
+        },
+        {
+            "url": "https://ateniese.github.io",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Deep re-read: honors already in awards.json; news list is old press coverage."
+        },
+        {
+            "url": "https://cnslab.cs.gmu.edu",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Deep re-read: news ends Oct 2019; nothing in window."
+        },
+        {
+            "url": "https://yscacaca.github.io/awards/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: awards page lists RTCSA 2025, RTAS 2022, RTSS 2020, SenSys 2020, IMWUT 2019, ICCPS 2017 (and nominations); six awards rows added."
+        },
+        {
+            "url": "https://malek.ics.uci.edu/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read (former faculty): bio lists GMU Department Outstanding Faculty Research Award 2011 (row added) and ACM SIGSOFT test-of-time 2020 (held: year after GMU, paper unknown)."
+        },
+        {
+            "url": "https://people.cs.vt.edu/sanmay/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read (former faculty): ACM Distinguished Member (GMU news Feb 2024) and AAAI Fellow 2026 (Virginia Tech); no awards category fits, not added."
+        },
+        {
+            "url": "https://www.drsancharidas.com/research/grants-awards",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: Trusted CI Fellow 2026-2027 self-reported (held, no Trusted CI source); funding already covered by stories; other honors predate GMU."
+        },
+        {
+            "url": "https://cs.gmu.edu/profiles/smohebbi",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: 2025 CEC Faculty Excellence Award for Teaching (story and Mason Awards row added); 2026 IISE teaching award already a story; AFRL SFFP 2024 not added (no category)."
+        },
+        {
+            "url": "https://cs.gmu.edu/profiles/sgambhi",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: AICTE Lilavati National Award, no year and no second source (held)."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~rpettit/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: no honors beyond the 2026 service award already in awards.json."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~simon/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: stale page (Spring 2022), no honors."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~setia/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: influential-scholar and classic-paper honors already in awards.json."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~sean/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: no honors listed; awards.json already has his two rows."
+        },
+        {
+            "url": "https://www.shahnazkamberi.com/",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: no honors listed."
+        },
+        {
+            "url": "https://satorabi.github.io",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: no honors listed."
+        },
+        {
+            "url": "https://cs.gmu.edu/profiles/slgopal",
+            "checked": "2026-12-07",
+            "status": "checked",
+            "note": "Backfill read: no honors listed."
+        },
+        {
+            "url": "https://mason.gmu.edu/~storabi",
+            "checked": "2026-12-07",
+            "status": "blocked",
+            "note": "Backfill read: now redirects to torabi.org, which returned 503; read satorabi.github.io instead."
+        },
+        {
+            "url": "https://mohebbilab.cec.gmu.edu/",
+            "checked": "2026-12-07",
+            "status": "blocked",
+            "note": "Backfill read: Cloudflare block on curl; the watcher snapshot is unchanged and the official profile was read."
         }
     ],
     "facultyWithoutSources": [
         {
             "person": "Ghada Abdelmoumin",
-            "checked": "2026-11-20",
+            "checked": "2026-12-07",
             "query": "\"Ghada Abdelmoumin\" George Mason University computer science",
             "status": "searched",
-            "note": "Re-searched 2026-11-20: only GMU profile pages; no lab or personal site."
+            "note": "Searched 2026-12-07: GMU CEC/CS profile (gabdelmo) and an older Howard University bio only; no lab or personal site."
         },
         {
             "person": "Archange Destiné",
-            "checked": "2026-11-20",
+            "checked": "2026-12-07",
             "query": "\"Archange Destiné\" George Mason University computer science",
             "status": "searched",
-            "note": "Searched 2026-11-20: only GMU CEC profile (adestine); no personal or lab site."
+            "note": "Searched 2026-12-07: GMU CEC profile (adestine) and department directory only; no personal or lab site."
         },
         {
             "person": "Sapna Gambhir",

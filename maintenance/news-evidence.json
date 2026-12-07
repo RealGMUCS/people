@@ -8,8 +8,8 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her.",
-            "lastTried": "2026-11-27"
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-12-07: INFORMS board slate and 2026 election results name no PSOR role for her; held.",
+            "lastTried": "2026-12-07"
         },
         {
             "title": "NSF funds Kai Zeng’s secure ISAC work (resource grid obfuscation)",
@@ -17,8 +17,8 @@
                 "Kai Zeng"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
-            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant.",
-            "lastTried": "2026-11-23"
+            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-12-07: NSF Award API again returned nothing for Zeng at George Mason in 2026; held.",
+            "lastTried": "2026-12-07"
         },
         {
             "title": "Gheorghe Tecuci: Volgenau School of Engineering Outstanding Research Faculty Award (2005)",
@@ -26,8 +26,8 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it.",
-            "lastTried": "2026-11-27"
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-12-07: cec.gmu.edu/research/awards-and-fellows still returns Access denied and lac.gmu.edu is unreachable; held.",
+            "lastTried": "2026-12-07"
         },
         {
             "title": "Porfirio: HRI 2026 Student Design Competition Honorable Mention (Nose Knows)",
@@ -62,17 +62,44 @@
                 "Ziwei Zhu"
             ],
             "sourceUrl": "https://zziwei.github.io/",
-            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news).",
-            "lastTried": "2026-11-27"
+            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news). 2026-12-07: wsdm-conference.org/2027 has no accepted-papers list yet and the arXiv page carries no venue note; still held.",
+            "lastTried": "2026-12-07"
         },
         {
-            "title": "Kun Sun: NDSS 2024 Distinguished Paper Award (Heimdall, with Zhisheng Yan)",
+            "title": "Sam Malek (former): ACM SIGSOFT test-of-time award (2020)",
             "people": [
-                "Kun Sun"
+                "Sam Malek"
             ],
-            "sourceUrl": "https://csis.gmu.edu/ksun/",
-            "reason": "Sun's homepage claims it; the NDSS paper page (ndss-symposium.org) shows no award mention (2026-11-27). Hold until the NDSS award list confirms it.",
-            "lastTried": "2026-11-27"
+            "sourceUrl": "https://malek.ics.uci.edu/",
+            "reason": "Own UCI bio lists it with 2020, but he left GMU in 2015 and the paper is not named; hold until the ACM SIGSOFT award list identifies the paper and whether it was written at Mason.",
+            "lastTried": "2026-12-07"
+        },
+        {
+            "title": "Sanchari Das: Trusted CI Fellow 2026-2027",
+            "people": [
+                "Sanchari Das"
+            ],
+            "sourceUrl": "https://www.drsancharidas.com/research/grants-awards",
+            "reason": "Self-reported on her grants-and-awards page; the Trusted CI Fellows cohort could not be found (search shows only the 2026 Scholars). Hold for a Trusted CI announcement.",
+            "lastTried": "2026-12-07"
+        },
+        {
+            "title": "Sapna Gambhir: AICTE Lilavati National Award",
+            "people": [
+                "Sapna Gambhir"
+            ],
+            "sourceUrl": "https://cs.gmu.edu/profiles/sgambhi",
+            "reason": "The official profile states the award with no year; no second source found (search finds only AICTE's own pages, not her). Hold for the year.",
+            "lastTried": "2026-12-07"
+        },
+        {
+            "title": "Sanmay Das (former): ACM Distinguished Member (2023 class, announced February 2024)",
+            "people": [
+                "Sanmay Das"
+            ],
+            "sourceUrl": "https://cs.gmu.edu/news/2024-02/computer-science-departments-professor-sanmay-das-was-named-distinguished-member",
+            "reason": "Confirmed by the department's own news item, but awards.json has no category for ACM Distinguished Member (ACM and IEEE Fellows only), and the story is older than 18 months. Hold for an owner decision on the category.",
+            "lastTried": "2026-12-07"
         }
     ],
     "discrepancies": [
@@ -155,6 +182,12 @@
             "resolved": "2026-11-16",
             "outcome": "news: stein-4va-digital-twin-construction-2025, maddox-4va-accountable-genai-writing-2025, gopalkrishna-4va-cs108-redesign-2025 (plus zhu-4va-fair-decision-systems-2025)",
             "evidence": "George Mason news release dated October 9, 2025: https://content.gmu.edu/news/2025-10/george-mason-faculty-awarded-14-grants-4-va"
+        },
+        {
+            "title": "Kun Sun: NDSS 2024 Distinguished Paper Award",
+            "resolved": "2026-12-07",
+            "outcome": "awards: Kun Sun, Distinguished Paper Award NDSS 2024 (no story; older than 18 months)",
+            "evidence": "https://www.ndss-symposium.org/ndss2024/ lists the award for Eavesdropping on Controller Acoustic Emanation for Keystroke Inference Attack in Virtual Reality (Luo, Nguyen, Farooq, Sun, Yan), not Heimdall as the held entry said"
         }
     ]
 }
