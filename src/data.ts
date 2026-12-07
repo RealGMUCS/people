@@ -31,11 +31,12 @@ export async function loadFaculty() {
 
     const { awardsByName, awardCategories } = parseAwards(awardData);
 
+    const firstKeys = data[0] ? Object.keys(data[0]) : [];
+    const interestKey = firstKeys.find(k => k.toLowerCase().startsWith('research interests')) || 'Research interests';
+    const rankKey = firstKeys.find(k => k.toLowerCase().startsWith('rank')) || 'Rank';
+    const roleKey = firstKeys.find(k => k.toLowerCase().startsWith('dept role')) || 'Dept Role';
+
     const faculty = data.map((row, index) => {
-        // Handle variable header names (they include examples in parentheses)
-        const interestKey = Object.keys(row).find(k => k.toLowerCase().startsWith('research interests')) || 'Research interests';
-        const rankKey = Object.keys(row).find(k => k.toLowerCase().startsWith('rank')) || 'Rank';
-        const roleKey = Object.keys(row).find(k => k.toLowerCase().startsWith('dept role')) || 'Dept Role';
 
         const rawTrack = clean(row['Tenure-Track/Teaching/Staff']);
         const rawRank = clean(row[rankKey]);
@@ -208,35 +209,40 @@ export async function loadStudents(facultyByName) {
 
 function parseDegreeYears(degreeStr) {
     if (!degreeStr) return { phdYear: '', msYear: '', bsYear: '', gradYear: '' };
-    const d = degreeStr.trim();
-    const m = d.match(/\x27?(\d{2,4})/);
-    let year = '';
-    let fullYear = '';
-    if (m) {
-        year = m[1];
-        if (year.length === 2) {
-            const num = parseInt(year, 10);
-            fullYear = (num > 50 ? '19' : '20') + year;
-        } else {
-            fullYear = year;
-        }
+    let phdYear = '';
+    let msYear = '';
+    let bsYear = '';
+    let gradYear = '';
+    for (const segment of degreeStr.split(',')) {
+        const d = segment.trim();
+        const m = d.match(/\x27?(\d{2,4})/);
+        if (!m) continue;
+        const year = m[1];
+        const fullYear = year.length === 2 ? `${parseInt(year, 10) > 50 ? '19' : '20'}${year}` : year;
+        const formatted = `${fullYear} ${year}`;
+        if (/ph\.?d/i.test(d)) phdYear = formatted;
+        else if (/\b(m\.?s|master)\b/i.test(d)) msYear = formatted;
+        else if (/\b(b\.?s|bachelor)\b/i.test(d)) bsYear = formatted;
+        gradYear = formatted;
     }
-    const isPhd = /ph\.?d/i.test(d);
-    const isMs = /\b(m\.?s|master)\b/i.test(d);
-    const isBs = /\b(b\.?s|bachelor)\b/i.test(d);
-
-    const phdYear = isPhd && fullYear ? `${fullYear} ${year}` : '';
-    const msYear = isMs && fullYear ? `${fullYear} ${year}` : '';
-    const bsYear = isBs && fullYear ? `${fullYear} ${year}` : '';
-    const gradYear = fullYear ? `${fullYear} ${year}` : '';
-
     return { phdYear, msYear, bsYear, gradYear };
 }
 
-async function fetchJson(url) {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`);
-    return res.json();
+const jsonFetchCache = new Map();
+function fetchJson(url) {
+    if (!jsonFetchCache.has(url)) {
+        const promise = fetch(url)
+            .then(res => {
+                if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`);
+                return res.json();
+            })
+            .catch(err => {
+                jsonFetchCache.delete(url);
+                throw err;
+            });
+        jsonFetchCache.set(url, promise);
+    }
+    return jsonFetchCache.get(url);
 }
 
 function recordsFromJson(value, source) {
@@ -308,7 +314,7 @@ function clean(val) {
 
 function normalizeUrl(url) {
     if (!url) return null;
-    return url.startsWith('http') ? url : `https://${url}`;
+    return /^https?:\/\//i.test(url) ? url : `https://${url}`;
 }
 
 // A "Picture" value is either an external hotlinked URL or a local
@@ -316,7 +322,7 @@ function normalizeUrl(url) {
 // scripts/fetch-portraits.ts) — the latter must NOT get an https:// prefix.
 function normalizePicture(picture) {
     if (!picture) return null;
-    if (picture.startsWith('http') || picture.startsWith('portraits/')) return picture;
+    if (/^https?:\/\//i.test(picture) || picture.startsWith('portraits/')) return picture;
     return `https://${picture}`;
 }
 

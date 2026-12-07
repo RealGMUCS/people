@@ -8,7 +8,7 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi.",
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi.",
             "lastTried": "2026-12-04"
         },
         {
@@ -17,7 +17,7 @@
                 "Kai Zeng"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
-            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry.",
+            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-11-30: NSF Award API search by PI at George Mason since 2026-06-01 again found nothing; the entry is exactly $25,000 (not over the news threshold). 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry.",
             "lastTried": "2026-12-04"
         },
         {
@@ -26,7 +26,7 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read.",
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-11-30: page still returns 403. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read.",
             "lastTried": "2026-12-04"
         },
         {
@@ -55,6 +55,15 @@
             "sourceUrl": "https://csis.gmu.edu/ksun/",
             "reason": "Sun's homepage claims it; the NDSS paper page (ndss-symposium.org) shows no award mention (2026-11-27). Hold until the NDSS award list confirms it.",
             "lastTried": "2026-11-27"
+        },
+        {
+            "title": "Lishan Yang: ICSE 2027 paper “Naturally Resilient Code” (with Bohan Zhang, Guanpeng Li)",
+            "people": [
+                "Lishan Yang"
+            ],
+            "sourceUrl": "https://lishanyang.github.io/",
+            "reason": "Homepage lists it as ICSE 2027 (5.0% acceptance); the ICSE 2027 research-track page did not list it on 2026-11-30 and the track/cycle is unconfirmed. Hold until the conference program or DOI confirms a research-track paper.",
+            "lastTried": "2026-11-30"
         },
         {
             "title": "Missy Cummings: AIAA Fellow (2016)",
@@ -135,6 +144,18 @@
                 "Amarda Shehu"
             ],
             "reason": "2026-11-16 feeds: Han's 4-page CSCW paper (companion) and Shehu's 6-page KDD paper (perspective/short) are not full main-track papers."
+        },
+        {
+            "people": [
+                "Xuesu Xiao"
+            ],
+            "reason": "2026-11-30: lab homepage (11/28/2026) says postdoc Francesco Cancelliere is leaving for a future job at Field AI; a planned job is not a started job and Cancelliere is not on the roster (playbook §3). Not a story."
+        },
+        {
+            "people": [
+                "Ziyu Yao"
+            ],
+            "reason": "2026-11-30: EMNLP 2026 Findings paper (Khan et al., arXiv 2606.24026) is Findings, not main track; not news on its own. The main-track paper has a story."
         },
         {
             "people": [

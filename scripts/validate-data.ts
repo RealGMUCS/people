@@ -114,7 +114,9 @@ function validHttpUrl(raw: string, allowMissingProtocol = false) {
 // under public/portraits/ — verify the referenced file actually exists on disk.
 function validPicture(raw: string) {
     if (!raw) return true;
-    if (raw.startsWith('portraits/')) return fs.existsSync(new URL(`../public/${raw}`, import.meta.url));
+    if (raw.startsWith('portraits/')) {
+        return /^portraits\/[a-z0-9._-]+$/i.test(raw) && fs.existsSync(new URL(`../public/${raw}`, import.meta.url));
+    }
     return validHttpUrl(raw);
 }
 
@@ -145,11 +147,12 @@ faculty.forEach((row, index) => {
     facultyNames.add(name);
     if (email) {
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) errors.push(`faculty.json:${line}: invalid email "${email}"`);
+        const normalizedEmail = email.toLowerCase();
         const genericStaffEmails = new Set(['csug@gmu.edu', 'csgrad@gmu.edu']);
-        if (!genericStaffEmails.has(email.toLowerCase()) && facultyEmails.has(email)) {
+        if (!genericStaffEmails.has(normalizedEmail) && facultyEmails.has(normalizedEmail)) {
             errors.push(`faculty.json:${line}: duplicate email "${email}"`);
         }
-        facultyEmails.add(email);
+        facultyEmails.add(normalizedEmail);
     }
     if (type && !facultyTypes.has(type)) errors.push(`faculty.json:${line}: invalid faculty type "${type}"`);
     if (startYear && !/^\d{4}$/.test(startYear)) errors.push(`faculty.json:${line}: invalid start year "${startYear}"`);
@@ -168,7 +171,7 @@ faculty.forEach((row, index) => {
     if (yearOfDeath && yearLeft && yearOfDeath < yearLeft) errors.push(`faculty.json:${line}: Year of death (${yearOfDeath}) is before Year left GMU (${yearLeft})`);
     if (former && (email || value(row, 'Office (building and room #)'))) errors.push(`faculty.json:${line}: a former record keeps no GMU email or office`);
     if (startYear && yearLeft && yearLeft < startYear) errors.push(`faculty.json:${line}: Year left GMU (${yearLeft}) is before Year started at GMU (${startYear})`);
-    for (const field of ['Undergrad Year', 'MS Year', 'PhD Year', 'Postdoc Year']) {
+    for (const field of ['Undergrad Year', 'MS Year', 'PhD Year', 'JD Year', 'Postdoc Year']) {
         const year = value(row, field);
         if (year && !/^\d{4}$/.test(year)) errors.push(`faculty.json:${line}: invalid ${field} "${year}"`);
     }
@@ -187,8 +190,6 @@ students.forEach((row, index) => {
     const line = index + 2;
     const firstName = value(row, 'First Name');
     const lastName = value(row, 'Last Name');
-    const advisor = value(row, 'Advisor');
-    const coAdvisor = value(row, 'Co-Advisor');
     const picture = value(row, 'Picture');
     const website = value(row, 'Website');
     const linkedin = value(row, 'LinkedIn');

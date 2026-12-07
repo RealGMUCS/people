@@ -215,17 +215,20 @@ async function check(sources: Source[]): Promise<Source[]> {
 
 const current = watchList();
 const currentPeople = new Set(current.flatMap(source => source.people));
-const cvs = await check(current);
-// CVs found on earlier runs stay watched while their people are current, even if the homepage
-// link moved or the homepage failed this time.
-for (const [url, entry] of Object.entries(snapshot.sources)) {
-    if (entry.kind !== 'cv' || cvs.some(cv => cv.url === url)) continue;
-    const people = entry.people.split('; ').filter(name => currentPeople.has(name));
-    if (people.length) cvs.push({ url, kind: 'cv', people });
+try {
+    const cvs = await check(current);
+    // CVs found on earlier runs stay watched while their people are current, even if the homepage
+    // link moved or the homepage failed this time.
+    for (const [url, entry] of Object.entries(snapshot.sources)) {
+        if (entry.kind !== 'cv' || cvs.some(cv => cv.url === url)) continue;
+        const people = entry.people.split('; ').filter(name => currentPeople.has(name));
+        if (people.length) cvs.push({ url, kind: 'cv', people });
+    }
+    await check(cvs);
+} finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
 }
-await check(cvs);
 report.watched = watched.size;
-fs.rmSync(tmp, { recursive: true, force: true });
 
 if (process.argv.includes('--write')) {
     snapshot.lastRun = today;

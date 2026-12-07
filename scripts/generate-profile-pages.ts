@@ -1,5 +1,5 @@
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
+import { resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { escapeHtml, formatRosterDate, gmuYears } from '../src/utils.ts';
 import {
@@ -38,7 +38,13 @@ function clean(v: unknown): string {
 function normalizeUrl(v: unknown): string {
   const url = clean(v);
   if (!url) return '';
-  return url.startsWith('http') ? url : `https://${url}`;
+  const candidate = /^https?:\/\//i.test(url) ? url : `https://${url}`;
+  try {
+    const parsed = new URL(candidate);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? candidate : '';
+  } catch {
+    return '';
+  }
 }
 
 // A `picture` is either an external hotlinked URL or a local relative
@@ -46,8 +52,10 @@ function normalizeUrl(v: unknown): string {
 // latter to an absolute site URL for og:image/JSON-LD and for the profile
 // page's <img> src (profile pages live one directory below the site root).
 function resolvePictureUrl(picture: string): string {
-  return picture.startsWith('http') ? picture : `${siteUrl}/${picture}`;
+  return /^https?:\/\//i.test(picture) ? picture : `${siteUrl}/${picture}`;
 }
+
+const safeJsonLd = (json: string) => json.replace(/</g, '\\u003c');
 
 function parseList(v: unknown): string[] {
   return v ? String(v).split(';').map(s => s.trim()).filter(Boolean) : [];
@@ -91,7 +99,7 @@ interface FacultyEntry {
   lastVerified: string;
   verified: boolean;
   awards: Array<{ category?: string; award: string; year?: string | number }>;
-  advisees: Array<{ firstName: string; lastName: string; degree: string; isCoAdvisor?: boolean }>;
+  advisees: Array<{ firstName: string; lastName: string; degree: string; slug: string; isCoAdvisor?: boolean }>;
   picture: string;
   slug: string;
 }
@@ -164,8 +172,7 @@ function renderFacultyProfile(f: FacultyEntry) {
   const adviseesSection = f.advisees.length
     ? `<section class="man-section"><h2>ADVISEES &amp; ALUMNI (${f.advisees.length})</h2><ul>${f.advisees.map(adv => {
         const advName = `${adv.firstName} ${adv.lastName}`.trim();
-        const advSlug = slugify(advName);
-        return `<li><a href="${advSlug}.html">${escapeHtml(advName)}</a>${adv.degree ? ` (${escapeHtml(adv.degree)})` : ''}</li>`;
+        return `<li><a href="${adv.slug}.html">${escapeHtml(advName)}</a>${adv.degree ? ` (${escapeHtml(adv.degree)})` : ''}</li>`;
       }).join('')}</ul></section>`
     : '';
 
@@ -246,7 +253,7 @@ function renderFacultyProfile(f: FacultyEntry) {
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${escapeHtml(ogImage)}">
   <title>${escapeHtml(title)}</title>
-  <script type="application/ld+json">${jsonLd}</script>
+  <script type="application/ld+json">${safeJsonLd(jsonLd)}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -439,7 +446,7 @@ function renderStudentProfile(s: StudentEntry, facultyBySlug: Map<string, Facult
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${escapeHtml(ogImage)}">
   <title>${escapeHtml(title)}</title>
-  <script type="application/ld+json">${jsonLd}</script>
+  <script type="application/ld+json">${safeJsonLd(jsonLd)}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -599,10 +606,10 @@ async function main() {
     const degree = clean(row['Degree']);
 
     if (advisor && facultyByName.has(advisor)) {
-      facultyByName.get(advisor)!.advisees.push({ firstName, lastName, degree, isCoAdvisor: false });
+      facultyByName.get(advisor)!.advisees.push({ firstName, lastName, degree, slug, isCoAdvisor: false });
     }
     if (coAdvisor && facultyByName.has(coAdvisor)) {
-      facultyByName.get(coAdvisor)!.advisees.push({ firstName, lastName, degree, isCoAdvisor: true });
+      facultyByName.get(coAdvisor)!.advisees.push({ firstName, lastName, degree, slug, isCoAdvisor: true });
     }
 
     return {
@@ -634,10 +641,12 @@ async function main() {
     readFile(resolve(root, 'src/vietprofs/roars-ui.css'), 'utf8'),
     readFile(resolve(root, 'src/style.css'), 'utf8'),
   ]);
-  const combinedCss = `${sharedCss}\n${siteCss.replace("@import './vietprofs/roars-ui.css';\n", '')}`;
+  const combinedCss = `${sharedCss}\n${siteCss.replace(/^@import\s+['"]\.\/vietprofs\/roars-ui\.css['"];\r?\n?/m, '')}`;
   await mkdir(output, { recursive: true });
-  await writeFile(resolve(root, 'public/style.css'), combinedCss, 'utf8');
-  await writeFile(resolve(output, 'style.css'), combinedCss, 'utf8');
+  const publicStyle = resolve(root, 'public/style.css');
+  const outputStyle = resolve(output, 'style.css');
+  await writeFile(publicStyle, combinedCss, 'utf8');
+  if (outputStyle !== publicStyle) await writeFile(outputStyle, combinedCss, 'utf8');
 
   await rm(peopleDir, { recursive: true, force: true });
   await mkdir(peopleDir, { recursive: true });
@@ -665,4 +674,6 @@ async function main() {
   console.log(`Generated ${facultyList.length + studentList.length} profile pages (${facultyList.length} faculty, ${studentList.length} students/alumni)${development ? ' for development.' : ' and sitemap.xml.'}`);
 }
 
-await main();
+if (process.argv[1] && resolve(process.argv[1]) === import.meta.filename) {
+  await main();
+}
