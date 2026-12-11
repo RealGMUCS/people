@@ -1,5 +1,83 @@
 [
     {
+        "id": "pathak-nsf-nextg-backscatter-2026",
+        "title": "NSF funds Pathak's ultra-low-power IoT work with NextG networks",
+        "summary": "Parth Pathak receives a collaborative NSF NeTS award to develop high-speed, ultra-low-power backscatter IoT devices that work with 5G and next-generation networks. NSF's award to George Mason is $250,000, starting December 15, 2026.",
+        "date": "2026-12-07",
+        "category": "grant",
+        "people": [
+            "Parth Pathak"
+        ],
+        "tags": [
+            "NSF",
+            "NeTS",
+            "Backscatter",
+            "5G"
+        ],
+        "sourceName": "NSF Award Search",
+        "sourceUrl": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2615914",
+        "lastModified": "2026-12-11",
+        "lastVerified": "2026-12-11"
+    },
+    {
+        "id": "porfirio-amazon-research-award-2026",
+        "title": "ARI Lab receives an Amazon Research Award",
+        "summary": "David Porfirio's Autonomous Robot Interaction Lab reports an Amazon Research Award for a project on decision-making transparency for robot fleet troubleshooting.",
+        "date": "2026-10-01",
+        "category": "grant",
+        "people": [
+            "David Porfirio"
+        ],
+        "tags": [
+            "Amazon Research Award",
+            "Robotics",
+            "Transparency"
+        ],
+        "sourceName": "ARI Lab",
+        "sourceUrl": "https://ari-lab-gmu.github.io",
+        "lastModified": "2026-12-11",
+        "lastVerified": "2026-12-11"
+    },
+    {
+        "id": "zhou-llmprof-sc-2026",
+        "title": "LLMPROF LLM-serving profiling paper accepted at SC 2026",
+        "summary": "Keren Zhou's CAT Lab announces that LLMPROF, a top-down profiler for finding performance bottlenecks in LLM serving systems, was accepted at SC 2026.",
+        "date": "2026-08",
+        "category": "paper",
+        "people": [
+            "Keren Zhou",
+            "Hao Wu"
+        ],
+        "tags": [
+            "SC",
+            "Profiling",
+            "LLM systems"
+        ],
+        "sourceName": "CAT Lab",
+        "sourceUrl": "https://deep-learning-profiling-tools.github.io/CAT-Lab/news/2026-08-04-llmprof-sc2026/",
+        "lastModified": "2026-12-11",
+        "lastVerified": "2026-12-11"
+    },
+    {
+        "id": "craig-yu-crc-best-poster-2026",
+        "title": "Craig Yu earns Best Poster Award at Construction Research Congress 2026",
+        "summary": "Craig Yu's honors page lists a Best Poster Award from the 2026 Construction Research Congress.",
+        "date": "2026",
+        "category": "paper-award",
+        "people": [
+            "Craig Yu"
+        ],
+        "tags": [
+            "Construction Research Congress",
+            "Best poster",
+            "Extended reality"
+        ],
+        "sourceName": "Craig Yu's homepage",
+        "sourceUrl": "https://craigyuyu.github.io/home/honors.html",
+        "lastModified": "2026-12-11",
+        "lastVerified": "2026-12-11"
+    },
+    {
         "id": "cragl-chao-huang-honors-2026",
         "title": "CraGL students honored: Ted Chao and Jialin Huang",
         "summary": "Ted Chao was selected for the department’s Outstanding Ph.D. Student Award and Jialin Huang was named a 2026 WiGRAPH Rising Star.",

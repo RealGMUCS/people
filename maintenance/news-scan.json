@@ -1,12 +1,12 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-12-04",
+    "lastModified": "2026-12-11",
     "summary": {
-        "stories": 323,
+        "stories": 327,
         "earliestYear": "1994",
         "latestYear": "2026",
         "facultyWithStories": 70,
-        "storySources": 101,
+        "storySources": 148,
         "listedSourcesAttempted": 119,
         "facultyWithoutUrlsSearched": 18,
         "sourceOutcomes": {
@@ -19,9 +19,9 @@
     "sources": [
         {
             "url": "https://roars.dev/",
-            "checked": "2026-11-27",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Watch: VNN-COMP 2026 report and Amazon Build on Trainium press item (story added from the CEC article); other lines older history already covered."
+            "note": "Watch 2026-12-11: alumni lines only (Jahnvi MS 2026, Didier Ishimwe PhD 2026); already in students.json."
         },
         {
             "url": "https://nlp.cs.gmu.edu/",
@@ -37,21 +37,21 @@
         },
         {
             "url": "https://ari-lab-gmu.github.io/",
-            "checked": "2026-11-30",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Deep re-read incl. publications: UIST, scholarship stories already present; HRI honorable mention still held."
+            "note": "Watch 2026-12-11: new 10.1 item, an Amazon Research Award for \"Decision-Making Transparency for Robot Fleet Troubleshooting\"; story added (the lab page is the only source)."
         },
         {
             "url": "https://deep-learning-profiling-tools.github.io/CAT-Lab/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Deep re-read 2026-12-11: home, news list, and the LLMPROF SC 2026 story read; story added; AACL 2026 items skipped (second-tier venue)."
         },
         {
             "url": "https://people.cs.gmu.edu/~xiao/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Watch 2026-12-11: eleven IROS 2026 papers listed with PDFs; covered by robotixx-iros-corl-2026 (which says ten); no new honors."
         },
         {
             "url": "https://people.cs.gmu.edu/~zeng/",
@@ -157,15 +157,15 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~sqchen/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Backfill 2026-12-11: homepage and short bio read; Rising Star and Outstanding Research awards have no years, held."
         },
         {
             "url": "https://siminchen.site/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Backfill 2026-12-11: homepage read; S&P 2026 Distinguished Paper already in awards.json; UT Dallas David Daniel Thesis Award 2025 added (https://cs.utdallas.edu/33716/simin-chen-takes-home-david-daniel-thesis-award-for-research-on-trustworthy-machine-learning)."
         },
         {
             "url": "https://www.gmu.edu/profiles/cummings",
@@ -199,9 +199,9 @@
         },
         {
             "url": "https://socrates.name/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Watch 2026-12-11: teaching schedule lines only; no news."
         },
         {
             "url": "https://people.cs.gmu.edu/~carlotta/",
@@ -331,15 +331,15 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~tlatoza/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Backfill 2026-12-11: homepage and CV read; Department Outstanding Teaching Award 2022, ICSE 2023 Distinguished Paper, and VL/HCC 2021 Best Paper added to awards.json; IPSJ Distinguished Research Award 2020 and VL/HCC honorable mentions held."
         },
         {
             "url": "https://devx.cs.gmu.edu/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Deep re-read 2026-12-11: news list stops in 2020; nothing new."
         },
         {
             "url": "https://people.cs.gmu.edu/~lifei/",
@@ -379,9 +379,9 @@
         },
         {
             "url": "https://deerlab22030.github.io/deerlab/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Reviewed browser-rendered content; initial HTML alone did not expose the full page."
+            "note": "Deep re-read 2026-12-11 (browser-rendered): news through September 2026 already covered (CoRL, EMNLP, Shiwei Hong); nothing new."
         },
         {
             "url": "https://people.cs.gmu.edu/~sean/",
@@ -463,9 +463,9 @@
         },
         {
             "url": "https://sites.google.com/site/vivianmotti/welcome",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Watch 2026-12-11: podcast interview line; not news."
         },
         {
             "url": "https://sites.google.com/site/vivianmotti/hcd-lab",
@@ -661,9 +661,9 @@
         },
         {
             "url": "https://craigyuyu.github.io/home/group.html",
-            "checked": "2026-11-05",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Deep re-read 2026-12-11: group and alumni lists read; student awards already in students.json."
         },
         {
             "url": "https://mason.gmu.edu/~azaman6/",
@@ -733,9 +733,9 @@
         },
         {
             "url": "https://cec.gmu.edu/research/grants",
-            "checked": "2026-11-20",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Feeds + watch: Kai Zeng NSC SWIFT-ISAC story added; NCMS entry names a non-roster PI."
+            "note": "Watch 2026-12-11: new entry is a Jim Jones (not on the roster) DoD award; the feed reported no roster entry."
         },
         {
             "url": "https://cs.gmu.edu/about/news",
@@ -1309,15 +1309,15 @@
         },
         {
             "url": "https://cec.gmu.edu/news",
-            "checked": "2026-12-04",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Watch: items are a traffic-engineering student prize, a parking app, and a student cyber team; no roster-faculty story."
+            "note": "Watch 2026-12-11: new items are student stories (IEEE SPS scholarships are electrical engineering; Sreeya Batta baseball analytics); no roster faculty honors."
         },
         {
             "url": "https://cs.gmu.edu/news",
-            "checked": "2026-12-04",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Watch: new items are university-wide and non-CS; no CS faculty story."
+            "note": "Watch 2026-12-11: new items are university stories (Hull family, Yuntao Wu NIH award, student profile); no roster faculty honors."
         },
         {
             "url": "https://andrianmarcus.net",
@@ -1537,37 +1537,55 @@
         },
         {
             "url": "https://tvn.roars.dev/cv/cv.pdf",
-            "checked": "2026-12-04",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Watch: new CV lines are reference and publication entries (NSF awards, VNN-COMP, Amazon items) already covered; no news."
+            "note": "Backfill 2026-12-11: CV awards section read; every GMU-era honor is already in awards.json (pre-GMU best-paper and Humies awards skipped)."
         },
         {
             "url": "https://www.gmu.edu/news/all",
-            "checked": "2026-12-04",
+            "checked": "2026-12-11",
             "status": "checked",
-            "note": "Watch: no CS faculty story."
+            "note": "Watch 2026-12-11: new items have no roster faculty honors."
         },
         {
             "url": "https://phpathak.com",
             "checked": "2026-12-04",
             "status": "checked",
             "note": "Backfill 2026-12-04: homepage, group page, and CV read; MobiSys 2022 best paper added to awards.json; CCI/IDIA fellowships and per-paper DSAA/INC best papers skipped."
+        },
+        {
+            "url": "https://cs.gmu.edu/profiles/lluo4",
+            "checked": "2026-12-11",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-11: official bio read; no honors listed; her Distinguished Artifact Award is already in awards.json."
+        },
+        {
+            "url": "https://craigyuyu.github.io/home/honors.html",
+            "checked": "2026-12-11",
+            "status": "checked",
+            "note": "Read 2026-12-11 (linked from the group page): Best Poster Award, Construction Research Congress 2026 added as a story; other honors already in awards.json; IDIA P3 Faculty Fellowship 2023 has no matching awards category."
+        },
+        {
+            "url": "https://sites.google.com/view/songminkim",
+            "checked": "2026-12-11",
+            "status": "checked",
+            "note": "Backfill 2026-12-11: ICDCS 2018 Best Paper (at GMU) added to awards.json; MobiSys 2022/2024 awards are from his KAIST years (he left GMU in 2019) and were skipped."
         }
     ],
     "facultyWithoutSources": [
         {
             "person": "Ghada Abdelmoumin",
-            "checked": "2026-12-04",
+            "checked": "2026-12-11",
             "query": "\"Ghada Abdelmoumin\" George Mason University computer science",
             "status": "searched",
-            "note": "Re-searched 2026-12-04: GMU profile, Scholar, LinkedIn, and course syllabi only; no lab or personal site."
+            "note": "Re-searched 2026-12-11: GMU profile, Scholar, LinkedIn, ResearchGate, and schedules only; no lab or personal site."
         },
         {
             "person": "Archange Destiné",
-            "checked": "2026-12-04",
+            "checked": "2026-12-11",
             "query": "\"Archange Destiné\" George Mason University computer science",
             "status": "searched",
-            "note": "Searched 2026-12-04: GMU CEC profile (adestine), Scholar, LinkedIn only; no personal or lab site."
+            "note": "Re-searched 2026-12-11: GMU CEC profile, Scholar, LinkedIn only; no personal or lab site."
         },
         {
             "person": "Sapna Gambhir",
