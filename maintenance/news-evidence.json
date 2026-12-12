@@ -35,8 +35,8 @@
                 "Huzefa Rangwala"
             ],
             "sourceUrl": "https://rangwala.github.io/",
-            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source. 2026-12-04: retried (web search); a search found no GMU or Smithsonian page for the fellowships; the Scholar profile spells it 'Lawrence Cranberg' (not 'Cranberry'); still self-reported only.",
-            "lastTried": "2026-12-04"
+            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source. 2026-12-04: retried (web search); a search found no GMU or Smithsonian page for the fellowships; the Scholar profile spells it 'Lawrence Cranberg' (not 'Cranberry'); still self-reported only. 2026-12-11: retried; cina.gmu.edu and Scholar repeat the homepage claims (spelling \"Cranberry\" in two sources, \"Cranberg\" in the roster notes); still no GMU or Smithsonian source naming the awards.",
+            "lastTried": "2026-12-11"
         },
         {
             "title": "Ziwei Zhu: WSDM 2027 paper (Interpretable Classification via a Rule Network with Selective Logical Operators)",
@@ -62,26 +62,8 @@
                 "Lishan Yang"
             ],
             "sourceUrl": "https://lishanyang.github.io/",
-            "reason": "Homepage lists it as ICSE 2027 (5.0% acceptance); the ICSE 2027 research-track page did not list it on 2026-11-30 and the track/cycle is unconfirmed. Hold until the conference program or DOI confirms a research-track paper.",
-            "lastTried": "2026-11-30"
-        },
-        {
-            "title": "Missy Cummings: AIAA Fellow (2016)",
-            "people": [
-                "Missy Cummings"
-            ],
-            "sourceUrl": "https://www.gmu.edu/profiles/cummings",
-            "reason": "The official GMU profile says she is an AIAA Fellow without a year; a search result attributes 2016 to the AIAA Fellow roster, but aiaa.org returned 403 and the roster PDF has no text layer. No awards.json category fits (ACM and IEEE Fellows only). Hold until the year is read at AIAA.",
-            "lastTried": "2026-12-04"
-        },
-        {
-            "title": "Özlem Uzuner: Fellow, American College of Medical Informatics (2018)",
-            "people": [
-                "Özlem Uzuner"
-            ],
-            "sourceUrl": "https://amia.org/membership/ozlem-uzuner-phd",
-            "reason": "A search result attributes ACMI fellowship, elected 2018, to her AMIA profile; amia.org returned 403 and her GMU profile lists no honors. Hold until the AMIA or ACMI roster is read (Other Lifetime Achievement Awards).",
-            "lastTried": "2026-12-04"
+            "reason": "Homepage lists it as ICSE 2027 (5.0% acceptance); the ICSE 2027 research-track page did not list it on 2026-11-30 and the track/cycle is unconfirmed. Hold until the conference program or DOI confirms a research-track paper. 2026-12-11: retried by title and authors; no ICSE 2027 listing or DOI found (only a FORGE 2027 profile).",
+            "lastTried": "2026-12-11"
         },
         {
             "title": "Peter Denning (former): ACM Fellow, ACM Distinguished Service Award (1989), SIGCSE Outstanding Educator (1999), 2002 GMU SITE Best Teacher and Teaching Excellence Awards",
@@ -89,8 +71,26 @@
                 "Peter Denning"
             ],
             "sourceUrl": "https://nps.edu/faculty-profiles/-/cv/pjd",
-            "reason": "Only search snippets of his NPS CV were available (the CV text did not load) and the ACM Fellow year conflicts (1993 on the NPS CV, 1994 in the ACM database; awards.acm.org returned 403). Only awards won during his GMU years (1991-2002), such as the two 2002 Mason awards, would qualify. Hold until the NPS CV or ACM page can be read.",
-            "lastTried": "2026-12-04"
+            "reason": "Only search snippets of his NPS CV were available (the CV text did not load) and the ACM Fellow year conflicts (1993 on the NPS CV, 1994 in the ACM database; awards.acm.org returned 403). Only awards won during his GMU years (1991-2002), such as the two 2002 Mason awards, would qualify. Hold until the NPS CV or ACM page can be read. 2026-12-11: retried; the ACM Distinguished Service Award (1989) is confirmed by a 1999 ACM citation page (http://denninginstitute.com/pjd/citations/pjdoca99.html); ACM Fellow is 1994 on ACM text and 1993 on the Academy of Europe page; the 2002 Mason Best Teacher award has a single source. Still held for the ACM page.",
+            "lastTried": "2026-12-11"
+        },
+        {
+            "title": "Songqing Chen: Volgenau (VSE) Rising Star Faculty Research Award, CS Rising Star Faculty Research Award, and three CS Outstanding Research Awards",
+            "people": [
+                "Songqing Chen"
+            ],
+            "sourceUrl": "https://people.cs.gmu.edu/~sqchen/shortbio.html",
+            "reason": "His short bio names the awards without years (the official profile says three Outstanding Research Awards); no CV found. Hold until a CV or the department award lists give years. Added 2026-12-11.",
+            "lastTried": "2026-12-11"
+        },
+        {
+            "title": "Thomas LaToza: Distinguished Research Award, Information Processing Society of Japan (2020), and VL/HCC best paper honorable mentions (2019)",
+            "people": [
+                "Thomas LaToza"
+            ],
+            "sourceUrl": "https://people.cs.gmu.edu/~tlatoza/latoza-cv.pdf",
+            "reason": "CV lists them; the IPSJ award is attached to an ESEC/FSE industry paper and no IPSJ page was found; honorable mentions are not a category in awards.json. Added 2026-12-11.",
+            "lastTried": "2026-12-11"
         }
     ],
     "discrepancies": [
@@ -197,6 +197,18 @@
             "resolved": "2026-12-04",
             "outcome": "news: porfirio-nose-knows-hri-2026-honorable-mention",
             "evidence": "HRI 2026 awards page lists David Porfirio among the authors of the Nose Knows honourable mention: https://humanrobotinteraction.org/2026/award-nominees/"
+        },
+        {
+            "title": "Missy Cummings: AIAA Fellow (2016)",
+            "resolved": "2026-12-11",
+            "outcome": "awards: Missy Cummings, Other Lifetime Achievement Awards, Fellow AIAA 2016",
+            "evidence": "AIAA Fellow roster (Jan 2026) lists Mary L. (Missy) Cummings, 2016: https://aiaa.org/wp-content/uploads/2026/01/AIAA-Fellow-Roster_2026.pdf; AIAA Member Spotlight Feb 2016: https://aiaa.org/2016/02/18/aiaa-member-spotlight-february-2016/"
+        },
+        {
+            "title": "Özlem Uzuner: Fellow, American College of Medical Informatics (2018)",
+            "resolved": "2026-12-11",
+            "outcome": "awards: Özlem Uzuner, Other Lifetime Achievement Awards, Fellow ACMI 2018",
+            "evidence": "AMIA announcement of the 2018 fellow class (inducted November 2018): https://amia.org/news-publications/18-fellows-be-inducted-american-college-medical-informatics; ACMI 2018 cohort article: https://pmc.ncbi.nlm.nih.gov/articles/PMC7647249/"
         }
     ]
 }

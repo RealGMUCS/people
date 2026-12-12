@@ -1860,5 +1860,54 @@
     "Award": "Best Paper Award, ACM MobiSys 2022 - *OmniScatter: extreme sensitivity mmWave backscattering using commodity FMCW radar*",
     "Year": "2022",
     "Former": ""
+  },
+  {
+    "Name": "Missy Cummings",
+    "Category": "Other Lifetime Achievement Awards",
+    "Award": "Fellow, American Institute of Aeronautics and Astronautics (AIAA)",
+    "Year": "2016",
+    "Former": ""
+  },
+  {
+    "Name": "Özlem Uzuner",
+    "Category": "Other Lifetime Achievement Awards",
+    "Award": "Fellow, American College of Medical Informatics (ACMI)",
+    "Year": "2018",
+    "Former": ""
+  },
+  {
+    "Name": "Simin Chen",
+    "Category": "Dissertation Awards",
+    "Award": "David Daniel Thesis Award, University of Texas at Dallas",
+    "Year": "2025",
+    "Former": ""
+  },
+  {
+    "Name": "Thomas LaToza",
+    "Category": "Mason Awards",
+    "Award": "Department Outstanding Teaching Award",
+    "Year": "2022",
+    "Former": ""
+  },
+  {
+    "Name": "Thomas LaToza",
+    "Category": "Other Research Awards",
+    "Award": "Distinguished Paper Award, ICSE 2023 - *A Qualitative Study on the Implementation Design Decisions of Developers*",
+    "Year": "2023",
+    "Former": ""
+  },
+  {
+    "Name": "Thomas LaToza",
+    "Category": "Other Research Awards",
+    "Award": "Best Paper Award, IEEE VL/HCC 2021 - *Edit-run behavior in programming and debugging*",
+    "Year": "2021",
+    "Former": ""
+  },
+  {
+    "Name": "Song Min Kim",
+    "Category": "Other Research Awards",
+    "Award": "Best Paper Award, IEEE ICDCS 2018 - *Symbol-level Cross-technology Communication via Payload Encoding*",
+    "Year": "2018",
+    "Former": "yes"
   }
 ]

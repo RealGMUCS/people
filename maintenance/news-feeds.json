@@ -1,6 +1,6 @@
 {
     "_about": "Ids already reported by `npm run news:feeds` (scripts/news-feeds.ts), so each run lists only new NSF awards, CEC grants-list entries, and OpenAlex papers. Not a review log.",
-    "lastRun": "2026-12-04",
+    "lastRun": "2026-12-11",
     "seen": {
         "nsf": [
             "2537125",
@@ -11,6 +11,7 @@
             "2601681",
             "2610164",
             "2613889",
+            "2615914",
             "2622357",
             "2623086",
             "2626488",
