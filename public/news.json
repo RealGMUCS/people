@@ -6318,5 +6318,24 @@
         "sourceUrl": "https://mingrliu.github.io/awards.html",
         "lastModified": "2026-12-04",
         "lastVerified": "2026-12-04"
+    },
+    {
+        "id": "mohebbi-cec-teaching-excellence-2025",
+        "title": "Shima Mohebbi receives CEC Faculty Excellence Award for Teaching",
+        "summary": "Mohebbi's official George Mason profile lists the College of Engineering and Computing's 2025 Faculty Excellence Award for Teaching among her honors.",
+        "date": "2025",
+        "category": "faculty-achievement",
+        "people": [
+            "Shima Mohebbi"
+        ],
+        "tags": [
+            "CEC",
+            "Teaching",
+            "Faculty Excellence Award"
+        ],
+        "sourceName": "George Mason University profile",
+        "sourceUrl": "https://cs.gmu.edu/profiles/smohebbi",
+        "lastModified": "2026-12-07",
+        "lastVerified": "2026-12-07"
     }
 ]
