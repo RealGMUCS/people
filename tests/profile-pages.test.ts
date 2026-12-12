@@ -67,3 +67,26 @@ test('student profile pages resolve local portrait URLs from the site root', () 
     assert.ok(content.includes(`src="${portraitUrl}"`), 'portrait image should not resolve relative to /people/');
     assert.ok(content.includes(`"image":"${portraitUrl}"`), 'structured image metadata should use an absolute URL');
 });
+
+test('generated profile pages never emit schemeless external links', () => {
+    const peopleDir = path.join(root, 'public', 'people');
+    if (!fs.existsSync(peopleDir)) {
+        execFileSync(process.execPath, ['--import', 'tsx', 'scripts/generate-profile-pages.ts', '--dev'], { cwd: root });
+    }
+
+    const files = fs.readdirSync(peopleDir).filter(f => f.endsWith('.html'));
+    assert.ok(files.length > 500, `Expected > 500 profile files, got ${files.length}`);
+
+    for (const file of files) {
+        const content = fs.readFileSync(path.join(peopleDir, file), 'utf8');
+        const linksSection = content.match(/<nav class="links"[^>]*>([\s\S]*?)<\/nav>/);
+        if (!linksSection) continue;
+        const hrefs = [...linksSection[1].matchAll(/<a href="([^"]*)"/g)].map(m => m[1]);
+        for (const href of hrefs) {
+            // A schemeless href (e.g. "sites.google.com/...") is a RELATIVE path to a
+            // browser, not an absolute URL, so clicking it silently appends onto the
+            // current page's directory instead of navigating away.
+            assert.match(href, /^https?:\/\//, `${file} has a schemeless external link: ${href}`);
+        }
+    }
+});

@@ -1232,6 +1232,8 @@ h1 {
   padding: 0.9rem 0.75rem;
   box-shadow: 0 0 0 0.5px var(--border-color);
   border-radius: var(--radius-md);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 130px;
 }
 
 .entry-with-portrait {
