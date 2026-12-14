@@ -1,5 +1,5 @@
 {
-    "checked": "2026-11-05",
+    "checked": "2026-12-14",
     "dateRules": "Event date or dated primary announcement, retaining year/month/day precision; no inferred January 1 dates. NSF administrative transfer dates are not original award dates.",
     "heldCandidates": [
         {
@@ -8,8 +8,8 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi.",
-            "lastTried": "2026-12-04"
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi. 2026-12-14: retried (web search); still unconfirmed (no INFORMS PSOR slate naming her; INFORMS 2027 slate and board pages do not list her).",
+            "lastTried": "2026-12-14"
         },
         {
             "title": "NSF funds Kai Zeng’s secure ISAC work (resource grid obfuscation)",
@@ -17,8 +17,8 @@
                 "Kai Zeng"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
-            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-11-30: NSF Award API search by PI at George Mason since 2026-06-01 again found nothing; the entry is exactly $25,000 (not over the news threshold). 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry.",
-            "lastTried": "2026-12-04"
+            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-11-30: NSF Award API search by PI at George Mason since 2026-06-01 again found nothing; the entry is exactly $25,000 (not over the news threshold). 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry. 2026-12-14: retried (web search; NSF Award API by PI name and institution); still unconfirmed (no NSF record; no source naming the project).",
+            "lastTried": "2026-12-14"
         },
         {
             "title": "Gheorghe Tecuci: Volgenau School of Engineering Outstanding Research Faculty Award (2005)",
@@ -26,8 +26,8 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-11-30: page still returns 403. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read.",
-            "lastTried": "2026-12-04"
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-11-30: page still returns 403. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read. 2026-12-14: retried (web search); still unconfirmed (cec.gmu.edu awards page still 403 and its sitemasonry mirror unreachable; cs.gmu.edu/about/faculty-awards 404).",
+            "lastTried": "2026-12-14"
         },
         {
             "title": "Huzefa Rangwala: Lawrence Cranberry Faculty Fellow (2019-2024), Smithsonian Institution Fellow (2021), Outstanding Researcher Award (2018)",
@@ -44,17 +44,8 @@
                 "Ziwei Zhu"
             ],
             "sourceUrl": "https://zziwei.github.io/",
-            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news).",
-            "lastTried": "2026-11-27"
-        },
-        {
-            "title": "Kun Sun: NDSS 2024 Distinguished Paper Award (Heimdall, with Zhisheng Yan)",
-            "people": [
-                "Kun Sun"
-            ],
-            "sourceUrl": "https://csis.gmu.edu/ksun/",
-            "reason": "Sun's homepage claims it; the NDSS paper page (ndss-symposium.org) shows no award mention (2026-11-27). Hold until the NDSS award list confirms it.",
-            "lastTried": "2026-11-27"
+            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news). 2026-12-14: retried (web search); still unconfirmed (arXiv 2408.11918 names no venue; no WSDM 2027 accepted-papers list found).",
+            "lastTried": "2026-12-14"
         },
         {
             "title": "Lishan Yang: ICSE 2027 paper “Naturally Resilient Code” (with Bohan Zhang, Guanpeng Li)",
@@ -91,6 +82,33 @@
             "sourceUrl": "https://people.cs.gmu.edu/~tlatoza/latoza-cv.pdf",
             "reason": "CV lists them; the IPSJ award is attached to an ESEC/FSE industry paper and no IPSJ page was found; honorable mentions are not a category in awards.json. Added 2026-12-11.",
             "lastTried": "2026-12-11"
+        },
+        {
+            "title": "Yue Cheng (former): IEEE CS TCHPC Early Career Researchers Award for Excellence in HPC (2022) and Meta Research Award (2022)",
+            "people": [
+                "Yue Cheng"
+            ],
+            "sourceUrl": "https://tddg.github.io/",
+            "reason": "2026-12-14: Self-reported on his UVA homepage (both dated Sep 2022). The roster has him leaving GMU in 2022; hold until a source shows the awards were received while at Mason (month of the move, or the award body's announcement). The Amazon Research Award is dated Oct 2020 in his news list but 2021 in his bio; hold for the same reason. Samsung GRO 2023 is at UVA and not eligible.",
+            "lastTried": "2026-12-14"
+        },
+        {
+            "title": "Wing Lam: George Mason University Outstanding Research Rising Star Award (2024)",
+            "people": [
+                "Wing Lam"
+            ],
+            "sourceUrl": "https://people.cs.gmu.edu/winglam/personal/winglam-CV.pdf",
+            "reason": "2026-12-14: CV lists it as '2024 George Mason University Outstanding Research Rising Star Award (Institutional)'; the awarding unit (department, college, or university) is not stated and no Mason announcement was found. Hold for the exact award name.",
+            "lastTried": "2026-12-14"
+        },
+        {
+            "title": "Vivian Motti: Faculty Award 2024 Inclusive Excellence",
+            "people": [
+                "Vivian Motti"
+            ],
+            "sourceUrl": "https://sites.google.com/site/vivianmotti/resume",
+            "reason": "2026-12-14: Only a photo caption on her site; the awarding body and year of conferral are not stated. Hold for a Mason source.",
+            "lastTried": "2026-12-14"
         }
     ],
     "discrepancies": [
@@ -162,6 +180,12 @@
                 "Erion Plaku"
             ],
             "reason": "2026-12-04: ICAPS 2017 Best Robotics Track Paper (Le and Plaku) is confirmed on https://icaps17.icaps-conference.org/awards.html, but the roster has Plaku at GMU 2020-2023, so the award predates his Mason appointment."
+        },
+        {
+            "people": [
+                "Kun Sun"
+            ],
+            "reason": "2026-12-14: The NDSS 2024 Distinguished Paper Award is confirmed on https://www.ndss-symposium.org/ndss2024/ , but for \"Eavesdropping on Controller Acoustic Emanation for Keystroke Inference Attack in Virtual Reality\" (Luo, Nguyen, Farooq, Sun, Yan), not a paper called Heimdall; awards.json already has that row (Kun Sun, 2024). No news story: the award is outside the 18-month window."
         }
     ],
     "historicalCoverage": "Coverage is uneven because some faculty maintain deep news archives and others publish little news or have inaccessible/dead pages. Empty searches are not evidence that a person has no achievements.",

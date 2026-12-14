@@ -1,6 +1,6 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-12-11",
+    "lastModified": "2026-12-14",
     "summary": {
         "stories": 327,
         "earliestYear": "1994",
@@ -517,9 +517,9 @@
         },
         {
             "url": "https://dporfirio.github.io/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Deep re-read 2026-12-14, plus ARI Lab news (ari-lab-gmu.github.io): all dated items already in news.json."
         },
         {
             "url": "https://people.cs.gmu.edu/~richards/",
@@ -577,9 +577,9 @@
         },
         {
             "url": "https://gjstein.com/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "Deep re-read 2026-12-14: research highlights only; RA-L 2026 and ICRA 2026 papers already covered."
         },
         {
             "url": "https://people.cs.gmu.edu/~rtikekar/",
@@ -1345,9 +1345,9 @@
         },
         {
             "url": "https://cnslab.cs.gmu.edu",
-            "checked": "2026-12-04",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Deep re-read 2026-12-04: news page stops in 2019; no new items."
+            "note": "Deep re-read 2026-12-14 (WebFetch): newest item is Oct 2019; nothing recent."
         },
         {
             "url": "https://people.cs.gmu.edu/~johnsonb/docs/CV.pdf",
@@ -1441,9 +1441,9 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~kosecka",
-            "checked": "2026-11-23",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Read via WebFetch 2026-11-23 (thin page): service roles only (ECCV 2026 General Chair); no eligible news."
+            "note": "Thin page read via WebFetch 2026-12-14: ECCV 2026 general chair and TPAMI AEiC are service roles; no news."
         },
         {
             "url": "https://people.cs.gmu.edu/~menasce",
@@ -1471,9 +1471,9 @@
         },
         {
             "url": "https://github.com/MingruiLiu-ML-Lab",
-            "checked": "2026-11-16",
-            "status": "unavailable",
-            "note": "HTTP 403; Wayback unreachable. Retry next run."
+            "checked": "2026-12-14",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-14 (WebFetch; curl gets 403): only repo labels for ICML/ICLR 2026, already covered by stories."
         },
         {
             "url": "https://content.gmu.edu/news/2025-10/george-mason-faculty-awarded-14-grants-4-va",
@@ -1495,9 +1495,9 @@
         },
         {
             "url": "https://ateniese.github.io",
-            "checked": "2026-12-04",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Deep re-read 2026-12-04: no new items; honors listed on the page are already in awards.json."
+            "note": "Deep re-read 2026-12-14: bio and press list; honors already in awards.json; nothing new."
         },
         {
             "url": "https://mohebbilab.cec.gmu.edu",
@@ -1561,15 +1561,15 @@
         },
         {
             "url": "https://craigyuyu.github.io/home/honors.html",
-            "checked": "2026-12-11",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Read 2026-12-11 (linked from the group page): Best Poster Award, Construction Research Congress 2026 added as a story; other honors already in awards.json; IDIA P3 Faculty Fellowship 2023 has no matching awards category."
+            "note": "Baseline read 2026-12-14: every honor since 2020 already in awards.json/news.json."
         },
         {
             "url": "https://sites.google.com/view/songminkim",
-            "checked": "2026-12-11",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Backfill 2026-12-11: ICDCS 2018 Best Paper (at GMU) added to awards.json; MobiSys 2022/2024 awards are from his KAIST years (he left GMU in 2019) and were skipped."
+            "note": "Baseline read 2026-12-14: Song Min Kim (KAIST) is former GMU faculty (2016-2019); listed awards are at KAIST, none at Mason."
         }
     ],
     "facultyWithoutSources": [
