@@ -1,5 +1,265 @@
 [
     {
+        "id": "roars-iclr-2027",
+        "title": "ICLR 2027 accepts two ROARS papers on neural network verification",
+        "summary": "Hai Duong, Thanh Le and ThanhVu Nguyen developed ZonoGPT to verify classifiers based on GPT-2. With Nguyen Ho, they also developed mBFV to check whether neural networks remain robust when bits flip in multiple parameters.",
+        "date": "2026-12-17",
+        "category": "paper",
+        "people": [
+            "ThanhVu (Vu) Nguyen",
+            "Hai Duong",
+            "Thanh Le",
+            "Nguyen Ho"
+        ],
+        "tags": [
+            "ICLR",
+            "ROARS",
+            "ZonoGPT",
+            "mBFV",
+            "Neural network verification"
+        ],
+        "sourceName": "Thanh Le’s research page",
+        "sourceUrl": "https://thanhle.xyz/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "yang-discofi-2026",
+        "title": "DiscoFI finds hardware faults that can disrupt autonomous driving",
+        "summary": "Daehyun Lee, Yu Sun, Lishan Yang and collaborators published DiscoFI in Proceedings of the ACM on Measurement and Analysis of Computing Systems. The method uses shifts in predicted paths to identify which faults to test in a driving simulator.",
+        "date": "2026-12-02",
+        "category": "paper",
+        "people": [
+            "Lishan Yang",
+            "Daehyun Lee",
+            "Yu Sun"
+        ],
+        "tags": [
+            "SIGMETRICS",
+            "POMACS",
+            "Autonomous driving",
+            "Fault injection"
+        ],
+        "sourceName": "ACM",
+        "sourceUrl": "https://doi.org/10.1145/3857365",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-vnncomp-report-2026",
+        "title": "ThanhVu Nguyen and colleagues publish the VNN-COMP 2026 report",
+        "summary": "The organizers of the seventh neural network verification competition compare how quickly tools solve the same benchmarks on identical hardware. The report documents the rules, results and lessons from this year’s competition.",
+        "date": "2026-11-18",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "VNN-COMP",
+            "ROARS",
+            "Neural network verification"
+        ],
+        "sourceName": "VNN-COMP 2026 report on arXiv",
+        "sourceUrl": "https://arxiv.org/abs/2611.24114",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-vietprofs-2026",
+        "title": "ROARS launches VietProfs",
+        "summary": "ThanhVu Nguyen’s lab released VietProfs, a searchable directory of Vietnamese professors, researchers and scientists worldwide.",
+        "date": "2026-08",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "VietProfs",
+            "ROARS",
+            "Academic directories"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "porfirio-isl-2026",
+        "title": "ARI Lab releases Interaction Specification Language 1.1",
+        "summary": "David Porfirio’s lab released version 1.1 of ISL, which represents robot programs as goal automata so developers can test and analyze robot application development tools.",
+        "date": "2026-02-17",
+        "category": "research",
+        "people": [
+            "David Porfirio"
+        ],
+        "tags": [
+            "Robotics",
+            "ISL",
+            "Human-robot interaction"
+        ],
+        "sourceName": "ARI Lab",
+        "sourceUrl": "https://ari-lab-gmu.github.io/",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "stein-dhakal-ral-2026",
+        "title": "Roshan Dhakal leads study on how robots can plan ahead when moving objects",
+        "summary": "IEEE Robotics and Automation Letters accepted Dhakal’s paper on how robots can rearrange objects with future tasks in mind. His coauthors include Gregory Stein and Xuesu Xiao.",
+        "date": "2026-02",
+        "category": "paper",
+        "people": [
+            "Gregory Stein",
+            "Xuesu Xiao",
+            "Roshan Dhakal"
+        ],
+        "tags": [
+            "RA-L",
+            "Robotics",
+            "Task and motion planning"
+        ],
+        "sourceName": "Gregory Stein’s homepage",
+        "sourceUrl": "https://gjstein.com/",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-bibtex-2026",
+        "title": "ROARS releases a searchable BibTeX viewer",
+        "summary": "ThanhVu Nguyen’s lab released a web app that lets readers load a BibTeX file, search publications and group them by year or type.",
+        "date": "2026-01",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "BibTeX",
+            "ROARS",
+            "Research software"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-jahnvi-ms-2026",
+        "title": "Jahnvi graduates from Mason and begins doctoral study at Stevens",
+        "summary": "ROARS reports that Jahnvi completed her MS at George Mason and is pursuing a PhD in systems engineering at Stevens Institute of Technology.",
+        "date": "2026",
+        "category": "graduation",
+        "people": [
+            "ThanhVu (Vu) Nguyen",
+            "Jahnvi"
+        ],
+        "tags": [
+            "MS",
+            "ROARS",
+            "Systems engineering"
+        ],
+        "sourceName": "ROARS Lab alumni",
+        "sourceUrl": "https://roars.dev/#people",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-cspicks-2025",
+        "title": "ROARS launches CSPicks for prospective CS PhD students",
+        "summary": "ThanhVu Nguyen’s lab released CSPicks to help prospective students explore computer science faculty and PhD programs.",
+        "date": "2025-12",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "CSPicks",
+            "ROARS",
+            "PhD programs"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "ishimwe-nguyen-ssbse-2025",
+        "title": "Didier Ishimwe and ThanhVu Nguyen win an SSBSE Best Paper Award",
+        "summary": "The International Symposium on Search Based Software Engineering recognized their paper on using language models to guide fuzzing toward inputs that trigger pathological program behavior.",
+        "date": "2025-09",
+        "category": "paper-award",
+        "people": [
+            "ThanhVu (Vu) Nguyen",
+            "Didier Ishimwe"
+        ],
+        "tags": [
+            "SSBSE",
+            "ROARS",
+            "Best Paper",
+            "Fuzzing"
+        ],
+        "sourceName": "SSBSE 2025",
+        "sourceUrl": "https://ssbse.com/2025/",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "nguyen-nvidia-grant-2025",
+        "title": "NVIDIA awards ThanhVu Nguyen a DGX Spark system",
+        "summary": "Nguyen received the hardware through NVIDIA’s Academic Grant Program for his research at George Mason.",
+        "date": "2025-09",
+        "category": "grant",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "NVIDIA",
+            "ROARS",
+            "DGX Spark"
+        ],
+        "sourceName": "ThanhVu Nguyen’s CV",
+        "sourceUrl": "https://tvn.roars.dev/cv/cv.pdf",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "nguyen-acm-senior-member-2025",
+        "title": "ACM names ThanhVu Nguyen a Senior Member",
+        "summary": "The Association for Computing Machinery elevated Nguyen to Senior Member in July 2025.",
+        "date": "2025-07",
+        "category": "faculty-achievement",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "ACM",
+            "Senior Member",
+            "ROARS"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "nguyen-ieee-senior-member-2025",
+        "title": "IEEE names ThanhVu Nguyen a Senior Member",
+        "summary": "The Institute of Electrical and Electronics Engineers elevated Nguyen to Senior Member in April 2025.",
+        "date": "2025-04",
+        "category": "faculty-achievement",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "IEEE",
+            "Senior Member",
+            "ROARS"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
         "id": "pathak-nsf-nextg-backscatter-2026",
         "title": "NSF funds Pathak's ultra-low-power IoT work with NextG networks",
         "summary": "Parth Pathak receives a collaborative NSF NeTS award to develop high-speed, ultra-low-power backscatter IoT devices that work with 5G and next-generation networks. NSF's award to George Mason is $250,000, starting December 15, 2026.",
@@ -1421,13 +1681,14 @@
     },
     {
         "id": "roars-neurips-2026",
-        "title": "ROARS Lab paper accepted at NeurIPS 2026",
-        "summary": "Hai Duong leads a NeurIPS 2026 research paper on using reinforcement learning to aid neural network verification.",
+        "title": "NeurIPS accepts ROARS paper on reinforcement learning for verification",
+        "summary": "Co-first authors Hai Duong and Thanh Le worked with ThanhVu Nguyen to use reinforcement learning to guide branching decisions in NeuralSAT.",
         "date": "2026-09",
         "category": "paper",
         "people": [
             "ThanhVu (Vu) Nguyen",
-            "Hai Duong"
+            "Hai Duong",
+            "Thanh Le"
         ],
         "tags": [
             "NeurIPS",
@@ -1436,8 +1697,8 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "zhang-ndss-ccs-tosem-2026",
@@ -1642,9 +1903,9 @@
     },
     {
         "id": "porfirio-uist-2026",
-        "title": "Puqi Zhou paper accepted at UIST 2026",
-        "summary": "Puqi Zhou has a paper accepted at the 2026 ACM Symposium on User Interface Software and Technology.",
-        "date": "2026-08",
+        "title": "UIST accepts Puqi Zhou’s paper on robot operator attention",
+        "summary": "Puqi Zhou and coauthors including David Porfirio developed Attune, a tool that lets robot operators annotate their own attention patterns.",
+        "date": "2026-08-09",
         "category": "paper",
         "people": [
             "David Porfirio",
@@ -1656,8 +1917,8 @@
         ],
         "sourceName": "ARI Lab",
         "sourceUrl": "https://ari-lab-gmu.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "shuochao-mobicom-2026",
@@ -2116,12 +2377,13 @@
     {
         "id": "roars-cvpr-highlight-2026",
         "title": "Vision verification paper selected as CVPR Highlight",
-        "summary": "ROARS Lab reports a CVPR 2026 Highlight for Hai Duong’s research paper on verifying AI-based computer vision systems.",
+        "summary": "CVPR selected the ROARS paper on verifying neural network robustness under dual perturbations as a 2026 Highlight. Hai Duong and Thanh Le are among the authors.",
         "date": "2026-04",
         "category": "paper-award",
         "people": [
             "ThanhVu (Vu) Nguyen",
-            "Hai Duong"
+            "Hai Duong",
+            "Thanh Le"
         ],
         "tags": [
             "CVPR",
@@ -2130,8 +2392,8 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "liu-icml-2026",
@@ -2295,7 +2557,7 @@
     {
         "id": "ishimwe-dissertation-defense-2026",
         "title": "Didier Ishimwe defends his dissertation",
-        "summary": "ROARS Lab celebrates Didier Ishimwe’s dissertation defense on complexity analysis, marking its second PhD alumnus.",
+        "summary": "Didier Ishimwe defended his dissertation on complexity analysis in April. ROARS now lists him as a 2026 PhD graduate at Experian.",
         "date": "2026-04",
         "category": "graduation",
         "people": [
@@ -2309,8 +2571,8 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "crawshaw-phd-dissertation-award-2026",
@@ -2484,12 +2746,13 @@
     {
         "id": "roars-fse-2026",
         "title": "Structural robustness paper accepted at FSE 2026",
-        "summary": "Hai Duong’s FSE 2026 research paper formalizes and verifies structural robustness properties of AI systems.",
+        "summary": "Hai Duong, Thanh Le and colleagues show how to formalize and verify structural robustness properties of deep neural networks.",
         "date": "2026-01",
         "category": "paper",
         "people": [
             "ThanhVu (Vu) Nguyen",
-            "Hai Duong"
+            "Hai Duong",
+            "Thanh Le"
         ],
         "tags": [
             "FSE",
@@ -2498,8 +2761,8 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "liu-iclr-2026",
@@ -2647,7 +2910,7 @@
         "id": "puqi-zhou-doctoral-scholarship-2026",
         "title": "Puqi Zhou earns Doctoral Research Scholarship",
         "summary": "ARI Lab congratulates Puqi Zhou on receiving George Mason’s 2026–2027 Doctoral Research Scholarship.",
-        "date": "2026",
+        "date": "2026-05-18",
         "category": "student-achievement",
         "people": [
             "David Porfirio",
@@ -2659,8 +2922,8 @@
         ],
         "sourceName": "Autonomous Robot Interaction Lab",
         "sourceUrl": "https://ari-lab-gmu.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "mohebbi-iise-sustainability-teaching-2026",
