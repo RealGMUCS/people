@@ -35,7 +35,7 @@ type Source = { url: string; kind: Kind; people: string[] };
 
 // Department news pages credit people the faculty sites may not mention.
 // gmu.edu/news/all lists every university headline; the model reads only the new ones.
-const DEPARTMENT = ['https://cs.gmu.edu/news/', 'https://cec.gmu.edu/news', 'https://www.gmu.edu/news/all'];
+const DEPARTMENT = ['https://cs.gmu.edu/about/news', 'https://cec.gmu.edu/news', 'https://www.gmu.edu/news/all'];
 
 function watchList(): Source[] {
     const faculty = read('public/faculty.json') as Record<string, string>[];

@@ -14,14 +14,20 @@ empty lab field means the person has no research group. Historical stories invol
 faculty are eligible when the event occurred at Mason; do not import their new employer's news.
 
 For a requested full pass, continue until every available source is checked or has a documented
-access problem, and every faculty member without a source has a documented discovery attempt.
+access problem, and every current faculty member has a documented web search or blocker.
 For a bounded pass, stop at the requested cap and report coverage and remaining work. A checked
 source with no eligible stories is a valid result. Do not claim a complete audit from the initial
 seed. The scheduled `news` routine (twice a week) covers every faculty page with
 `npm run news:watch`, which reports only text that is new since its last snapshot, plus
-`npm run news:feeds` for new NSF awards, CEC grants-list entries, and flagship-venue papers (§2 step 4 sources), and reads the
+`npm run news:feeds` for new NSF awards, CEC grants-list entries, and flagship-venue papers (§2, homepage review step 4), and reads the
 changes under [AUTOMATION.md](AUTOMATION.md), "Faculty news and honors", together with the honors
 playbook; its caps and PR handoff take precedence.
+
+Also check [CS news](https://cs.gmu.edu/about/news), [CEC news](https://cec.gmu.edu/news) and [Mason news](https://www.gmu.edu/news/all) for student achievements on every pass.
+Open the articles to identify CS students even when the headline omits their major.
+Include undergraduate and graduate projects, competition results, awards and other significant achievements even when no faculty member appears in the article.
+Verify a Mason CS connection, credit the students and their teammates, and distinguish coaches and advisors from contestants.
+Do not create a roster entry solely to link a story.
 
 ## 1. Build the queue
 
@@ -45,6 +51,33 @@ emeritus faculty. Record held candidates, conflicting years, and exclusions in
 
 ## 2. Read each person's sources
 
+### Search the web by faculty name
+
+Search every current faculty member in a full pass, including people with active websites, unchanged pages, shared labs or no listed URL.
+A homepage check, CV, feed result or shared lab review does not count as an individual web search.
+Use `nextWebSearches` from `npm run news:sources -- --limit 15` for a scheduled batch and repeat the queue for a full pass.
+The queue covers all non-staff faculty who have not left Mason, including affiliates and emeriti.
+It puts never-searched names first, then the oldest searches.
+
+1. Search the full name in quotes with “George Mason” or “GMU” and the review window from §1.
+   Run a Mason search (e.g., `site:gmu.edu "Amarda Shehu" AI initiative`) and a broader search (e.g., `"Missy Cummings" "George Mason" robotics research -site:gmu.edu`).
+   Try documented name variants such as Mary Cummings or a middle initial, and a research topic to disambiguate common names.
+2. Check university and partner announcements, professional societies, funders, conference programs, government records, independent reporting and the faculty member’s published work.
+   Look for significant appointments, new programs, public testimony based on research, substantive coverage of specific findings, grants, awards and student collaborators.
+   A passing mention, routine quote, event listing or generic institutional ranking alone does not qualify.
+3. Open the original source and confirm the person's role, Mason affiliation at the time and date.
+   A hearing agenda establishes a scheduled appearance.
+   Check the transcript or recording before reporting testimony.
+   Apply §§3–5, including the publication rules, to all discoveries.
+   Merge duplicate coverage of a milestone and hold uncertain candidates with evidence.
+4. In `maintenance/news-scan.json`, set `webSearches["Full Roster Name"]` to the actual search date (`YYYY-MM-DD`) after completing both searches, even when nothing qualifies.
+   Log pages read in `sources` as usual.
+   Leave the previous date in place for an incomplete search and report the blocker.
+   Account for every assigned name in the handoff, including no results and duplicates.
+   Use `--from` with the latest open news PR’s scan log when continuing its queue.
+
+### Review homepage, lab and linked sources
+
 1. Read the homepage and distinct lab homepage, including collapsed older-news sections.
 2. Follow linked news/archive pages, lab members/alumni, and relevant project announcements.
 3. For promising stories, follow the specific announcement, conference award list, university
@@ -66,7 +99,8 @@ emeritus faculty. Record held candidates, conflicting years, and exclusions in
 
 Include concrete achievements with a named Mason connection:
 
-- Faculty honors, fellowships, major recognition, and significant promotions.
+- Faculty honors, fellowships, major recognition, significant promotions and appointments.
+- New academic or public programs with a documented faculty contribution, substantive research coverage and research-based testimony before public bodies.
 - Best/distinguished/test-of-time paper awards and explicitly identified spotlights or highlights.
 - New research grants, industry awards, and gifts with an explicit recipient and funder.
 - Completed student defenses and graduations; meaningful placements when publicly announced.
@@ -123,7 +157,8 @@ Keep four-space JSON indentation and this exact key order (enforced by `validate
 | `summary` | One or two original sentences; state what happened and to whom. |
 | `date` | Supported event date or dated announcement, `YYYY-MM-DD`, `YYYY-MM`, or `YYYY`. Preserve the source's precision. Never invent January 1 or use the scan date as the event date. |
 | `category` | `faculty-achievement`, `paper-award`, `paper`, `grant`, `graduation`, `job`, `student-achievement`, or `research`. Use `paper` for publications/acceptances, `paper-award` for paper distinctions, `job` for announced jobs/placements, and `research` for broader research highlights or software. For combined milestones, use the primary event (e.g., `graduation` for a defense that also announces a job). |
-| `people` | Unique full-name strings, including at least one exact faculty roster name. Include actual recipients and supported faculty connections. Unlisted people display without a profile link. |
+| `people` | List each participant once, using roster spellings when available. Include a roster faculty member or supply `students`. |
+| `students` | Optional nonempty subset of `people` naming the student participants, including teammates outside CS. Supply it for student-only stories and students missing from the roster. When omitted, the page identifies students from the roster. |
 | `tags` | Short searchable topics, funders, venues, or award names; unique strings. |
 | `sourceName` | Readable primary-source name, such as a lab, faculty homepage, university, or funder. |
 | `sourceUrl` | Working absolute HTTP(S) link supporting the claim; prefer a specific story. |

@@ -376,15 +376,17 @@ open `[scheduled:news]` PR exists, continue after it: save its snapshot
 `--from "$TMPDIR/news-watch.json"` below, do the same for `maintenance/news-feeds.json`, and pass
 its `rotation.json` to `next-batch` (convention 3). Branch from fresh `origin/main`, not from that
 PR.
+Carry forward the open news PR’s `maintenance/news-scan.json` dates and source notes.
+Use `--from` with that scan log for all `news:sources` calls when continuing the queue.
 
 **Finish every pass.** A run has no time pressure (the whole routine fits well inside one
-session), so don't open the PR until all six passes are done. Skipping or shortening a pass is
+session), so don't open the PR until all seven passes are done. Skipping or shortening a pass is
 allowed only for a named blocker (a tool error, a 403 on every fallback), recorded in the PR body
 under "Blocked". "Scanned for keywords" is not reading. The PR body starts with this checklist,
 each line ticked or followed by its blocker: `[ ] 1 watch`, `[ ] 2 feeds`, `[ ] 3 held`,
-`[ ] 4 deep re-read`, `[ ] 5 backfill`, `[ ] 6 no-URL`.
+`[ ] 4 deep re-read`, `[ ] 5 backfill`, `[ ] 6 no-URL`, `[ ] 7 faculty web searches`.
 
-Each run does six passes:
+Each run does seven passes:
 
 1. **Watch.** `npm run news:watch -- --write --report "$TMPDIR/news-watch-report.json"`. For each
    entry in the report:
@@ -405,10 +407,15 @@ Each run does six passes:
      in the PR body once. Don't retry.
    - `failed`: retry once (Wayback for `people.cs.gmu.edu`), then list it as blocked. The snapshot
      keeps the old hashes, so the next run diffs it again.
+
+   Check the [CS](https://cs.gmu.edu/about/news), [CEC](https://cec.gmu.edu/news) and [Mason](https://www.gmu.edu/news/all) news listings for student stories on every run, including the initial baseline.
+   Open promising stories even when the headline omits the department or a faculty name.
+   Include CS undergraduates, graduate students and competition teams without a named faculty member.
+   Follow the playbook’s `people` and `students` rules so participants link to their profiles or news searches.
+   Distinguish contestants from coaches and reporters, and verify site versus overall results against official standings.
    Record each page you read in `news-scan.json` (today's date, status, a short note). Unchanged
    pages need no entry; the snapshot shows when they were last fetched.
-   If the report's `since` is empty (no snapshot yet), this run only creates the baseline: don't
-   read the `baseline` pages. The 2026-11-05 historical news pass and the honors backfill cover
+   If the report's `since` is empty, skip the other `baseline` pages on this first watch. The 2026-11-05 historical news pass and the honors backfill cover
    what they held.
 2. **Feeds.** `npm run news:feeds -- --write --report "$TMPDIR/news-feeds-report.json"`. Every
    item is a primary record with a date and a permalink; items marked `inNews` are already
@@ -467,6 +474,13 @@ Each run does six passes:
    and search their full name with GMU, lab, and news; note what you found in the PR body. A
    confirmed homepage or lab is a `Likely wrong Website:` side finding, not a roster edit here.
 
+7. **Faculty web searches.** Run `npm run news:sources -- --limit 15` and search each person in `nextWebSearches` following [the news playbook §2](collect_faculty_news.md#search-the-web-by-faculty-name).
+   Search Mason and external sources independently of the watch, feeds and honors backfill, even when those passes found no changes.
+   Also follow timely leads for anyone outside the batch.
+   Include the two names from pass 6, searching each name only once if the lists overlap.
+   Record completed searches by roster name in `maintenance/news-scan.json` under `webSearches`.
+   A blocked search stays due.
+
 Cap: one PR with at most 25 added or corrected `news.json` stories and at most 15 added or
 corrected `awards.json` rows, each with its source URL. If the changes would exceed that, take the
 newest first and list the rest in the PR body; the next run won't see those lines again, so
@@ -488,7 +502,9 @@ a table with one row per changed, baseline, or re-read page (URL, kind, people, 
 were, stories/awards added or "none: <reason>"); one row per feed item (grant or paper, people,
 result); the held candidates tried and what became of them; the backfill table (person, what was read, what
 was found) while the backfill runs; every story and awards row added or changed with its source
-URL; blocked pages; and the no-URL searches. Feed items over the cap go in `news-evidence.json`
+URL; blocked pages; and the no-URL searches.
+Include a row for each faculty web search with name, queries, evidence URLs and outcome, plus the student stories considered and reasons for exclusions.
+Feed items over the cap go in `news-evidence.json`
 as held candidates (the feed state already marks them seen). If a named blocker stops a pass,
 list the pages or items it left as held candidates (URL and their new lines) so the next run
 reads them, and set the backfill cursor to the first person you didn't finish.

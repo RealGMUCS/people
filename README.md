@@ -146,11 +146,11 @@ MIT
 
 ### Faculty & Student News
 
-[`news.html`](news.html) uses the directory search interface for sourced research, award, grant,
-graduation, and student achievement stories. Search by `person:`, `category:`, `year:`, `topic:`,
-`source:`, or `title:`, and filter by category/year. The faculty-group dropdown defaults to
-CS faculty; choose All faculty to include affiliates. Shared stories appear when at least one
-named faculty member belongs to the selected group. Search and filter URLs can be shared.
+The build renders every story in [`news.html`](news.html) with a permanent link.
+The default view includes CS faculty and students, including student teams without a named faculty advisor.
+Choose **All news including affiliates** for the full archive.
+Search by `person:`, `student:`, `category:`, `year:`, `topic:`, `source:`, or `title:`.
+Student names link to directory profiles when available and otherwise open a search for that student’s news.
 
 Stories live in `public/news.json`; dates retain the source’s year/month/day precision. The
 historical collection draws on faculty/lab archives, university announcements, NSF records,
@@ -158,5 +158,5 @@ and award-body lists. Coverage and access failures are recorded in `maintenance/
 held candidates and conflicting dates are in `maintenance/news-evidence.json`. This is a curated
 archive, and some historical milestones may still be missing. Follow
 [`TASKS/collect_faculty_news.md`](TASKS/collect_faculty_news.md) to expand it.
-`npm run news:sources -- --limit 10` lists the next deduplicated homepage/lab sources and faculty
-without URLs, using `maintenance/news-scan.json` to track coverage. No recurring job is scheduled.
+`npm run news:sources -- --limit 10` lists the next homepage and lab sources, faculty without URLs and the next individual faculty web searches.
+The [twice-weekly news routine](TASKS/AUTOMATION.md#faculty-news-and-honors-news) tracks website reviews and web searches separately in `maintenance/news-scan.json`.

@@ -2247,3 +2247,19 @@ a.award-person:hover {
   outline: 2px solid var(--focus-ring);
   outline-offset: 3px;
 }
+
+.news-page:not(.news-ready) :is(#controls, #examples, #clear-news-filters, .news-tags) {
+  display: none;
+}
+.news-permalink {
+  margin-left: auto;
+  color: var(--bamboo-green);
+}
+.news-entry:target {
+  scroll-margin-top: 1rem;
+  box-shadow: inset 3px 0 var(--bamboo-green);
+}
+/* Fragment navigation needs actual card heights above the target. */
+#news-results:has(.news-entry:target) .news-entry {
+  content-visibility: visible;
+}

@@ -28,13 +28,14 @@ export interface NewsItem {
     date: string;
     category: NewsCategory;
     people: string[];
+    students?: string[];
     tags: string[];
     sourceName: string;
     sourceUrl: string;
     lastModified: string;
     lastVerified: string;
 }
-export const NEWS_FIELDS = ['id', 'title', 'summary', 'date', 'category', 'people', 'tags', 'sourceName', 'sourceUrl', 'lastModified', 'lastVerified'];
+export const NEWS_FIELDS = ['id', 'title', 'summary', 'date', 'category', 'people', 'students', 'tags', 'sourceName', 'sourceUrl', 'lastModified', 'lastVerified'];
 
 // A source may give a year, a month, or a day. Never manufacture date precision.
 export function validNewsDate(value: string): boolean {
@@ -52,9 +53,12 @@ export function formatNewsDate(value: string): string {
     const date = new Date(`${value.length === 7 ? `${value}-01` : value}T00:00:00Z`);
     return (value.length === 10 ? NEWS_DAY_FORMAT : NEWS_MONTH_FORMAT).format(date);
 }
-export function newsField(item: NewsItem, key: string): string {
+export type SearchableNews = Omit<NewsItem, 'sourceUrl' | 'lastModified' | 'lastVerified'>;
+
+export function newsField(item: SearchableNews, key: string): string {
     switch (key) {
         case 'person': case 'name': return item.people.join(' ');
+        case 'student': return item.students?.join(' ') || '';
         case 'category': return `${item.category} ${NEWS_CATEGORIES[item.category]}`;
         case 'year': return item.date.slice(0, 4);
         case 'topic': return item.tags.join(' ');
@@ -69,11 +73,11 @@ export function csNewsFacultyNames(rows: Record<string, string>[]): Set<string> 
         .map(row => `${row['First Name'] || ''} ${row['Last Name'] || ''}`.trim())
         .filter(Boolean));
 }
-export function filterNews(items: NewsItem[], options: { query?: string; scope?: string; category?: string; year?: string; sort?: string; facultyNames?: ReadonlySet<string> }): NewsItem[] {
+export function filterNews<T extends SearchableNews>(items: T[], options: { query?: string; scope?: string; category?: string; year?: string; sort?: string; facultyNames?: ReadonlySet<string> }): T[] {
     const query = normalizeText((options.query || '').trim().replace(/^#/, ''));
-    const dateKey = (item: NewsItem) => item.date.length === 4 ? `${item.date}-01-01` : item.date.length === 7 ? `${item.date}-01` : item.date;
+    const dateKey = (item: SearchableNews) => item.date.length === 4 ? `${item.date}-01-01` : item.date.length === 7 ? `${item.date}-01` : item.date;
     return items.filter(item =>
-        (!options.facultyNames || item.people.some(name => options.facultyNames!.has(name))) &&
+        (!options.facultyNames || item.students?.length || item.people.some(name => options.facultyNames!.has(name))) &&
         (!options.category || options.category === 'all' || item.category === options.category) &&
         (!options.year || options.year === 'all' || item.date.startsWith(options.year)) &&
         (!query || normalizeText(newsField(item, options.scope || '')).includes(query))
@@ -93,17 +97,24 @@ export function validateNews(data: unknown, facultyNames: Set<string>): string[]
         if (!row || typeof row !== 'object' || Array.isArray(row)) {
             errors.push(`${prefix}: expected an object`); return;
         }
-        if (Object.keys(row).join('|') !== NEWS_FIELDS.join('|')) errors.push(`${prefix}: fields must match NEWS_FIELDS in order`);
-        for (const key of NEWS_FIELDS.filter(k => !['people', 'tags'].includes(k))) {
+        const fields = NEWS_FIELDS.filter(key => key !== 'students' || Object.hasOwn(row, key));
+        if (Object.keys(row).join('|') !== fields.join('|')) errors.push(`${prefix}: fields must match NEWS_FIELDS in order`);
+        for (const key of fields.filter(k => !['people', 'students', 'tags'].includes(k))) {
             if (typeof row[key] !== 'string' || !row[key].trim()) errors.push(`${prefix}: ${key} must be a nonempty string`);
         }
         if (typeof row.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.id) || ids.has(row.id)) errors.push(`${prefix}: invalid or duplicate id`);
         ids.add(row.id);
         if (!Object.hasOwn(NEWS_CATEGORIES, row.category)) errors.push(`${prefix}: unknown category`);
-        for (const key of ['people', 'tags']) {
+        for (const key of fields.filter(k => ['people', 'students', 'tags'].includes(k))) {
             if (!Array.isArray(row[key]) || row[key].length === 0 || row[key].some((v: unknown) => typeof v !== 'string' || !v.trim()) || new Set(row[key]).size !== row[key].length) errors.push(`${prefix}: ${key} must be a nonempty array of unique strings`);
         }
-        if (!Array.isArray(row.people) || !row.people.some((name: string) => facultyNames.has(name))) errors.push(`${prefix}: at least one person must match a faculty record exactly`);
+        if (Array.isArray(row.students) && !row.students.every((name: string) =>
+            Array.isArray(row.people) && row.people.includes(name) && !facultyNames.has(name))) {
+            errors.push(`${prefix}: students must be non-faculty names listed in people`);
+        }
+        if (!Array.isArray(row.students) && (!Array.isArray(row.people) || !row.people.some((name: string) => facultyNames.has(name)))) {
+            errors.push(`${prefix}: include a named student or match a faculty record exactly`);
+        }
         if (typeof row.date !== 'string' || !validNewsDate(row.date)) errors.push(`${prefix}: invalid event/announcement date`);
         for (const key of ['lastModified', 'lastVerified']) {
             if (typeof row[key] !== 'string' || row[key].length !== 10 || !validNewsDate(row[key])) errors.push(`${prefix}: invalid ${key}`);

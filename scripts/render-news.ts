@@ -1,0 +1,52 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { esc, safeUrl } from '../src/common.ts';
+import { slugify } from '../src/data.ts';
+import { csNewsFacultyNames, filterNews, formatNewsDate, NEWS_CATEGORIES, NEWS_CATEGORY_ICONS, validateNews } from '../src/news-data.ts';
+import type { NewsItem } from '../src/news-data.ts';
+
+type Person = Record<string, string>;
+const nameOf = (row: Person) => `${row['First Name']} ${row['Last Name']}`.trim();
+
+export function renderNews(html: string, root: string): string {
+    const read = (file: string) => JSON.parse(readFileSync(resolve(root, 'public', file), 'utf8'));
+    const faculty: Person[] = read('faculty.json');
+    const students: Person[] = read('students.json');
+    const news: NewsItem[] = read('news.json');
+    const facultyNames = new Set(faculty.map(nameOf));
+    const errors = validateNews(news, facultyNames);
+    if (errors.length) throw new Error(errors.join('\n'));
+
+    const studentNames = new Set(students.map(nameOf));
+    const cs = csNewsFacultyNames(faculty);
+    const stories = filterNews(news, {});
+    const cards = stories.map(item => {
+        const source = safeUrl(item.sourceUrl)!;
+        const names = item.people.map(name => {
+            const student = item.students ? item.students.includes(name) : studentNames.has(name) && !facultyNames.has(name);
+            const profile = facultyNames.has(name) || studentNames.has(name);
+            if (!profile && !student) return `<span class="news-person">${esc(name)}</span>`;
+            const href = profile ? `people/${slugify(name)}.html` : `?q=${encodeURIComponent('student: ' + name)}`;
+            const label = profile ? `View profile for ${name}` : `Find student news about ${name}`;
+            return `<a class="news-person"${cs.has(name) ? ' data-cs' : ''}${student ? ' data-student' : ''} href="${esc(href)}" title="${esc(label)}">${esc(name)}</a>`;
+        }).join('');
+        return `<article class="entry news-entry" id="${item.id}" data-category="${item.category}">
+            <div class="news-meta"><time datetime="${item.date}">${formatNewsDate(item.date)}</time><span class="tag news-category"><span aria-hidden="true">${NEWS_CATEGORY_ICONS[item.category]}</span>${esc(NEWS_CATEGORIES[item.category])}</span>
+                <a class="news-permalink" href="#${item.id}" aria-label="Permalink to ${esc(item.title)}">Permalink</a></div>
+            <h3><a class="entry-name" href="${source}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
+            <p class="news-summary">${esc(item.summary)}</p>
+            <div class="news-people" aria-label="People in this story">${names}</div>
+            <div class="news-footer"><a href="${source}" target="_blank" rel="noopener noreferrer">Source: <span class="news-source">${esc(item.sourceName)}</span> ↗</a><div class="news-tags">${item.tags.map(tag => `<button type="button" class="tag tag-topic" data-news-topic="${esc(tag)}">${esc(tag)}</button>`).join('')}</div></div>
+        </article>`;
+    }).join('\n');
+    const list = {
+        '@type': 'ItemList',
+        numberOfItems: stories.length,
+        itemListElement: stories.map(({ id, title }, i) => ({
+            '@type': 'ListItem', position: i + 1, name: title, url: `https://realgmucs.github.io/people/news.html#${id}`,
+        })),
+    };
+    return html.replace('"__NEWS_LIST__"', () => JSON.stringify(list).replaceAll('<', '\\u003c'))
+        .replace('__NEWS_COUNT__', String(stories.length))
+        .replace('<!-- news cards -->', () => cards);
+}

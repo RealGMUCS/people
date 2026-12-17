@@ -1,3 +1,4 @@
+import { renderNews } from './scripts/render-news.ts';
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -41,6 +42,10 @@ const buildLabel = new Intl.DateTimeFormat('en-US', {
 export default defineConfig({
     base: '/people/',
     plugins: [
+        {
+            name: 'prerender-news',
+            transformIndexHtml: (html, ctx) => ctx.filename === resolve(root, 'news.html') ? renderNews(html, root) : html,
+        },
         {
             name: 'site-updated',
             transformIndexHtml: (html) =>

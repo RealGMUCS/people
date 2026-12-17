@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { renderNews } from '../scripts/render-news.ts';
+import { escapeHtml } from '../src/utils.ts';
 import { csNewsFacultyNames, filterNews, formatNewsDate, validNewsDate, validateNews } from '../src/news-data.ts';
 import type { NewsItem } from '../src/news-data.ts';
 
@@ -16,7 +18,7 @@ test('CS news includes student and shared milestones tied to CS faculty, excludi
     const sample = [
         ['Affiliate Person'], ['Staff Person'], ['Student Only'],
         ['Student Only', 'Teaching Person'], ['Affiliate Person', 'Tenured Person'], ['Emeritus Person'],
-    ].map((people, i) => ({ ...items[0]!, id: `story-${i}`, people }));
+    ].map((people, i) => ({ ...items.find(item => !item.students)!, id: `story-${i}`, people }));
     assert.deepEqual(new Set(filterNews(sample, { facultyNames: cs }).map(item => item.id)), new Set(['story-3', 'story-4', 'story-5']));
     assert.equal(filterNews(sample, {}).length, sample.length);
     assert.equal(filterNews(sample, { facultyNames: cs, query: 'Affiliate', scope: 'person' }).length, 1);
@@ -28,7 +30,7 @@ test('news data has sourced stories with valid dates, categories, IDs, and facul
     for (const category of ['grant', 'graduation', 'paper-award', 'student-achievement', 'faculty-achievement']) {
         assert.ok(items.some(item => item.category === category), `missing ${category}`);
     }
-    const broken = { ...items[0], id: 'Invalid ID', date: '2026-02-30', sourceUrl: 'javascript:alert(1)', people: ['Name-only match'] };
+    const broken = { ...items.find(item => !item.students)!, id: 'Invalid ID', date: '2026-02-30', sourceUrl: 'javascript:alert(1)', people: ['Name-only match'] };
     const errors = validateNews([items[0], items[0], broken], faculty).join('\n');
     assert.match(errors, /duplicate id/);
     assert.match(errors, /invalid event\/announcement date/);
@@ -42,7 +44,7 @@ test('news preserves source date precision and orders mixed-precision dates cons
     assert.equal(formatNewsDate('2026-09-24'), 'Sep 24, 2026');
     assert.equal(validNewsDate('2024-02-29'), true);
     for (const date of ['2026-02-29', '2026-13', '2026-1', 'not a date']) assert.equal(validNewsDate(date), false);
-    const sample = ['2025-12-31', '2026', '2026-09', '2026-09-24'].map((date, i) => ({ ...items[0]!, id: `story-${i}`, date }));
+    const sample = ['2025-12-31', '2026', '2026-09', '2026-09-24'].map((date, i) => ({ ...items.find(item => !item.students)!, id: `story-${i}`, date }));
     assert.deepEqual(filterNews(sample, {}).map(item => item.date), ['2026-09-24', '2026-09', '2026', '2025-12-31']);
     assert.deepEqual(filterNews(sample, { sort: 'oldest' }).map(item => item.date), sample.map(item => item.date));
 });
@@ -55,4 +57,45 @@ test('news search combines scope, category, year, hashtags, and accent-insensiti
     assert.equal(filterNews([sample], { query: 'jose', year: '2026' }).length, 0);
     assert.equal(filterNews([sample], { query: 'jose', scope: 'source' }).length, 0);
     assert.equal(filterNews(items, { query: 'paper awards', scope: 'category' }).every(item => item.category === 'paper-award'), true);
+});
+
+test('news HTML and collection metadata contain every story in the same order', () => {
+    const html = renderNews(fs.readFileSync('news.html', 'utf8'), process.cwd());
+    const metadata = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)![1]);
+    const cards = html.match(/<article\b[\s\S]*?<\/article>/g)!;
+    assert.equal(cards.length, items.length);
+    assert.equal(metadata['@type'], 'CollectionPage');
+    assert.equal(metadata.mainEntity['@type'], 'ItemList');
+    assert.equal(metadata.mainEntity.numberOfItems, items.length);
+    assert.equal(metadata.mainEntity.itemListElement.length, items.length);
+    filterNews(items, {}).forEach((item, i) => {
+        const card = cards[i];
+        assert.ok(card.includes(`id="${item.id}"`));
+        assert.ok(card.includes(`href="#${item.id}"`));
+        assert.ok(card.includes(escapeHtml(item.title)));
+        assert.ok(card.includes(escapeHtml(item.summary)));
+        assert.ok(card.includes(`href="${escapeHtml(item.sourceUrl)}"`));
+        const entry = metadata.mainEntity.itemListElement[i];
+        assert.equal(entry.url, `${metadata.url}#${item.id}`);
+        assert.equal(entry.name, item.title);
+        assert.equal(entry.position, i + 1);
+    });
+});
+
+test('student stories can stand alone and remain searchable under the CS default', () => {
+    const story = items.find(item => item.id === 'barely-initialized-icpc-2026')!;
+    assert.deepEqual(story.students, ['Duc Nguyen', 'Dannielle Nguyen', 'Cora Le']);
+    assert.deepEqual(validateNews([story], faculty), []);
+    const options = { facultyNames: new Set<string>(), scope: 'student', query: 'Cora Le' };
+    assert.deepEqual(filterNews([story], options), [story]);
+    assert.deepEqual(filterNews([story], { ...options, query: 'Bobby Chab' }), []);
+    for (const students of [[], ['Unknown Person'], ['Cora Le', 'Cora Le'], ['Craig Yu']]) {
+        assert.ok(validateNews([{ ...story, people: [...story.people, 'Craig Yu'], students }], faculty).length);
+    }
+    const html = renderNews(fs.readFileSync('news.html', 'utf8'), process.cwd());
+    assert.match(html, /href="people\/bobby-chab.html"[^>]*>Bobby Chab<\/a>/);
+    assert.match(html, /data-student href="people\/gagan-manjunatha.html"/);
+    for (const name of story.students!) {
+        assert.ok(html.includes(`data-student href="?q=${encodeURIComponent('student: ' + name)}"`));
+    }
 });
