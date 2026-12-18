@@ -1834,6 +1834,13 @@
     "Former": ""
   },
   {
+    "Name": "Ziyu Yao",
+    "Category": "Industrial Awards",
+    "Award": "Microsoft Research Accelerating Foundation Models Research Program",
+    "Year": "2023",
+    "Former": ""
+  },
+  {
     "Name": "Mingrui Liu",
     "Category": "Early Career Awards",
     "Award": "KAUST Rising Star in AI",
@@ -1971,6 +1978,34 @@
     "Category": "Other Research Awards",
     "Award": "Best Paper Award, ACM/IEEE ICCPS",
     "Year": "2017",
+    "Former": ""
+  },
+  {
+    "Name": "Ziwei Zhu",
+    "Category": "Other Research Awards",
+    "Award": "Outstanding Paper Award, EMNLP 2026 - *Double Trouble: Bilingual Pretraining Leaves Language-Conditioned Effects in Shared-Language Representations*",
+    "Year": "2026",
+    "Former": ""
+  },
+  {
+    "Name": "Antonios Anastasopoulos",
+    "Category": "Other Research Awards",
+    "Award": "Outstanding Paper Award, EMNLP 2026 - *Double Trouble: Bilingual Pretraining Leaves Language-Conditioned Effects in Shared-Language Representations*",
+    "Year": "2026",
+    "Former": ""
+  },
+  {
+    "Name": "Ziwei Zhu",
+    "Category": "Other Research Awards",
+    "Award": "SAC Highlight Award, ACL 2026 - *VIGNETTE: Socially Grounded Bias Evaluation for Vision-Language Models*",
+    "Year": "2026",
+    "Former": ""
+  },
+  {
+    "Name": "Thomas LaToza",
+    "Category": "Other Research Awards",
+    "Award": "Distinguished Research Award, Information Processing Society of Japan - *Can microtask programming work in industry?*, ESEC/FSE 2020 Industry Papers",
+    "Year": "2020",
     "Former": ""
   }
 ]
