@@ -75,11 +75,28 @@ test('news HTML and collection metadata contain every story in the same order', 
         assert.ok(card.includes(escapeHtml(item.title)));
         assert.ok(card.includes(escapeHtml(item.summary)));
         assert.ok(card.includes(`href="${escapeHtml(item.sourceUrl)}"`));
+        const share = card.match(/href="(https:\/\/www\.linkedin\.com\/sharing\/share-offsite\/\?[^"]+)"/);
+        assert.ok(share);
+        assert.equal(new URL(share[1]).searchParams.get('url'), item.sourceUrl);
         const entry = metadata.mainEntity.itemListElement[i];
         assert.equal(entry.url, `${metadata.url}#${item.id}`);
         assert.equal(entry.name, item.title);
         assert.equal(entry.position, i + 1);
     });
+});
+
+test('LinkedIn suggestions include only people in the story with roster profiles', () => {
+    const html = renderNews(fs.readFileSync('news.html', 'utf8'), process.cwd());
+    const roster: Record<string, string>[] = ['faculty', 'students'].flatMap(file =>
+        JSON.parse(fs.readFileSync(`public/${file}.json`, 'utf8')));
+    for (const card of html.match(/<article\b[\s\S]*?<\/article>/g)!) {
+        const story = items.find(item => card.includes(`id="${item.id}"`))!;
+        const profiles = roster.filter(row => row.LinkedIn && story.people.includes(`${row['First Name']} ${row['Last Name']}`));
+        const panel = card.match(/<details class="news-mentions">[\s\S]*?<\/details>/)?.[0] ?? '';
+        assert.equal(Boolean(panel), profiles.length > 0);
+        assert.equal(panel.match(/<a /g)?.length ?? 0, new Set(profiles.map(row => row.LinkedIn)).size);
+        for (const row of profiles) assert.ok(panel.includes(`href="${escapeHtml(row.LinkedIn)}"`));
+    }
 });
 
 test('student stories can stand alone and remain searchable under the CS default', () => {

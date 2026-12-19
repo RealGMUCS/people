@@ -2253,7 +2253,16 @@ a.award-person:hover {
 }
 .news-permalink {
   margin-left: auto;
+}
+.news-meta a {
   color: var(--bamboo-green);
+}
+.news-mentions summary {
+  cursor: pointer;
+  color: var(--bamboo-green);
+}
+.news-mentions[open] {
+  flex-basis: 100%;
 }
 .news-entry:target {
   scroll-margin-top: 1rem;

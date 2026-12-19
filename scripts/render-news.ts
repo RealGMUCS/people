@@ -18,10 +18,24 @@ export function renderNews(html: string, root: string): string {
     if (errors.length) throw new Error(errors.join('\n'));
 
     const studentNames = new Set(students.map(nameOf));
+    const linkedin = new Map<string, string>();
+    for (const row of [...students, ...faculty]) {
+        const url = safeUrl(row.LinkedIn);
+        if (url) linkedin.set(nameOf(row), url);
+    }
     const cs = csNewsFacultyNames(faculty);
     const stories = filterNews(news, {});
     const cards = stories.map(item => {
         const source = safeUrl(item.sourceUrl)!;
+        const mentions = item.people.flatMap(name => {
+            const url = linkedin.get(name);
+            return url ? [`<a href="${url}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`] : [];
+        });
+        const tagging = mentions.length ? `<details class="news-mentions">
+            <summary>Who to tag</summary>
+            In your LinkedIn post, type @ followed by a name and select the matching profile.
+            <div>${mentions.join(' · ')}</div>
+        </details>` : '';
         const names = item.people.map(name => {
             const student = item.students ? item.students.includes(name) : studentNames.has(name) && !facultyNames.has(name);
             const profile = facultyNames.has(name) || studentNames.has(name);
@@ -32,7 +46,9 @@ export function renderNews(html: string, root: string): string {
         }).join('');
         return `<article class="entry news-entry" id="${item.id}" data-category="${item.category}">
             <div class="news-meta"><time datetime="${item.date}">${formatNewsDate(item.date)}</time><span class="tag news-category"><span aria-hidden="true">${NEWS_CATEGORY_ICONS[item.category]}</span>${esc(NEWS_CATEGORIES[item.category])}</span>
-                <a class="news-permalink" href="#${item.id}" aria-label="Permalink to ${esc(item.title)}">Permalink</a></div>
+                <a class="news-permalink" href="#${item.id}" aria-label="Permalink to ${esc(item.title)}">Permalink</a>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn: ${esc(item.title)}">Share on LinkedIn</a>
+                ${tagging}</div>
             <h3><a class="entry-name" href="${source}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
             <p class="news-summary">${esc(item.summary)}</p>
             <div class="news-people" aria-label="People in this story">${names}</div>
