@@ -1665,21 +1665,57 @@ a.award-person:hover {
 .news-permalink {
   margin-left: auto;
 }
+.news-networks {
+  display: flex;
+  flex-wrap: wrap;
+}
 .news-copy {
   background: none;
   border: 0;
   padding: 0;
   font: inherit;
-  cursor: pointer;
-  text-decoration: underline;
 }
-.news-meta a,
-.news-copy {
+.news-meta a {
+  color: var(--bamboo-green);
+}
+.news-meta :is(.news-share, .news-permalink, .news-copy, summary) {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: 4px;
+}
+.news-meta :is(.news-share, .news-permalink, .news-copy, summary):hover {
+  color: var(--bamboo-green);
+  background: var(--hover-bg);
+}
+.news-meta svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+}
+.news-copy[aria-label="Copied"] svg,
+.news-mentions summary::-webkit-details-marker {
+  display: none;
+}
+.news-copy[aria-label="Copied"]::after {
+  content: '✓';
   color: var(--bamboo-green);
 }
 .news-mentions summary {
-  cursor: pointer;
-  color: var(--bamboo-green);
+  list-style: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+@media (max-width: 355px) {
+  .news-page .top-nav a {
+    padding-inline: 0.3rem;
+  }
+  .news-meta :is(.news-share, .news-copy, summary) {
+    width: 1.5rem;
+  }
 }
 .news-mentions[open] {
   flex-basis: 100%;

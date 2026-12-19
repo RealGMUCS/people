@@ -90,6 +90,36 @@ test('news HTML and collection metadata contain every story in the same order', 
         assert.ok(post.startsWith(`${item.title}\n\n${item.summary}\n\n`));
         assert.ok(post.endsWith(`Source: ${item.sourceUrl}`));
         for (const row of sites) assert.ok(post.includes(row.Website));
+        const shares = [...card.matchAll(/class="news-share" href="([^"]+)"/g)];
+        assert.equal(shares.length, 8);
+        const [facebook, whatsapp, telegram, reddit] = shares.slice(4).map(match =>
+            new URL(match[1].replaceAll('&amp;', '&').replaceAll('&#39;', "'")));
+        assert.equal(facebook.origin + facebook.pathname, 'https://www.facebook.com/sharer/sharer.php');
+        assert.equal(facebook.searchParams.get('u'), item.sourceUrl);
+        assert.equal(whatsapp.hostname, 'wa.me');
+        assert.equal(whatsapp.searchParams.get('text'), post);
+        assert.equal(telegram.origin + telegram.pathname, 'https://t.me/share/url');
+        assert.equal(telegram.searchParams.get('url'), item.sourceUrl);
+        assert.equal(telegram.searchParams.get('text'), post.split('\n\nSource: ')[0]);
+        assert.equal(reddit.origin + reddit.pathname, 'https://www.reddit.com/submit');
+        assert.equal(reddit.searchParams.get('url'), item.sourceUrl);
+        assert.equal(reddit.searchParams.get('title'), item.title);
+        for (const [index, endpoint, limit] of [
+            [1, 'https://x.com/intent/tweet?text=', 280],
+            [2, 'https://share.joinmastodon.org/#text=', 500],
+            [3, 'https://bsky.app/intent/compose?text=', 300],
+        ] as const) {
+            const href = shares[index][1].replaceAll('&#39;', "'");
+            assert.ok(href.startsWith(endpoint));
+            const draft = decodeURIComponent(href.slice(endpoint.length));
+            assert.ok(draft.startsWith(item.title), item.id);
+            assert.ok(draft.endsWith(item.sourceUrl));
+            assert.ok((limit === 280 ? draft.replace(/https?:\/\/\S+/g, ' '.repeat(23)) : draft).length <= limit);
+            const links = new Set([...sites.map(row => row.Website), item.sourceUrl]);
+            if (limit === 280 || [item.title, ...links].join('\n\n').length <= limit) {
+                for (const link of links) assert.ok(draft.includes(link), item.id);
+            }
+        }
         const entry = metadata.mainEntity.itemListElement[i];
         assert.equal(entry.url, `${metadata.url}#${item.id}`);
         assert.equal(entry.name, item.title);
