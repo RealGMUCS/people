@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { esc, safeUrl } from '../src/common.ts';
+import { esc, renderProfileIcons, safeUrl } from '../src/common.ts';
 import { slugify } from '../src/data.ts';
 import { csNewsFacultyNames, filterNews, formatNewsDate, NEWS_CATEGORIES, NEWS_CATEGORY_ICONS, validateNews } from '../src/news-data.ts';
 import type { NewsItem } from '../src/news-data.ts';
@@ -13,7 +13,8 @@ export function renderNews(html: string, root: string): string {
     const faculty: Person[] = read('faculty.json');
     const students: Person[] = read('students.json');
     const news: NewsItem[] = read('news.json');
-    const facultyNames = new Set(faculty.map(nameOf));
+    const websites = new Map(faculty.map(row => [nameOf(row), row.Website]));
+    const facultyNames = new Set(websites.keys());
     const errors = validateNews(news, facultyNames);
     if (errors.length) throw new Error(errors.join('\n'));
 
@@ -27,6 +28,13 @@ export function renderNews(html: string, root: string): string {
     const stories = filterNews(news, {});
     const cards = stories.map(item => {
         const source = safeUrl(item.sourceUrl)!;
+        const links = new Map<string, string>();
+        for (const name of item.people) {
+            const site = websites.get(name)?.trim();
+            if (site && safeUrl(site) && site !== item.sourceUrl) links.set(site, `${name} — ${site}`);
+        }
+        const post = [item.title, item.summary, [...links.values()].join('\n'), `Source: ${item.sourceUrl}`]
+            .filter(Boolean).join('\n\n');
         const mentions = item.people.flatMap(name => {
             const url = linkedin.get(name);
             return url ? [`<a href="${url}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`] : [];
@@ -42,12 +50,14 @@ export function renderNews(html: string, root: string): string {
             if (!profile && !student) return `<span class="news-person">${esc(name)}</span>`;
             const href = profile ? `people/${slugify(name)}.html` : `?q=${encodeURIComponent('student: ' + name)}`;
             const label = profile ? `View profile for ${name}` : `Find student news about ${name}`;
-            return `<a class="news-person"${cs.has(name) ? ' data-cs' : ''}${student ? ' data-student' : ''} href="${esc(href)}" title="${esc(label)}">${esc(name)}</a>`;
-        }).join('');
+            const website = renderProfileIcons(name, { website: websites.get(name) });
+            return `<a class="news-person"${cs.has(name) ? ' data-cs' : ''}${student ? ' data-student' : ''} href="${esc(href)}" title="${esc(label)}">${esc(name)}</a>${website}`;
+        }).map(person => `<span>${person}</span>`).join('');
         return `<article class="entry news-entry" id="${item.id}" data-category="${item.category}">
             <div class="news-meta"><time datetime="${item.date}">${formatNewsDate(item.date)}</time><span class="tag news-category"><span aria-hidden="true">${NEWS_CATEGORY_ICONS[item.category]}</span>${esc(NEWS_CATEGORIES[item.category])}</span>
                 <a class="news-permalink" href="#${item.id}" aria-label="Permalink to ${esc(item.title)}">Permalink</a>
-                <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn: ${esc(item.title)}">Share on LinkedIn</a>
+                <button type="button" class="news-copy" title="Copy the story and links to paste into LinkedIn" aria-live="polite">Copy post</button>
+                <a class="news-share" href="https://www.linkedin.com/feed/?shareActive=true&amp;text=${esc(encodeURIComponent(post))}" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn: ${esc(item.title)}">Share on LinkedIn</a>
                 ${tagging}</div>
             <h3><a class="entry-name" href="${source}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
             <p class="news-summary">${esc(item.summary)}</p>

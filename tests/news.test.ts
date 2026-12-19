@@ -7,7 +7,8 @@ import { csNewsFacultyNames, filterNews, formatNewsDate, validNewsDate, validate
 import type { NewsItem } from '../src/news-data.ts';
 
 const items = JSON.parse(fs.readFileSync('public/news.json', 'utf8')) as NewsItem[];
-const faculty = new Set((JSON.parse(fs.readFileSync('public/faculty.json', 'utf8')) as Record<string, string>[]).map(row => `${row['First Name']} ${row['Last Name']}`));
+const facultyRows = JSON.parse(fs.readFileSync('public/faculty.json', 'utf8')) as Record<string, string>[];
+const faculty = new Set(facultyRows.map(row => `${row['First Name']} ${row['Last Name']}`));
 
 test('CS news includes student and shared milestones tied to CS faculty, excluding affiliate-only stories', () => {
     const rows = ['Tenured', 'Teaching', 'Emeritus', 'Research', 'Affiliate', 'Staff'].map(type => ({
@@ -75,9 +76,20 @@ test('news HTML and collection metadata contain every story in the same order', 
         assert.ok(card.includes(escapeHtml(item.title)));
         assert.ok(card.includes(escapeHtml(item.summary)));
         assert.ok(card.includes(`href="${escapeHtml(item.sourceUrl)}"`));
-        const share = card.match(/href="(https:\/\/www\.linkedin\.com\/sharing\/share-offsite\/\?[^"]+)"/);
+        const sites = facultyRows.filter(row => row.Website && item.people.includes(`${row['First Name']} ${row['Last Name']}`));
+        assert.equal(card.match(/class="personal-site-link"/g)?.length ?? 0, sites.length);
+        for (const row of sites) {
+            assert.ok(card.includes(`class="personal-site-link" href="${escapeHtml(row.Website)}"`));
+        }
+        const share = card.match(/class="news-share" href="([^"]+)"/);
         assert.ok(share);
-        assert.equal(new URL(share[1]).searchParams.get('url'), item.sourceUrl);
+        const url = new URL(share[1].replaceAll('&amp;', '&').replaceAll('&#39;', "'"));
+        assert.equal(url.origin + url.pathname, 'https://www.linkedin.com/feed/');
+        assert.equal(url.searchParams.get('shareActive'), 'true');
+        const post = url.searchParams.get('text')!;
+        assert.ok(post.startsWith(`${item.title}\n\n${item.summary}\n\n`));
+        assert.ok(post.endsWith(`Source: ${item.sourceUrl}`));
+        for (const row of sites) assert.ok(post.includes(row.Website));
         const entry = metadata.mainEntity.itemListElement[i];
         assert.equal(entry.url, `${metadata.url}#${item.id}`);
         assert.equal(entry.name, item.title);
