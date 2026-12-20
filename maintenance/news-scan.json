@@ -1,6 +1,6 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-12-17",
+    "lastModified": "2026-12-19",
     "summary": {
         "stories": 370,
         "earliestYear": "1994",
@@ -750,10 +750,10 @@
             "note": "Backfill 2026-12-04: compared every listed honor with awards.json; nothing missing."
         },
         {
-            "url": "https://www.csis.gmu.edu/pages/archive-news.php",
-            "checked": "2026-11-05",
+            "url": "https://csis.gmu.edu/pages/archive-news.php",
+            "checked": "2026-12-19",
             "status": "checked",
-            "note": "Supplemental archive or institutional source reviewed for dated milestones."
+            "note": "The www host no longer resolves here. Checked the archive and the individual announcements for the two 2018 grants and the 2024 and 2025 paper awards."
         },
         {
             "url": "https://cs.gmu.edu/media/uploads/19-gmu_annual_report__final_hyperlinked_-_copy.pdf",

@@ -3,11 +3,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { renderNews } from '../scripts/render-news.ts';
 import { escapeHtml } from '../src/utils.ts';
-import { csNewsFacultyNames, filterNews, formatNewsDate, validNewsDate, validateNews } from '../src/news-data.ts';
+import { csNewsFacultyNames, filterNews, formatNewsDate, newsLinkKey, validNewsDate, validateNews } from '../src/news-data.ts';
 import type { NewsItem } from '../src/news-data.ts';
 
 const items = JSON.parse(fs.readFileSync('public/news.json', 'utf8')) as NewsItem[];
 const facultyRows = JSON.parse(fs.readFileSync('public/faculty.json', 'utf8')) as Record<string, string>[];
+const studentRows = JSON.parse(fs.readFileSync('public/students.json', 'utf8')) as Record<string, string>[];
+const roster = new Map([...studentRows, ...facultyRows].map(row => [`${row['First Name']} ${row['Last Name']}`, row]));
 const faculty = new Set(facultyRows.map(row => `${row['First Name']} ${row['Last Name']}`));
 
 test('CS news includes student and shared milestones tied to CS faculty, excluding affiliate-only stories', () => {
@@ -37,6 +39,15 @@ test('news data has sourced stories with valid dates, categories, IDs, and facul
     assert.match(errors, /invalid event\/announcement date/);
     assert.match(errors, /invalid source URL/);
     assert.match(errors, /match a faculty record/);
+});
+
+test('related links have labels and distinct web destinations', () => {
+    const story = items[0];
+    for (const relatedLinks of [[], [null], [{ label: '', url: 'https://example.org' }],
+        [{ label: 'Code', url: 'javascript:alert(1)' }], [{ label: 'Source', url: story.sourceUrl }]]) {
+        const candidate = { ...story, relatedLinks };
+        assert.match(validateNews([candidate], faculty).join(' '), /related link|relatedLinks/);
+    }
 });
 
 test('news preserves source date precision and orders mixed-precision dates consistently', () => {
@@ -76,10 +87,19 @@ test('news HTML and collection metadata contain every story in the same order', 
         assert.ok(card.includes(escapeHtml(item.title)));
         assert.ok(card.includes(escapeHtml(item.summary)));
         assert.ok(card.includes(`href="${escapeHtml(item.sourceUrl)}"`));
-        const sites = facultyRows.filter(row => row.Website && item.people.includes(`${row['First Name']} ${row['Last Name']}`));
-        assert.equal(card.match(/class="personal-site-link"/g)?.length ?? 0, sites.length);
-        for (const row of sites) {
-            assert.ok(card.includes(`class="personal-site-link" href="${escapeHtml(row.Website)}"`));
+        const destinations = new Set([newsLinkKey(item.sourceUrl)]);
+        for (const link of item.relatedLinks ?? []) {
+            assert.ok(card.includes(`href="${escapeHtml(link.url)}"`));
+            assert.ok(card.includes(escapeHtml(link.label)));
+            destinations.add(newsLinkKey(link.url));
+        }
+        for (const [field, icon] of [['Website', 'personal-site-link'], ['Lab Website', 'lab-site-link']]) {
+            for (const name of item.people) {
+                const site = roster.get(name)?.[field];
+                if (!site) continue;
+                assert.ok(card.includes(`class="${icon}" href="${escapeHtml(site)}"`));
+                destinations.add(newsLinkKey(site));
+            }
         }
         const share = card.match(/class="news-share" href="([^"]+)"/);
         assert.ok(share);
@@ -89,7 +109,9 @@ test('news HTML and collection metadata contain every story in the same order', 
         const post = url.searchParams.get('text')!;
         assert.ok(post.startsWith(`${item.title}\n\n${item.summary}\n\n`));
         assert.ok(post.endsWith(`Source: ${item.sourceUrl}`));
-        for (const row of sites) assert.ok(post.includes(row.Website));
+        const posted = (post.match(/https?:\/\/\S+/g) ?? []).map(newsLinkKey);
+        assert.deepEqual(new Set(posted), destinations, item.id);
+        assert.equal(posted.length, destinations.size, item.id);
         const shares = [...card.matchAll(/class="news-share" href="([^"]+)"/g)];
         assert.equal(shares.length, 8);
         const [facebook, whatsapp, telegram, reddit] = shares.slice(4).map(match =>
@@ -115,9 +137,11 @@ test('news HTML and collection metadata contain every story in the same order', 
             assert.ok(draft.startsWith(item.title), item.id);
             assert.ok(draft.endsWith(item.sourceUrl));
             assert.ok((limit === 280 ? draft.replace(/https?:\/\/\S+/g, ' '.repeat(23)) : draft).length <= limit);
-            const links = new Set([...sites.map(row => row.Website), item.sourceUrl]);
-            if (limit === 280 || [item.title, ...links].join('\n\n').length <= limit) {
-                for (const link of links) assert.ok(draft.includes(link), item.id);
+            const links = draft.match(/https?:\/\/\S+/g) ?? [];
+            for (const link of links) assert.ok(destinations.has(newsLinkKey(link)));
+            const project = item.relatedLinks?.[0];
+            if (project && [item.title, project.url, item.sourceUrl].join('\n\n').length <= limit) {
+                assert.ok(draft.includes(project.url), item.id);
             }
         }
         const entry = metadata.mainEntity.itemListElement[i];

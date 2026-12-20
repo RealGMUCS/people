@@ -390,7 +390,7 @@ Each run does seven passes:
 
 1. **Watch.** `npm run news:watch -- --write --report "$TMPDIR/news-watch-report.json"`. For each
    entry in the report:
-   - `changed`: read its `newLines`, then open the page (and the specific announcement, award
+   - `changed`: read `newLines` and the matching URLs in `links`, then open the page (and the specific announcement, award
      list, or funder page behind each promising line) and decide per the news playbook §3-§4. A new
      line in a CV is usually an honor, grant, or promotion: check it for an `awards.json` row
      and, if within the last 18 months, a news story. A line that is only reworded, reformatted,
@@ -488,7 +488,10 @@ also add them to `maintenance/news-evidence.json` as held candidates.
 
 - **News stories** follow the news playbook §3-§5 exactly: eligibility, dedup by
   people/title/venue/year, never-invented date precision, grant amounts never guessed or credited
-  wholly to one PI, `people` using exact roster spellings. Candidates you can't date or confirm go
+  wholly to one PI, `people` using exact roster spellings.
+  For every new or revised story from any pass, [check participant, lab and project links](collect_faculty_news.md#find-links-readers-can-use).
+  Include verified additional destinations in `relatedLinks` and flag missing or broken links in the PR.
+  Candidates you can't date or confirm go
   in `maintenance/news-evidence.json`, not `news.json`. Update `news-scan.json` `lastModified` and
   the `summary` counts to match.
 - **Awards rows** use an existing `Category` name, `Name` spelled exactly as in `faculty.json` or

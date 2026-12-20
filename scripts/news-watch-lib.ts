@@ -21,11 +21,31 @@ export const decode = (text: string) => text.replace(/&(#\d+|#x[\da-f]+|\w+);/gi
     return Number.isInteger(cp) && cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : m;
 });
 export const toLines = (text: string) => [...new Set(text.split('\n').map(line => line.replace(/\s+/g, ' ').trim()).filter(line => line.length >= 15))];
-export const htmlLines = (html: string) => toLines(decode(html
+const blocks = (html: string) => html
     .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<!--[\s\S]*?-->/g, ' ')
-    .replace(/<(br|\/p|\/div|\/li|\/h\d|\/tr|\/dd|\/dt|hr)\b[^>]*>/gi, '\n')
-    .replace(/<[^>]+>/g, ' ')));
+    .replace(/<(br|\/p|\/div|\/li|\/h\d|\/tr|\/dd|\/dt|hr)\b[^>]*>/gi, '\n');
+export const htmlLines = (html: string) => toLines(decode(blocks(html).replace(/<[^>]+>/g, ' ')));
+
+// Keep URLs beside the announcement that contained them without changing snapshot hashes.
+export function announcementLinks(html: string, base: string): Map<string, string[]> {
+    const links = new Map<string, string[]>();
+    for (const block of blocks(html).split('\n')) {
+        if (!/<a\s/i.test(block)) continue;
+        const line = toLines(decode(block.replace(/<[^>]+>/g, ' ')))[0];
+        if (!line) continue;
+        for (const match of block.matchAll(/<a\b[^>]*?\shref\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/gi)) {
+            const href = decode(match[1] || match[2] || match[3]).trim();
+            if (!href || href.startsWith('#') || !URL.canParse(href, base)) continue;
+            const url = new URL(href, base);
+            if (!/^https?:$/.test(url.protocol)) continue;
+            const urls = links.get(line) ?? [];
+            if (!urls.includes(url.href)) urls.push(url.href);
+            links.set(line, urls);
+        }
+    }
+    return links;
+}
 export function cvLinks(html: string, base: string): string[] {
     const found = new Set<string>();
     for (const [, attrs, text] of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
