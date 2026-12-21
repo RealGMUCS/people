@@ -146,6 +146,32 @@ the log when the fallback also fails.
 For papers, distinguish coauthors, recipients, teams, and advisors. Do not infer dates, awards,
 degree conferral, or current employment from titles or name-only matches.
 
+### Find links readers can use
+
+For each new or revised story, open the announcement and follow links to the work and its participants.
+The watch report groups candidate URLs under `changed[].links` by the text of the announcement.
+Check the original page too, especially for PDFs, JavaScript sites and links on adjacent lines.
+
+1. Confirm which PIs, co-PIs and students took part.
+   Use their exact roster names in `people` and check the rendered links.
+   The site supplies faculty and student homepages and faculty lab links from the rosters.
+   An advisor relationship alone does not establish participation.
+2. Look for the project site, demo, software repository, dataset, paper or award record.
+   For a student project, check the team’s page and the competition results.
+   For a grant, check the PI’s project page and the funder’s award record.
+   Search the exact project or paper title with a participant’s name if the announcement omits the link.
+3. Open each destination and confirm the title, authors or affiliation against the announcement.
+   Check redirects and reject error pages, unrelated namesakes and guessed addresses.
+   Keep the primary evidence in `sourceUrl`.
+   Put additional destinations in `relatedLinks`, most useful first, with short descriptive labels such as `Parkeye` or `MoSound demo`.
+   Include a confirmed participant or lab page when the roster does not supply it.
+   Skip duplicates of the source or roster links and omit the field when no additional destination checks out.
+4. Preview the story and copied post.
+   Check that the source, project and participant links point to the intended pages and appear once in the post.
+   Short posts keep the source and favor the first related link when space is tight.
+   The build warns when a story has only its source link.
+   Review those warnings and report unresolved links in the handoff so the next reviewer can follow up.
+
 ## 5. Write `public/news.json`
 
 Keep four-space JSON indentation and this exact key order (enforced by `validateNews`):
@@ -162,6 +188,7 @@ Keep four-space JSON indentation and this exact key order (enforced by `validate
 | `tags` | Short searchable topics, funders, venues, or award names; unique strings. |
 | `sourceName` | Readable primary-source name, such as a lab, faculty homepage, university, or funder. |
 | `sourceUrl` | Working absolute HTTP(S) link supporting the claim; prefer a specific story. |
+| `relatedLinks` | Optional nonempty array of objects with `label` then `url`, e.g., `[{"label": "Parkeye", "url": "https://www.parkeye.app/"}]`. |
 | `lastModified` | Actual date of the latest story change, `YYYY-MM-DD`. |
 | `lastVerified` | Actual date the story was checked against a live source, `YYYY-MM-DD`. |
 
