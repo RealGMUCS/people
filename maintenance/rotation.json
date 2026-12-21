@@ -3,11 +3,11 @@
     "check": {
         "faculty": {
             "size": 10,
-            "next": "jinwei-ye"
+            "next": "kenneth-de-jong"
         },
         "students": {
             "size": 20,
-            "next": "bala-naga-tirumala-kiran-annadata"
+            "next": "bobby-chab"
         }
     },
     "honors": {
