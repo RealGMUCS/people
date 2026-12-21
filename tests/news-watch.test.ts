@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { bundleLines, cecEntries, cvLinks, htmlLines, metaRefresh, MINOR_TRACK, nameKey, nameKeys, scriptSources, TOP_VENUE } from '../scripts/news-watch-lib.ts';
+import { announcementLinks, bundleLines, cecEntries, cvLinks, htmlLines, metaRefresh, MINOR_TRACK, nameKey, nameKeys, scriptSources, TOP_VENUE } from '../scripts/news-watch-lib.ts';
 
 // Link shapes copied from faculty homepages (2026-11-05).
 test('cvLinks finds CV links by text, file name, or aria-label, resolved against the page', () => {
@@ -109,4 +109,11 @@ test('cecEntries parses the CEC grants list and keeps entries naming roster facu
         { date: '2026-07-27', funder: 'Virginia Innovation Partnership Authority', title: 'From RFIDs to mmIDs', amount: '$75,000', people: ['Alexander Brodsky'] },
     ]);
     assert.match(items[0].id, /^[\da-f]{8}$/);
+});
+
+test('announcement links stay with the right line and resolve relative URLs', () => {
+    const html = `<li>Our lab released <a href="/tool?a=1&amp;b=2">a new tool</a> and <a href=demo/>a demo</a>.</li>
+        <p>Another announcement <a href="javascript:void(0)">here</a>.</p>`;
+    const links = announcementLinks(html, 'https://example.org/news/');
+    assert.deepEqual([...links], [[htmlLines(html)[0], ['https://example.org/tool?a=1&b=2', 'https://example.org/news/demo/']]]);
 });

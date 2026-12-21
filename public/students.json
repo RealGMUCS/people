@@ -422,8 +422,8 @@
     {
         "First Name": "Shuhan",
         "Last Name": "Mirza",
-        "Advisor": "Giuseppe Ateniese",
-        "Co-Advisor": "Foteini Baldimtsi",
+        "Advisor": "Foteini Baldimtsi",
+        "Co-Advisor": "Giuseppe Ateniese",
         "Degree": "PhD",
         "Dissertation Title": "",
         "Current Job": "",
@@ -436,8 +436,8 @@
         "Website": "https://shuhanmirza.com/",
         "LinkedIn": "https://www.linkedin.com/in/shuhanmirza/",
         "Google Scholar": "https://scholar.google.com/citations?user=xwSEAPsAAAAJ&hl=en",
-        "Last Modified": "2026-11-08",
-        "Last Verified": "2026-11-13",
+        "Last Modified": "2026-12-18",
+        "Last Verified": "2026-12-18",
         "Verified": "Yes"
     },
     {
@@ -1589,10 +1589,10 @@
         "Topics": "Probabilistic Models, Hypergraphs",
         "Picture": "",
         "Website": "",
-        "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-09-04",
-        "Last Verified": "2026-09-11",
+        "LinkedIn": "https://www.linkedin.com/in/bahman-pedrood-09156965/",
+        "Google Scholar": "https://scholar.google.com/citations?user=mQAD7sYAAAAJ&hl=en",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -2805,12 +2805,12 @@
         "Internships": "",
         "Honors & Awards": "",
         "Topics": "Computer Vision, Robotics",
-        "Picture": "",
+        "Picture": "https://sulabh-shr.github.io/images/self/0sulabh.jpg",
         "Website": "https://sulabh-shr.github.io/",
         "LinkedIn": "https://www.linkedin.com/in/sulabh-shrestha/",
         "Google Scholar": "https://scholar.google.com/citations?user=pZkPBhkAAAAJ&hl=en",
-        "Last Modified": "2026-09-24",
-        "Last Verified": "2026-11-13",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -2894,7 +2894,7 @@
         "LinkedIn": "https://www.linkedin.com/in/arnab-debnath-18a882120/",
         "Google Scholar": "https://scholar.google.com/citations?user=9horFbwAAAAJ&hl=en",
         "Last Modified": "2026-09-24",
-        "Last Verified": "2026-11-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -2936,7 +2936,7 @@
         "LinkedIn": "",
         "Google Scholar": "https://scholar.google.com/citations?user=fcA9m88AAAAJ&hl=en",
         "Last Modified": "2026-09-04",
-        "Last Verified": "2026-09-11",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -3729,12 +3729,12 @@
         "Internships": "Machine Learning Intern, Baidu (2021); Software Engineering Intern offer, Google (announced Dec 2025)",
         "Honors & Awards": "",
         "Topics": "Data Mining, Time Series",
-        "Picture": "",
+        "Picture": "https://jackxiini.github.io/assets/img/toux.jpg",
         "Website": "https://jackxiini.github.io/",
         "LinkedIn": "https://www.linkedin.com/in/wenjie-xi-jack/",
         "Google Scholar": "https://scholar.google.com/citations?user=SLbTgE4AAAAJ&hl=en",
-        "Last Modified": "2026-09-24",
-        "Last Verified": "2026-11-13",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": "Yes"
     },
     {
@@ -4359,12 +4359,12 @@
         "Internships": "Applied Scientist Intern, Amazon AWS (Summer 2026)",
         "Honors & Awards": "Outstanding PhD Student Award, GMU CS (2026); NeurIPS'25 Spotlight Award; CVPR'26 Highlight Award; VNN-COMP New Participant Award (2023); 2nd Place Overall, VNN-COMP 2024 & 2025 (NeuralSAT tool)",
         "Topics": "Software Engineering, Program Analysis",
-        "Picture": "",
+        "Picture": "https://hocdot.github.io/assets/img/avatar.png",
         "Website": "https://hocdot.github.io/",
         "LinkedIn": "https://www.linkedin.com/in/vhduong96/",
         "Google Scholar": "https://scholar.google.com/citations?user=CPSuIeEAAAAJ&hl=en",
-        "Last Modified": "2026-09-24",
-        "Last Verified": "2026-11-13",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -5561,7 +5561,7 @@
         "LinkedIn": "",
         "Google Scholar": "",
         "Last Modified": "2026-09-24",
-        "Last Verified": "2026-11-13",
+        "Last Verified": "2026-12-13",
         "Verified": "Yes"
     },
     {
@@ -6506,7 +6506,7 @@
         "LinkedIn": "",
         "Google Scholar": "",
         "Last Modified": "2026-11-15",
-        "Last Verified": "2026-11-15",
+        "Last Verified": "2026-12-13",
         "Verified": "Yes"
     },
     {
@@ -7898,8 +7898,8 @@
     {
         "First Name": "Arun Krishna",
         "Last Name": "Vajjala",
-        "Advisor": "Brittany Johnson-Matthews",
-        "Co-Advisor": "Kevin Moran",
+        "Advisor": "Kevin Moran",
+        "Co-Advisor": "Brittany Johnson-Matthews",
         "Degree": "PhD '25",
         "Dissertation Title": "Beyond the Pixel: AI-Augmented Programming Tools for the Design, Testing, and Generation of User Interfaces",
         "Current Job": "Machine Learning Research Engineer, Apple",
@@ -7909,11 +7909,11 @@
         "Honors & Awards": "Outstanding Academic Achievement (PhD)",
         "Topics": "Software Engineering, UI Testing, Program Generation",
         "Picture": "",
-        "Website": "",
-        "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-09-23",
-        "Last Verified": "2026-09-23",
+        "Website": "https://www.arunkv.com/",
+        "LinkedIn": "https://www.linkedin.com/in/arunkrishnavajjala/",
+        "Google Scholar": "https://scholar.google.com/citations?user=CFUAtvAAAAAJ&hl=en",
+        "Last Modified": "2026-12-14",
+        "Last Verified": "2026-12-14",
         "Verified": ""
     },
     {
@@ -8427,18 +8427,18 @@
         "Co-Advisor": "",
         "Degree": "PhD '19",
         "Dissertation Title": "Problems on Sorting, Sets and Graphs",
-        "Current Job": "",
+        "Current Job": "Founder and CEO, Semiqlassical",
         "First Job": "",
         "Location": "",
         "Internships": "",
         "Honors & Awards": "",
         "Topics": "Algorithms and Complexity",
         "Picture": "",
-        "Website": "",
-        "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-10-30",
-        "Last Verified": "2026-09-11",
+        "Website": "https://www.avahbanerjee.com/",
+        "LinkedIn": "https://www.linkedin.com/in/avah-banerjee-56a5a918/",
+        "Google Scholar": "https://scholar.google.com/citations?user=dLDW7UQAAAAJ&hl=en",
+        "Last Modified": "2026-12-14",
+        "Last Verified": "2026-12-14",
         "Verified": "Yes"
     },
     {
@@ -11861,7 +11861,7 @@
         "LinkedIn": "",
         "Google Scholar": "",
         "Last Modified": "2026-09-23",
-        "Last Verified": "2026-09-23",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -12024,12 +12024,12 @@
         "Internships": "",
         "Honors & Awards": "",
         "Topics": "Natural Language Processing, Machine Learning, Molecule Generation, Deep Graph Learning",
-        "Picture": "",
+        "Picture": "https://yinkaiw.github.io/images/profile.png",
         "Website": "https://yinkaiw.github.io/",
         "LinkedIn": "",
         "Google Scholar": "",
-        "Last Modified": "2026-09-23",
-        "Last Verified": "2026-09-23",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -12575,7 +12575,7 @@
         "LinkedIn": "",
         "Google Scholar": "",
         "Last Modified": "2026-12-07",
-        "Last Verified": "2026-12-07",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -12846,9 +12846,9 @@
         "Picture": "",
         "Website": "",
         "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-10-30",
-        "Last Verified": "2026-12-06",
+        "Google Scholar": "https://scholar.google.com/citations?user=GCEEZ4YAAAAJ&hl=en",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -14244,7 +14244,7 @@
         "Co-Advisor": "",
         "Degree": "PhD '15",
         "Dissertation Title": "Autonomic, Optimal, and Near-optimal Resource Allocation in Cloud Computing",
-        "Current Job": "",
+        "Current Job": "Assistant Professor, King Saud University",
         "First Job": "",
         "Location": "",
         "Internships": "",
@@ -14253,9 +14253,9 @@
         "Picture": "",
         "Website": "",
         "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-10-30",
-        "Last Verified": "2026-12-06",
+        "Google Scholar": "https://scholar.google.com/citations?user=J2V9yJcAAAAJ&hl=en",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -14622,18 +14622,18 @@
         "Co-Advisor": "",
         "Degree": "PhD '25",
         "Dissertation Title": "An Examination of How Technology Students Develop AI Literacy",
-        "Current Job": "",
+        "Current Job": "Assistant Professor of Information Systems, California Polytechnic State University, San Luis Obispo",
         "First Job": "",
         "Location": "",
         "Internships": "",
         "Honors & Awards": "",
         "Topics": "",
         "Picture": "",
-        "Website": "",
-        "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-11-07",
-        "Last Verified": "2026-12-06",
+        "Website": "https://www.uh-sheesh.com/",
+        "LinkedIn": "https://www.linkedin.com/in/ashhingle/",
+        "Google Scholar": "https://scholar.google.com/citations?user=im6Pn4MAAAAJ&hl=en",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -14681,7 +14681,7 @@
     {
         "First Name": "Ataf Fazledin",
         "Last Name": "Ahamed",
-        "Advisor": "",
+        "Advisor": "Xinyuan (Frank) Wang",
         "Co-Advisor": "",
         "Degree": "PhD",
         "Dissertation Title": "",
@@ -14692,11 +14692,11 @@
         "Honors & Awards": "",
         "Topics": "",
         "Picture": "",
-        "Website": "",
-        "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-11-13",
-        "Last Verified": "2026-11-13",
+        "Website": "https://fazledyn.pages.dev/",
+        "LinkedIn": "https://www.linkedin.com/in/fazledyn/",
+        "Google Scholar": "https://scholar.google.com/citations?user=EAAdFbwAAAAJ&hl=en",
+        "Last Modified": "2026-12-14",
+        "Last Verified": "2026-12-14",
         "Verified": ""
     },
     {
@@ -14925,9 +14925,9 @@
         "Picture": "",
         "Website": "",
         "LinkedIn": "",
-        "Google Scholar": "",
-        "Last Modified": "2026-11-13",
-        "Last Verified": "2026-11-13",
+        "Google Scholar": "https://scholar.google.com/citations?user=-adOTs8AAAAJ&hl=en",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -15951,12 +15951,12 @@
         "Internships": "",
         "Honors & Awards": "Distinguished Academic Achievement (2021); Distinguished Undergraduate Research Award (2019-2020); Outstanding Undergraduate Teaching Award (2018-2019); OSCAR Fellowship (2019)",
         "Topics": "Probabilistic Machine Learning, Generative Models, AI for Science",
-        "Picture": "",
+        "Picture": "https://yuanqidu.github.io/images/avatar.jpg",
         "Website": "https://yuanqidu.github.io/",
         "LinkedIn": "",
         "Google Scholar": "https://scholar.google.com/citations?user=fAc_zZMAAAAJ",
-        "Last Modified": "2026-11-13",
-        "Last Verified": "2026-11-13",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {
@@ -16077,12 +16077,12 @@
         "Internships": "",
         "Honors & Awards": "",
         "Topics": "Computer Graphics, Physical Simulation, Geometry Processing",
-        "Picture": "",
+        "Picture": "https://zferg.us/assets/img/me/20240813_205718.jpg",
         "Website": "https://zferg.us",
         "LinkedIn": "https://www.linkedin.com/in/zfergus/",
         "Google Scholar": "",
-        "Last Modified": "2026-11-13",
-        "Last Verified": "2026-11-13",
+        "Last Modified": "2026-12-13",
+        "Last Verified": "2026-12-13",
         "Verified": ""
     },
     {

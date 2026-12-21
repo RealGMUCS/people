@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
-import { bundleLines, canonical, cvLinks, hash, htmlLines, metaRefresh, scriptSources, toLines } from './news-watch-lib.ts';
+import { announcementLinks, bundleLines, canonical, cvLinks, hash, htmlLines, metaRefresh, scriptSources, toLines } from './news-watch-lib.ts';
 
 const run = promisify(execFile);
 const root = new URL('..', import.meta.url);
@@ -35,7 +35,7 @@ type Source = { url: string; kind: Kind; people: string[] };
 
 // Department news pages credit people the faculty sites may not mention.
 // gmu.edu/news/all lists every university headline; the model reads only the new ones.
-const DEPARTMENT = ['https://cs.gmu.edu/news/', 'https://cec.gmu.edu/news', 'https://www.gmu.edu/news/all'];
+const DEPARTMENT = ['https://cs.gmu.edu/about/news', 'https://cec.gmu.edu/news', 'https://www.gmu.edu/news/all'];
 
 function watchList(): Source[] {
     const faculty = read('public/faculty.json') as Record<string, string>[];
@@ -76,7 +76,8 @@ const sleep = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'news-watch-'));
 let fileNo = 0;
 // Throttling (403/429/444), server errors, and timeouts get one slower retry.
-async function fetchPage(url: string): Promise<{ status: string; lines: string[]; cvs: string[] }> {
+type Page = { status: string; lines: string[]; cvs: string[]; links?: Map<string, string[]> };
+async function fetchPage(url: string): Promise<Page> {
     const first = await fetchOnce(url);
     if (!/^(http (403|429|444|5\d\d)|error)/.test(first.status)) return first;
     await sleep(5000);
@@ -93,7 +94,7 @@ async function download(url: string): Promise<Download> {
     const [code, type = '', effective = url] = stdout.trim().split('\t');
     return { code, type, effective, file };
 }
-async function fetchOnce(url: string, hops = 0): Promise<{ status: string; lines: string[]; cvs: string[] }> {
+async function fetchOnce(url: string, hops = 0): Promise<Page> {
     let page: Download | undefined;
     try {
         page = await download(url);
@@ -106,6 +107,7 @@ async function fetchOnce(url: string, hops = 0): Promise<{ status: string; lines
         }
         const html = fs.readFileSync(page.file, 'utf8');
         let lines = htmlLines(html);
+        const links = announcementLinks(html, page.effective);
         let cvs = cvLinks(html, page.effective);
         if (lines.length < 3) {
             // A stub that forwards with <meta refresh>: read the page it forwards to.
@@ -115,6 +117,7 @@ async function fetchOnce(url: string, hops = 0): Promise<{ status: string; lines
                 if (!next.status.startsWith('http') && !next.status.startsWith('error')) {
                     lines = [...new Set([...lines, ...next.lines])];
                     cvs = [...new Set([...cvs, ...next.cvs])];
+                    next.links?.forEach((urls, line) => links.set(line, urls));
                 }
             } else {
                 // A JavaScript app: its text is in its own bundle.
@@ -126,7 +129,7 @@ async function fetchOnce(url: string, hops = 0): Promise<{ status: string; lines
                 }
             }
         }
-        return { status: lines.length < 3 ? 'thin' : 'ok', lines, cvs };
+        return { status: lines.length < 3 ? 'thin' : 'ok', lines, cvs, links };
     } catch (error) {
         // curl exit codes: 6 host not found, 7 refused, 28 timeout, 35 TLS failure.
         const code = (error as { code?: number | string }).code;
@@ -143,7 +146,7 @@ const snapshot: Snapshot = fromPath ? JSON.parse(fs.readFileSync(fromPath, 'utf8
 snapshot._about = 'Line hashes of each watched page, written by `npm run news:watch -- --write` (scripts/news-watch.ts). Not a review log: maintenance/news-scan.json records what was actually read.';
 const only = arg('--only');
 
-type Change = Source & { since: string; newLines: string[]; more: number };
+type Change = Source & { since: string; newLines: string[]; links: Record<string, string[]>; more: number };
 const report = { date: today, since: snapshot.lastRun, watched: 0, changed: [] as Change[], baseline: [] as Source[], failed: [] as (Source & { status: string; lastFetched: string })[], dead: [] as (Source & { status: string })[], thin: [] as Source[], unchanged: 0 };
 const watched = new Set<string>();
 
@@ -201,8 +204,11 @@ async function check(sources: Source[]): Promise<Source[]> {
                 else {
                     const seen = new Set(prior.lines.split(' '));
                     const added = page.lines.filter((_, i) => !seen.has(hashes[i]));
-                    if (added.length) report.changed.push({ ...source, since: prior.fetched, newLines: added.slice(0, 80), more: Math.max(0, added.length - 80) });
-                    else report.unchanged++;
+                    if (added.length) {
+                        const newLines = added.slice(0, 80);
+                        const links = Object.fromEntries([...(page.links ?? [])].filter(([line]) => newLines.includes(line)));
+                        report.changed.push({ ...source, since: prior.fetched, newLines, links, more: added.length - newLines.length });
+                    } else report.unchanged++;
                 }
                 snapshot.sources[source.url] = { ...entry, fetched: today, status: page.status, lines: [...new Set(hashes)].sort().join(' ') };
             } finally {

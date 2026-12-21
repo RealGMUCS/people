@@ -1,5 +1,1006 @@
 [
     {
+        "id": "chen-cs-chair-2026",
+        "title": "Songqing Chen takes the helm of Mason’s Computer Science Department",
+        "summary": "Mason named Songqing Chen chair of the Department of Computer Science. Chen joined the department in 2004 and now leads its efforts to adapt computing education to advances in AI.",
+        "date": "2026-09-22",
+        "category": "faculty-achievement",
+        "people": [
+            "Songqing Chen"
+        ],
+        "tags": [
+            "Department chair",
+            "Computer science education"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://content.gmu.edu/news/2026-09/growing-george-mason-songqing-chen-looks-future-computer-science",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "monroe-white-youth-ai-literacy-2026",
+        "title": "Thema Monroe-White joins AI literacy pilot in Prince George’s County",
+        "summary": "Monroe-White is working with Bowie State University and the Young Data Scientists League to help students decide when to use AI and assess who it affects. The Pull Up Fund supports the $1 million initiative, which starts with a one-year pilot.",
+        "date": "2026-08-31",
+        "category": "grant",
+        "people": [
+            "Thema Monroe-White"
+        ],
+        "tags": [
+            "AI literacy",
+            "Pull Up Fund",
+            "Education"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2026-08/george-mason-researcher-brings-critical-ai-literacy-program-prince-georges-county",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "hong-4va-2026",
+        "title": "4-VA funds research on robot video in missing person searches",
+        "summary": "Sungsoo (Ray) Hong and Virginia Tech collaborators will study how public safety teams can interpret video from multiple robots when searching for missing people in cities.",
+        "date": "2026-10-08",
+        "category": "grant",
+        "people": [
+            "Sungsoo (Ray) Hong"
+        ],
+        "tags": [
+            "4-VA",
+            "Robotics"
+        ],
+        "sourceName": "George Mason Office of the Provost",
+        "sourceUrl": "https://provost.gmu.edu/news/2026-10/twenty-george-mason-researchers-receive-4-va-funding-collaborative-research",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "xiao-4va-2026",
+        "title": "4-VA supports autonomous robots for first responders",
+        "summary": "Xuesu Xiao received a 4-VA collaborative research award with the University of Virginia to develop agile robots that can act autonomously during emergency response.",
+        "date": "2026-10-08",
+        "category": "grant",
+        "people": [
+            "Xuesu Xiao"
+        ],
+        "tags": [
+            "4-VA",
+            "Robotics"
+        ],
+        "sourceName": "George Mason Office of the Provost",
+        "sourceUrl": "https://provost.gmu.edu/news/2026-10/twenty-george-mason-researchers-receive-4-va-funding-collaborative-research",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "johnson-matthews-4va-2026",
+        "title": "4-VA funds work on helping developers learn large codebases",
+        "summary": "Brittany Johnson-Matthews received a complementary 4-VA grant as a co-investigator on a Virginia Tech project studying AI-generated interfaces for developers new to a codebase.",
+        "date": "2026-10-08",
+        "category": "grant",
+        "people": [
+            "Brittany Johnson-Matthews"
+        ],
+        "tags": [
+            "4-VA",
+            "Software engineering"
+        ],
+        "sourceName": "George Mason Office of the Provost",
+        "sourceUrl": "https://provost.gmu.edu/news/2026-10/twenty-george-mason-researchers-receive-4-va-funding-collaborative-research",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "yao-4va-2026",
+        "title": "4-VA supports research on safer language model responses for young people",
+        "summary": "Ziyu Yao received a complementary 4-VA grant as a co-investigator on a University of Virginia project to improve the safety of language model responses intended for young users.",
+        "date": "2026-10-08",
+        "category": "grant",
+        "people": [
+            "Ziyu Yao"
+        ],
+        "tags": [
+            "4-VA",
+            "AI safety"
+        ],
+        "sourceName": "George Mason Office of the Provost",
+        "sourceUrl": "https://provost.gmu.edu/news/2026-10/twenty-george-mason-researchers-receive-4-va-funding-collaborative-research",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "zhang-4va-2026",
+        "title": "4-VA backs research on hardware security for audit systems",
+        "summary": "Xiaokuan Zhang received a complementary 4-VA grant as a co-investigator on a University of Virginia project that uses hardware security features to make audit systems more trustworthy.",
+        "date": "2026-10-08",
+        "category": "grant",
+        "people": [
+            "Xiaokuan Zhang"
+        ],
+        "tags": [
+            "4-VA",
+            "Hardware security"
+        ],
+        "sourceName": "George Mason Office of the Provost",
+        "sourceUrl": "https://provost.gmu.edu/news/2026-10/twenty-george-mason-researchers-receive-4-va-funding-collaborative-research",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "de-costa-honors-robotics-2026",
+        "title": "Alexia De Costa wins Honors College Outstanding Achievement Award",
+        "summary": "Applied computer science student Alexia De Costa created interactive art installations to explain robotics concepts. Missy Cummings and Jesse Kirkpatrick mentored her at the Mason Autonomy and Robotics Center.",
+        "date": "2026-05-01",
+        "category": "student-achievement",
+        "people": [
+            "Alexia De Costa",
+            "Missy Cummings"
+        ],
+        "students": [
+            "Alexia De Costa"
+        ],
+        "tags": [
+            "Honors College",
+            "Robotics",
+            "Undergraduate research"
+        ],
+        "sourceName": "George Mason Honors College",
+        "sourceUrl": "https://honorscollege.gmu.edu/news/2026-10/student-alexia-decosta-wins-outstanding-achievement-award-robotics-research-and-stem",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "sood-schwartzstein-2026",
+        "title": "Siddhant Sood wins the Schwartzstein Outstanding Achievement Award",
+        "summary": "The Honors College recognized CS student Siddhant Sood, who studied AI agent security with Xiaokuan Zhang while also conducting research in Mason’s Experimental Geometry Lab. Sood graduated in May after four semesters.",
+        "date": "2026-05-01",
+        "category": "student-achievement",
+        "people": [
+            "Siddhant Sood",
+            "Xiaokuan Zhang"
+        ],
+        "students": [
+            "Siddhant Sood"
+        ],
+        "tags": [
+            "Honors College",
+            "Undergraduate research",
+            "AI security"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://content.gmu.edu/news/2026-10/computer-science-student-siddhant-sood-wins-outstanding-achievement-award-ahead-early",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "johri-fulbright-specialist-2025",
+        "title": "Aditya Johri helps redesign doctoral training at Aalto University",
+        "summary": "As a Fulbright Specialist in Finland, Johri co-designed three workshops on how engineering doctoral students receive feedback. He and his Aalto colleagues led the first workshop with 25 faculty members.",
+        "date": "2025-09-25",
+        "category": "faculty-achievement",
+        "people": [
+            "Aditya Johri"
+        ],
+        "tags": [
+            "Fulbright Specialist",
+            "Engineering education"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://content.gmu.edu/news/2025-09/fulbright-specialist-program-takes-professor-back-finland-improve-engineering-doctoral",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "wei-robotic-eyes-2025",
+        "title": "Qi Wei joins $1.17 million project to study eye movement with robotic eyes",
+        "summary": "Qi Wei is a co-investigator on a four-year NIH project led by Ningshi Yao. The team will use artificial muscles to model how the eyes move together and study strabismus.",
+        "date": "2025-07-30",
+        "category": "grant",
+        "people": [
+            "Qi Wei"
+        ],
+        "tags": [
+            "NIH",
+            "Robotics",
+            "Bioengineering"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://content.gmu.edu/news/2025-07/engineering-better-vision-george-mason-professors-lead-117m-nih-project",
+        "relatedLinks": [
+            {
+                "label": "Qi Wei at Mason",
+                "url": "https://content.gmu.edu/profiles/qwei2"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "shehu-virginia-ai-task-force-2024",
+        "title": "Virginia names Amarda Shehu to higher education AI task force",
+        "summary": "The State Council of Higher Education for Virginia selected Shehu and fellow Mason professor Padhu Seshaiyer to help develop guidance on AI use in higher education under Executive Order 30.",
+        "date": "2024-07-27",
+        "category": "faculty-achievement",
+        "people": [
+            "Amarda Shehu"
+        ],
+        "tags": [
+            "SCHEV",
+            "AI policy",
+            "Higher education"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2024-07/two-george-mason-faculty-appointed-virginia-ai-task-force",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "cummings-marc-foia-2026",
+        "title": "Robotics Academy interns build a dataset to test AI document searches",
+        "summary": "Interns working with Missy Cummings and Jesse Kirkpatrick at the Mason Autonomy and Robotics Center built a dataset to test whether language models can find relevant information in large collections of Freedom of Information Act documents.",
+        "date": "2026-08-21",
+        "category": "research",
+        "people": [
+            "Missy Cummings"
+        ],
+        "tags": [
+            "MARC",
+            "Information retrieval",
+            "FOIA",
+            "Language models"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2026-08/future-inventors-and-innovators-get-hands-george-masons-summer-programs",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "shehu-ai-teaching-ambassadors-2026",
+        "title": "Amarda Shehu helps launch a yearlong AI literacy program for educators",
+        "summary": "Amarda Shehu, Peng Warweg, Padhu Seshaiyer and Manpriya Dua created Mason’s Ambassadors of Teaching in the Age of AI program. About 50 participants joined the first cohort, which draws on Shehu’s AI for All course.",
+        "date": "2026-06-22",
+        "category": "faculty-achievement",
+        "people": [
+            "Amarda Shehu"
+        ],
+        "tags": [
+            "AI literacy",
+            "Education",
+            "ATAA"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2026-07/new-initiative-aims-build-ai-literacy-among-educators-through-year-long-professional",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "cummings-california-senate-2026",
+        "title": "Missy Cummings testifies before the California Senate on autonomous vehicles",
+        "summary": "Cummings told the Senate Transportation Committee that driver assistance systems should operate only under the conditions they were designed for. She also described how autonomous vehicles still depend on human oversight.",
+        "date": "2026-03-24",
+        "category": "research",
+        "people": [
+            "Missy Cummings"
+        ],
+        "tags": [
+            "Autonomous vehicles",
+            "California Senate",
+            "Human factors"
+        ],
+        "sourceName": "CalMatters Digital Democracy hearing transcript",
+        "sourceUrl": "https://calmatters.digitaldemocracy.org/hearings/h-13270",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "cummings-drone-robotaxi-2026",
+        "title": "Missy Cummings draws lessons for robotaxis from military drones",
+        "summary": "Writing in IEEE Spectrum, Cummings examines how remote operators cope with long quiet periods interrupted by sudden demands. She argues that robotaxi companies should draw on aviation experience when training operators and planning for emergencies.",
+        "date": "2026-03-02",
+        "category": "research",
+        "people": [
+            "Missy Cummings"
+        ],
+        "tags": [
+            "Human factors",
+            "Remote operation",
+            "Drones",
+            "Robotaxis"
+        ],
+        "sourceName": "IEEE Spectrum",
+        "sourceUrl": "https://spectrum.ieee.org/military-drones-self-driving-cars",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "cummings-robotics-phd-2025",
+        "title": "Mason names Missy Cummings director of Virginia’s first robotics PhD program",
+        "summary": "George Mason announced that Cummings would direct the new interdisciplinary program, led by Mechanical Engineering. Virginia’s higher education council approved the program on July 10.",
+        "date": "2025-07-22",
+        "category": "faculty-achievement",
+        "people": [
+            "Missy Cummings"
+        ],
+        "tags": [
+            "Robotics",
+            "PhD program",
+            "MARC"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2025-07/george-mason-launches-virginias-first-robotics-phd",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "shehu-ai2nexus-2025",
+        "title": "Amarda Shehu and Charmaine Madison introduce AI2Nexus",
+        "summary": "Mason’s chief AI officer Amarda Shehu and chief information officer Charmaine Madison introduced AI2Nexus to connect campus AI resources with regional and statewide partners. Shehu also led the task force that drafted Mason’s AI guidelines.",
+        "date": "2025",
+        "category": "faculty-achievement",
+        "people": [
+            "Amarda Shehu"
+        ],
+        "tags": [
+            "AI2Nexus",
+            "AI governance"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2026-09/george-mason-receives-top-ai-readiness-score-virginia-airedexai",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "shehu-chief-ai-officer-2024",
+        "title": "Mason names Amarda Shehu its first chief AI officer",
+        "summary": "George Mason appointed Shehu vice president and chief AI officer to lead the university’s AI strategy for research, teaching and partnerships.",
+        "date": "2024-09-04",
+        "category": "faculty-achievement",
+        "people": [
+            "Amarda Shehu"
+        ],
+        "tags": [
+            "Artificial intelligence",
+            "University leadership"
+        ],
+        "sourceName": "George Mason University",
+        "sourceUrl": "https://www.gmu.edu/news/2024-09/george-mason-universitys-amarda-shehu-appointed-inaugural-chief-artificial",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "khan-google-student-ambassador-2026",
+        "title": "Google selects CS senior Fehmaan Ali Khan as a student ambassador",
+        "summary": "Khan and fellow ambassador Pierce Keo-Yann founded Mason’s Gemini Campus Club in October. Khan serves as president and helps students across majors try AI tools.",
+        "date": "2026-12-15",
+        "category": "student-achievement",
+        "people": [
+            "Fehmaan Ali Khan",
+            "Pierce Keo-Yann"
+        ],
+        "students": [
+            "Fehmaan Ali Khan",
+            "Pierce Keo-Yann"
+        ],
+        "tags": [
+            "Google",
+            "Student ambassadors",
+            "Gemini Campus Club"
+        ],
+        "sourceName": "George Mason College of Engineering and Computing",
+        "sourceUrl": "https://cec.gmu.edu/news/2026-12/george-mason-students-position-university-forefront-googles-new-ambassador-program",
+        "relatedLinks": [
+            {
+                "label": "Khan’s study tips on Google’s blog",
+                "url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "batta-baseball-pitching-2026",
+        "title": "Sreeya Batta helps Mason baseball coaches predict strikes",
+        "summary": "CS master’s student Sreeya Batta worked with PhD candidate Noelle Saine and baseball operations director Kyle Darmstead to model how consistently pitchers throw strikes. The model helps coaches identify which physical performance measures matter most.",
+        "date": "2026-12-07",
+        "category": "research",
+        "people": [
+            "Sreeya Batta",
+            "Noelle Saine"
+        ],
+        "students": [
+            "Sreeya Batta",
+            "Noelle Saine"
+        ],
+        "tags": [
+            "Sports analytics",
+            "Machine learning",
+            "Baseball"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-12/computer-science-grad-student-helps-predict-perfect-pitch",
+        "relatedLinks": [
+            {
+                "label": "Mason baseball",
+                "url": "https://gomason.com/sports/baseball"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "parkeye-campus-parking-2026",
+        "title": "CS students build Parkeye to predict campus parking availability",
+        "summary": "Tona Otoro and Sami Saleh created Parkeye with four fellow students. The app uses class schedules, weather and past parking data to predict where drivers can find spaces that match their permits.",
+        "date": "2026-12-03",
+        "category": "student-achievement",
+        "people": [
+            "Tona Otoro",
+            "Sami Saleh",
+            "Shabeer Manalai",
+            "Trong-Tin Mai",
+            "Rafsan Islam",
+            "Aayusha Sapkota"
+        ],
+        "students": [
+            "Tona Otoro",
+            "Sami Saleh",
+            "Shabeer Manalai",
+            "Trong-Tin Mai",
+            "Rafsan Islam",
+            "Aayusha Sapkota"
+        ],
+        "tags": [
+            "Parkeye",
+            "Machine learning",
+            "Campus parking"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-09/patriot-parking-predictions-putting-students-proper-spot",
+        "relatedLinks": [
+            {
+                "label": "Parkeye",
+                "url": "https://www.parkeye.app/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "barely-initialized-icpc-2026",
+        "title": "Barely Initialized wins ICPC Division 2 at Johns Hopkins",
+        "summary": "Duc Nguyen, Dannielle Nguyen and Cora Le placed first at the Johns Hopkins site of the ICPC Mid-Atlantic Regional and 13th among 103 teams across the Mid-Atlantic, South Central and Southeast regions. CS adjunct professor Bobby Chab reported that Mason was the first team to solve “Volleyball Scoring,” one of the contest’s 13 problems.",
+        "date": "2026-11-07",
+        "category": "student-achievement",
+        "people": [
+            "Duc Nguyen",
+            "Dannielle Nguyen",
+            "Cora Le",
+            "Bobby Chab"
+        ],
+        "students": [
+            "Duc Nguyen",
+            "Dannielle Nguyen",
+            "Cora Le"
+        ],
+        "tags": [
+            "ICPC",
+            "Competitive programming",
+            "Mid-Atlantic",
+            "Division 2"
+        ],
+        "sourceName": "ICPC North America South Division 2 standings",
+        "sourceUrl": "https://nasouth26.kattis.com/contests/nasouth26d2/standings",
+        "relatedLinks": [
+            {
+                "label": "Volleyball Scoring problem",
+                "url": "https://nasouth26.kattis.com/contests/nasouth26d2/problems/volleyballscoring"
+            },
+            {
+                "label": "Contest problems",
+                "url": "https://nasouth26.kattis.com/contests/nasouth26d2/problems"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "esmael-pedaltopia-2026",
+        "title": "Mohammed Esmael pitches PedalTopia at Mason’s Accelerate Student Competition",
+        "summary": "CS senior Mohammed Esmael presented a stationary bike game that uses Craig Yu’s research to create personalized exercise routes. Riders at Mason Square can race other players or AI opponents.",
+        "date": "2026-11-05",
+        "category": "student-achievement",
+        "people": [
+            "Mohammed Esmael",
+            "Craig Yu"
+        ],
+        "students": [
+            "Mohammed Esmael"
+        ],
+        "tags": [
+            "PedalTopia",
+            "Entrepreneurship",
+            "AI"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-11/student-entrepreneur-helps-take-ai-technology-lab-marketplace",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "khadka-veterans-foundation-2026",
+        "title": "Mason students build a donation platform for a local veterans foundation",
+        "summary": "CS student Spandan Khadka designed the Northern Virginia Vietnam Veterans Foundation’s site around the needs of donors and veterans seeking help. Cyber security engineering student Zachary Wasserman built the donation system.",
+        "date": "2026-11-05",
+        "category": "student-achievement",
+        "people": [
+            "Spandan Khadka",
+            "Zachary Wasserman"
+        ],
+        "students": [
+            "Spandan Khadka",
+            "Zachary Wasserman"
+        ],
+        "tags": [
+            "Commonwealth Cyber Initiative",
+            "Web development",
+            "Veterans"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-11/serving-those-who-served-george-mason-students-fortify-veterans-foundation",
+        "relatedLinks": [
+            {
+                "label": "Northern Virginia Vietnam Veterans Foundation",
+                "url": "https://www.nvvvf.org/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "ibrahim-zerihun-last-mile-2026",
+        "title": "Last Mile wins $10,000 in the Microsoft and CCI Innovation Challenge",
+        "summary": "CS major Iamen Ibrahim and IT major Caleb Zerihun won the Virginia grand prize for Last Mile. Their platform helps disaster survivors find local aid, translate alerts and check for fraud.",
+        "date": "2026-10-12",
+        "category": "student-achievement",
+        "people": [
+            "Iamen Ibrahim",
+            "Caleb Zerihun"
+        ],
+        "students": [
+            "Iamen Ibrahim",
+            "Caleb Zerihun"
+        ],
+        "tags": [
+            "Microsoft",
+            "Commonwealth Cyber Initiative",
+            "Disaster recovery"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-10/george-mason-students-win-microsoft-cci-innovation-challenge-ai-powered-disaster",
+        "relatedLinks": [
+            {
+                "label": "Interview with Iamen Ibrahim",
+                "url": "https://cyberinitiative.org/cci-news/2026/hackathon-winner-iamen-ibrahim.html"
+            },
+            {
+                "label": "Interview with Caleb Zerihun",
+                "url": "https://cyberinitiative.org/cci-news/2026/hackathon-winner-caleb-zerihun.html"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "manjunatha-raytheon-robotics-2026",
+        "title": "Mason wins the Raytheon Autonomous Vehicle Competition without GPS",
+        "summary": "CS student Gagan Manjunatha and his teammates completed all three missions using onboard sensors and visual navigation. Meah Chambers led the team, and Xuesu Xiao was one of its faculty advisors.",
+        "date": "2026-04-24",
+        "category": "student-achievement",
+        "people": [
+            "Gagan Manjunatha",
+            "Meah Chambers",
+            "Luis Anchundia",
+            "James Daniel",
+            "Konraad Ludwig",
+            "Hassan Youssef",
+            "Emma Misevschi",
+            "Thomas Fletcher",
+            "Christopher Romero-Klevisha",
+            "Toan Do",
+            "Connor Roberts",
+            "William Maynard",
+            "Logan Teyema",
+            "Ellie Kwon",
+            "Rico Rodriguez",
+            "Nick Kasa",
+            "Yousif Alani",
+            "Xuesu Xiao"
+        ],
+        "students": [
+            "Gagan Manjunatha",
+            "Meah Chambers",
+            "Luis Anchundia",
+            "James Daniel",
+            "Konraad Ludwig",
+            "Hassan Youssef",
+            "Emma Misevschi",
+            "Thomas Fletcher",
+            "Christopher Romero-Klevisha",
+            "Toan Do",
+            "Connor Roberts",
+            "William Maynard",
+            "Logan Teyema",
+            "Ellie Kwon",
+            "Rico Rodriguez",
+            "Nick Kasa",
+            "Yousif Alani"
+        ],
+        "tags": [
+            "Robotics",
+            "Raytheon",
+            "Autonomous vehicles"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-05/george-mason-students-fly-first-place-no-gps-no-grade-and-almost-no-problems",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "yetukuri-eduverse-patriot-pitch-2026",
+        "title": "Jagan Yetukuri wins $13,000 at the Patriot Pitch Competition",
+        "summary": "CS major Jagan Yetukuri won $8,000 for first place in the Early-Stage Ventures track and a $5,000 Patriots’ Choice Award. His startup, EduVerse, helps employers assess how job candidates develop technical skills over time.",
+        "date": "2026-04-09",
+        "category": "student-achievement",
+        "people": [
+            "Jagan Yetukuri"
+        ],
+        "students": [
+            "Jagan Yetukuri"
+        ],
+        "tags": [
+            "EduVerse",
+            "Patriot Pitch",
+            "Entrepreneurship"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2026-04/student-startup-eduverse-wins-13k-rethink-tech-hiring",
+        "relatedLinks": [
+            {
+                "label": "EduVerse at the MIX Incubator",
+                "url": "https://www.mix.gmu.edu/blog/mix-incubator-success-story-eduverse-jagan-yetukuri-wins-big-at-patriot-pitch-with-13000"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "best-chin-dahlgren-cyber-challenge-2024",
+        "title": "Mason students take first place and $60,000 in Navy cyber challenge",
+        "summary": "CS undergraduate Sam Best, cyber security engineering undergraduate Noah Korzak and PhD student Tommy Chin won the Naval Surface Warfare Center Dahlgren Division’s Cyber Resiliency and Measurement Challenge. The team came from Kun Sun’s research group.",
+        "date": "2024-10-23",
+        "category": "student-achievement",
+        "people": [
+            "Sam Best",
+            "Noah Korzak",
+            "Tommy Chin",
+            "Kun Sun"
+        ],
+        "students": [
+            "Sam Best",
+            "Noah Korzak",
+            "Tommy Chin"
+        ],
+        "tags": [
+            "Cybersecurity",
+            "U.S. Navy",
+            "Dahlgren"
+        ],
+        "sourceName": "George Mason CS",
+        "sourceUrl": "https://cs.gmu.edu/news/2024-11/student-team-wins-first-place-60k-cyber-warfare-challenge",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-iclr-2027",
+        "title": "ICLR 2027 accepts two ROARS papers on neural network verification",
+        "summary": "Hai Duong, Thanh Le and ThanhVu Nguyen developed ZonoGPT to verify classifiers based on GPT-2. With Nguyen Ho, they also developed mBFV to check whether neural networks remain robust when bits flip in multiple parameters.",
+        "date": "2026-12-17",
+        "category": "paper",
+        "people": [
+            "ThanhVu (Vu) Nguyen",
+            "Hai Duong",
+            "Thanh Le",
+            "Nguyen Ho"
+        ],
+        "tags": [
+            "ICLR",
+            "ROARS",
+            "ZonoGPT",
+            "mBFV",
+            "Neural network verification"
+        ],
+        "sourceName": "Thanh Le’s research page",
+        "sourceUrl": "https://thanhle.xyz/#news",
+        "relatedLinks": [
+            {
+                "label": "ZonoGPT paper (PDF)",
+                "url": "https://thanhle.xyz/publication/2026/zonogpt.pdf"
+            },
+            {
+                "label": "mBFV paper (PDF)",
+                "url": "https://thanhle.xyz/publication/2026/mbfv.pdf"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "yang-discofi-2026",
+        "title": "DiscoFI finds hardware faults that can disrupt autonomous driving",
+        "summary": "Daehyun Lee, Yu Sun, Lishan Yang and collaborators published DiscoFI in Proceedings of the ACM on Measurement and Analysis of Computing Systems. The method uses shifts in predicted paths to identify which faults to test in a driving simulator.",
+        "date": "2026-12-02",
+        "category": "paper",
+        "people": [
+            "Lishan Yang",
+            "Daehyun Lee",
+            "Yu Sun"
+        ],
+        "tags": [
+            "SIGMETRICS",
+            "POMACS",
+            "Autonomous driving",
+            "Fault injection"
+        ],
+        "sourceName": "ACM",
+        "sourceUrl": "https://doi.org/10.1145/3857365",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-vnncomp-report-2026",
+        "title": "ThanhVu Nguyen and colleagues publish the VNN-COMP 2026 report",
+        "summary": "The organizers of the seventh neural network verification competition compare how quickly tools solve the same benchmarks on identical hardware. The report documents the rules, results and lessons from this year’s competition.",
+        "date": "2026-11-18",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "VNN-COMP",
+            "ROARS",
+            "Neural network verification"
+        ],
+        "sourceName": "VNN-COMP 2026 report on arXiv",
+        "sourceUrl": "https://arxiv.org/abs/2611.24114",
+        "relatedLinks": [
+            {
+                "label": "VNN-COMP 2026",
+                "url": "https://github.com/VNN-COMP/vnncomp2026"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "roars-vietprofs-2026",
+        "title": "ROARS launches VietProfs",
+        "summary": "ThanhVu Nguyen’s lab released VietProfs, a searchable directory of Vietnamese professors, researchers and scientists worldwide.",
+        "date": "2026-08",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "VietProfs",
+            "ROARS",
+            "Academic directories"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "relatedLinks": [
+            {
+                "label": "VietProfs",
+                "url": "https://vietprofs.roars.dev/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "porfirio-isl-2026",
+        "title": "ARI Lab releases Interaction Specification Language 1.1",
+        "summary": "David Porfirio’s lab released version 1.1 of ISL, which represents robot programs as goal automata so developers can test and analyze robot application development tools.",
+        "date": "2026-02-17",
+        "category": "research",
+        "people": [
+            "David Porfirio"
+        ],
+        "tags": [
+            "Robotics",
+            "ISL",
+            "Human-robot interaction"
+        ],
+        "sourceName": "ARI Lab",
+        "sourceUrl": "https://ari-lab-gmu.github.io/",
+        "relatedLinks": [
+            {
+                "label": "ISL parser",
+                "url": "https://github.com/dporfirio/ISL-Parser"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "stein-dhakal-ral-2026",
+        "title": "Roshan Dhakal leads study on how robots can plan ahead when moving objects",
+        "summary": "IEEE Robotics and Automation Letters accepted Dhakal’s paper on how robots can rearrange objects with future tasks in mind. His coauthors include Gregory Stein and Xuesu Xiao.",
+        "date": "2026-02",
+        "category": "paper",
+        "people": [
+            "Gregory Stein",
+            "Xuesu Xiao",
+            "Roshan Dhakal"
+        ],
+        "tags": [
+            "RA-L",
+            "Robotics",
+            "Task and motion planning"
+        ],
+        "sourceName": "Gregory Stein’s homepage",
+        "sourceUrl": "https://gjstein.com/",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-bibtex-2026",
+        "title": "ROARS releases a searchable BibTeX viewer",
+        "summary": "ThanhVu Nguyen’s lab released a web app that lets readers load a BibTeX file, search publications and group them by year or type.",
+        "date": "2026-01",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "BibTeX",
+            "ROARS",
+            "Research software"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "relatedLinks": [
+            {
+                "label": "BibTeX viewer",
+                "url": "https://bibtex.roars.dev/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "roars-jahnvi-ms-2026",
+        "title": "Jahnvi graduates from Mason and begins doctoral study at Stevens",
+        "summary": "ROARS reports that Jahnvi completed her MS at George Mason and is pursuing a PhD in systems engineering at Stevens Institute of Technology.",
+        "date": "2026",
+        "category": "graduation",
+        "people": [
+            "ThanhVu (Vu) Nguyen",
+            "Jahnvi"
+        ],
+        "tags": [
+            "MS",
+            "ROARS",
+            "Systems engineering"
+        ],
+        "sourceName": "ROARS Lab alumni",
+        "sourceUrl": "https://roars.dev/#people",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "roars-cspicks-2025",
+        "title": "ROARS launches CSPicks for prospective CS PhD students",
+        "summary": "ThanhVu Nguyen’s lab released CSPicks to help prospective students explore computer science faculty and PhD programs.",
+        "date": "2025-12",
+        "category": "research",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "CSPicks",
+            "ROARS",
+            "PhD programs"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "relatedLinks": [
+            {
+                "label": "CSPicks",
+                "url": "https://cspicks.roars.dev/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "ishimwe-nguyen-ssbse-2025",
+        "title": "Didier Ishimwe and ThanhVu Nguyen win an SSBSE Best Paper Award",
+        "summary": "The International Symposium on Search Based Software Engineering recognized their paper on using language models to guide fuzzing toward inputs that trigger pathological program behavior.",
+        "date": "2025-09",
+        "category": "paper-award",
+        "people": [
+            "ThanhVu (Vu) Nguyen",
+            "Didier Ishimwe"
+        ],
+        "tags": [
+            "SSBSE",
+            "ROARS",
+            "Best Paper",
+            "Fuzzing"
+        ],
+        "sourceName": "SSBSE 2025",
+        "sourceUrl": "https://ssbse.com/2025/",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "nguyen-nvidia-grant-2025",
+        "title": "NVIDIA awards ThanhVu Nguyen a DGX Spark system",
+        "summary": "Nguyen received the hardware through NVIDIA’s Academic Grant Program for his research at George Mason.",
+        "date": "2025-09",
+        "category": "grant",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "NVIDIA",
+            "ROARS",
+            "DGX Spark"
+        ],
+        "sourceName": "ThanhVu Nguyen’s CV",
+        "sourceUrl": "https://tvn.roars.dev/cv/cv.pdf",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "nguyen-acm-senior-member-2025",
+        "title": "ACM names ThanhVu Nguyen a Senior Member",
+        "summary": "The Association for Computing Machinery elevated Nguyen to Senior Member in July 2025.",
+        "date": "2025-07",
+        "category": "faculty-achievement",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "ACM",
+            "Senior Member",
+            "ROARS"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
+        "id": "nguyen-ieee-senior-member-2025",
+        "title": "IEEE names ThanhVu Nguyen a Senior Member",
+        "summary": "The Institute of Electrical and Electronics Engineers elevated Nguyen to Senior Member in April 2025.",
+        "date": "2025-04",
+        "category": "faculty-achievement",
+        "people": [
+            "ThanhVu (Vu) Nguyen"
+        ],
+        "tags": [
+            "IEEE",
+            "Senior Member",
+            "ROARS"
+        ],
+        "sourceName": "ROARS Lab",
+        "sourceUrl": "https://roars.dev/#news",
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
+    },
+    {
         "id": "pathak-nsf-nextg-backscatter-2026",
         "title": "NSF funds Pathak's ultra-low-power IoT work with NextG networks",
         "summary": "Parth Pathak receives a collaborative NSF NeTS award to develop high-speed, ultra-low-power backscatter IoT devices that work with 5G and next-generation networks. NSF's award to George Mason is $250,000, starting December 15, 2026.",
@@ -55,8 +1056,14 @@
         ],
         "sourceName": "CAT Lab",
         "sourceUrl": "https://deep-learning-profiling-tools.github.io/CAT-Lab/news/2026-08-04-llmprof-sc2026/",
-        "lastModified": "2026-12-11",
-        "lastVerified": "2026-12-11"
+        "relatedLinks": [
+            {
+                "label": "LLMPROF paper",
+                "url": "https://deep-learning-profiling-tools.github.io/CAT-Lab/publication/llmprof_sc2026/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "craig-yu-crc-best-poster-2026",
@@ -114,8 +1121,18 @@
         ],
         "sourceName": "CraGL",
         "sourceUrl": "https://cragl.cs.gmu.edu/",
-        "lastModified": "2026-11-27",
-        "lastVerified": "2026-11-27"
+        "relatedLinks": [
+            {
+                "label": "RBF Your SDF",
+                "url": "https://cragl.cs.gmu.edu/rbfyoursdf/"
+            },
+            {
+                "label": "Palette-based editing",
+                "url": "https://cragl.cs.gmu.edu/palettegaussian/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "albanese-lybarger-cci-showcase-2026",
@@ -195,8 +1212,14 @@
         ],
         "sourceName": "GMU College of Engineering and Computing",
         "sourceUrl": "https://cec.gmu.edu/news/2026-11/defending-domains-george-mason-launches-1-million-internet-security-initiative",
-        "lastModified": "2026-11-20",
-        "lastVerified": "2026-11-20"
+        "relatedLinks": [
+            {
+                "label": "Wassim Itani at Mason",
+                "url": "https://cec.gmu.edu/profiles/wassims"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "yu-speakeasy-neurips-2026",
@@ -1015,8 +2038,14 @@
         ],
         "sourceName": "GMU College of Engineering and Computing",
         "sourceUrl": "https://cec.gmu.edu/news/2026-11/teaching-ai-expect-unexpected",
-        "lastModified": "2026-11-27",
-        "lastVerified": "2026-11-27"
+        "relatedLinks": [
+            {
+                "label": "Jie Xu",
+                "url": "https://mason.gmu.edu/~jxu13/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "zhou-nsf-pose-tile-debugger-2026",
@@ -1162,8 +2191,14 @@
         ],
         "sourceName": "Qiang Zeng’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~zeng/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Qiang Zeng’s students",
+                "url": "https://people.cs.gmu.edu/~zeng/students.html"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "robotixx-iros-corl-2026",
@@ -1220,8 +2255,14 @@
         ],
         "sourceName": "Alignment Lab",
         "sourceUrl": "https://alignment.lab.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Alignment Lab projects",
+                "url": "https://alignment.lab.gmu.edu/research"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "kornaropoulos-usenix-security-pwnie-2026",
@@ -1239,8 +2280,14 @@
         ],
         "sourceName": "Evgenios Kornaropoulos’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~evgenios/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Kornaropoulos research group",
+                "url": "https://people.cs.gmu.edu/~evgenios/research"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "ye-cvpr-tpami-2025-2026",
@@ -1277,8 +2324,14 @@
         ],
         "sourceName": "Evgenios Kornaropoulos’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~evgenios/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CEC award recipients",
+                "url": "https://cec.gmu.edu/meet-our-faculty/faculty-and-staff-excellence-awards"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "rahman-phd-defense-amazon-2026",
@@ -1421,13 +2474,14 @@
     },
     {
         "id": "roars-neurips-2026",
-        "title": "ROARS Lab paper accepted at NeurIPS 2026",
-        "summary": "Hai Duong leads a NeurIPS 2026 research paper on using reinforcement learning to aid neural network verification.",
+        "title": "NeurIPS accepts ROARS paper on reinforcement learning for verification",
+        "summary": "Co-first authors Hai Duong and Thanh Le worked with ThanhVu Nguyen to use reinforcement learning to guide branching decisions in NeuralSAT.",
         "date": "2026-09",
         "category": "paper",
         "people": [
             "ThanhVu (Vu) Nguyen",
-            "Hai Duong"
+            "Hai Duong",
+            "Thanh Le"
         ],
         "tags": [
             "NeurIPS",
@@ -1436,8 +2490,22 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Smart branching code",
+                "url": "https://github.com/dynaroars/rl-smart-branching"
+            },
+            {
+                "label": "NeuralSAT",
+                "url": "https://github.com/dynaroars/neuralsat"
+            },
+            {
+                "label": "Thanh Le",
+                "url": "https://thanhle.xyz/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "zhang-ndss-ccs-tosem-2026",
@@ -1458,8 +2526,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Xiaokuan Zhang at Mason",
+                "url": "https://cs.gmu.edu/profiles/xzhang46"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "zeng-students-neurips-2026",
@@ -1479,8 +2553,14 @@
         ],
         "sourceName": "Qiang Zeng’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~zeng/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Qiang Zeng’s students",
+                "url": "https://people.cs.gmu.edu/~zeng/students.html"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "cat-hpc-bench-neurips-2026",
@@ -1498,8 +2578,14 @@
         ],
         "sourceName": "CAT Lab",
         "sourceUrl": "https://deep-learning-profiling-tools.github.io/CAT-Lab/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "HPC-Bench paper",
+                "url": "https://deep-learning-profiling-tools.github.io/CAT-Lab/publication/hpc-bench_neurips2026/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "lu-emnlp-2026",
@@ -1557,8 +2643,14 @@
         ],
         "sourceName": "CAT Lab",
         "sourceUrl": "https://deep-learning-profiling-tools.github.io/CAT-Lab/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NKI Teaching Lab paper",
+                "url": "https://deep-learning-profiling-tools.github.io/CAT-Lab/publication/nkilab_sigcse2027/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "roars-neuralsat-vnncomp-2026",
@@ -1577,8 +2669,14 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NeuralSAT",
+                "url": "https://github.com/dynaroars/neuralsat"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-flashbob-neurips-2026",
@@ -1642,9 +2740,9 @@
     },
     {
         "id": "porfirio-uist-2026",
-        "title": "Puqi Zhou paper accepted at UIST 2026",
-        "summary": "Puqi Zhou has a paper accepted at the 2026 ACM Symposium on User Interface Software and Technology.",
-        "date": "2026-08",
+        "title": "UIST accepts Puqi Zhou’s paper on robot operator attention",
+        "summary": "Puqi Zhou and coauthors including David Porfirio developed Attune, a tool that lets robot operators annotate their own attention patterns.",
+        "date": "2026-08-09",
         "category": "paper",
         "people": [
             "David Porfirio",
@@ -1656,8 +2754,14 @@
         ],
         "sourceName": "ARI Lab",
         "sourceUrl": "https://ari-lab-gmu.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Attune code",
+                "url": "https://github.com/ari-lab-gmu/Attune_UIST26"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "shuochao-mobicom-2026",
@@ -1877,8 +2981,14 @@
         ],
         "sourceName": "GMU Computer Science",
         "sourceUrl": "https://cs.gmu.edu/news/2026-06/why-did-ai-agent-cross-road",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Multi-Agent Comedy Club paper",
+                "url": "https://aclanthology.org/2026.findings-acl.145/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "yadav-ieee-sp-distinguished-paper-2026",
@@ -1936,8 +3046,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Xiaokuan Zhang at Mason",
+                "url": "https://cs.gmu.edu/profiles/xzhang46"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "culpa-usenix-security-2026",
@@ -2116,12 +3232,13 @@
     {
         "id": "roars-cvpr-highlight-2026",
         "title": "Vision verification paper selected as CVPR Highlight",
-        "summary": "ROARS Lab reports a CVPR 2026 Highlight for Hai Duong’s research paper on verifying AI-based computer vision systems.",
+        "summary": "CVPR selected the ROARS paper on verifying neural network robustness under dual perturbations as a 2026 Highlight. Hai Duong and Thanh Le are among the authors.",
         "date": "2026-04",
         "category": "paper-award",
         "people": [
             "ThanhVu (Vu) Nguyen",
-            "Hai Duong"
+            "Hai Duong",
+            "Thanh Le"
         ],
         "tags": [
             "CVPR",
@@ -2130,8 +3247,18 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "VeriDou",
+                "url": "https://github.com/dynaroars/VeriDou"
+            },
+            {
+                "label": "Thanh Le",
+                "url": "https://thanhle.xyz/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-icml-2026",
@@ -2295,7 +3422,7 @@
     {
         "id": "ishimwe-dissertation-defense-2026",
         "title": "Didier Ishimwe defends his dissertation",
-        "summary": "ROARS Lab celebrates Didier Ishimwe’s dissertation defense on complexity analysis, marking its second PhD alumnus.",
+        "summary": "Didier Ishimwe defended his dissertation on complexity analysis in April. ROARS now lists him as a 2026 PhD graduate at Experian.",
         "date": "2026-04",
         "category": "graduation",
         "people": [
@@ -2309,8 +3436,8 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "crawshaw-phd-dissertation-award-2026",
@@ -2320,7 +3447,7 @@
         "category": "graduation",
         "people": [
             "Mingrui Liu",
-            "Michael Crawshaw"
+            "Michael Timothy Crawshaw"
         ],
         "tags": [
             "PhD",
@@ -2329,8 +3456,8 @@
         ],
         "sourceName": "Mingrui Liu’s homepage",
         "sourceUrl": "https://mingrliu.github.io",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "shuochao-mobisys-2026",
@@ -2484,12 +3611,13 @@
     {
         "id": "roars-fse-2026",
         "title": "Structural robustness paper accepted at FSE 2026",
-        "summary": "Hai Duong’s FSE 2026 research paper formalizes and verifies structural robustness properties of AI systems.",
+        "summary": "Hai Duong, Thanh Le and colleagues show how to formalize and verify structural robustness properties of deep neural networks.",
         "date": "2026-01",
         "category": "paper",
         "people": [
             "ThanhVu (Vu) Nguyen",
-            "Hai Duong"
+            "Hai Duong",
+            "Thanh Le"
         ],
         "tags": [
             "FSE",
@@ -2498,8 +3626,18 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "VeriS",
+                "url": "https://github.com/dynaroars/VeriS"
+            },
+            {
+                "label": "Thanh Le",
+                "url": "https://thanhle.xyz/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-iclr-2026",
@@ -2647,7 +3785,7 @@
         "id": "puqi-zhou-doctoral-scholarship-2026",
         "title": "Puqi Zhou earns Doctoral Research Scholarship",
         "summary": "ARI Lab congratulates Puqi Zhou on receiving George Mason’s 2026–2027 Doctoral Research Scholarship.",
-        "date": "2026",
+        "date": "2026-05-18",
         "category": "student-achievement",
         "people": [
             "David Porfirio",
@@ -2659,8 +3797,8 @@
         ],
         "sourceName": "Autonomous Robot Interaction Lab",
         "sourceUrl": "https://ari-lab-gmu.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "mohebbi-iise-sustainability-teaching-2026",
@@ -2678,8 +3816,14 @@
         ],
         "sourceName": "CARING Lab",
         "sourceUrl": "https://mohebbilab.cec.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CARING Lab courses",
+                "url": "https://mohebbilab.cec.gmu.edu/publications-2/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "craig-yu-service-award-2026",
@@ -2715,8 +3859,14 @@
         ],
         "sourceName": "CraGL",
         "sourceUrl": "https://cragl.cs.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "MoSound",
+                "url": "https://jayjialinhuang.github.io/mosound/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "sun-security-papers-2025",
@@ -2758,8 +3908,14 @@
         ],
         "sourceName": "Qiang Zeng’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~zeng/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Qiang Zeng’s students",
+                "url": "https://people.cs.gmu.edu/~zeng/students.html"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "craig-yu-ismar-2025",
@@ -2795,8 +3951,14 @@
         ],
         "sourceName": "CRAGL",
         "sourceUrl": "https://cragl.cs.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Scaffold-based design",
+                "url": "https://cragl.cs.gmu.edu/movescaffold/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "xiao-schev-rising-star-announcement",
@@ -2833,8 +3995,14 @@
         ],
         "sourceName": "GMU Computer Science",
         "sourceUrl": "https://cs.gmu.edu/news/2025-12/genprogs-decade-defining-developments-debugging",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "GenProg",
+                "url": "https://squareslab.github.io/genprog-code/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "shishika-goutam-das-defense-2025",
@@ -2892,8 +4060,14 @@
         ],
         "sourceName": "GMU Computer Science",
         "sourceUrl": "https://cs.gmu.edu/news/2025-11/george-mason-undergraduate-earns-national-recognition-xr-security-research",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "XR security workshop",
+                "url": "https://xrsecurity.github.io/2025/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "haiyue-chen-best-presenter-2025",
@@ -2905,6 +4079,9 @@
             "Xuesu Xiao",
             "Haiyue Chen"
         ],
+        "students": [
+            "Haiyue Chen"
+        ],
         "tags": [
             "Student award",
             "Robotics",
@@ -2912,8 +4089,8 @@
         ],
         "sourceName": "Xuesu Xiao’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~xiao/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "anastasopoulos-emnlp-2025",
@@ -2994,8 +4171,14 @@
         ],
         "sourceName": "GMU Computer Science",
         "sourceUrl": "https://cs.gmu.edu/news/2025-10/ist-professors-unveil-human-ai-collaboration-tool-automate-cartoon-colorization",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "ShadowMagic",
+                "url": "https://cragl.cs.gmu.edu/shadowmagic/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "stein-4va-digital-twin-construction-2025",
@@ -3070,8 +4253,14 @@
         ],
         "sourceName": "George Mason University News",
         "sourceUrl": "https://content.gmu.edu/news/2025-10/george-mason-faculty-awarded-14-grants-4-va",
-        "lastModified": "2026-11-16",
-        "lastVerified": "2026-11-16"
+        "relatedLinks": [
+            {
+                "label": "Sara-Lynn Gopalkrishna at Mason",
+                "url": "https://cs.gmu.edu/profiles/slgopal"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "fei-li-quantum-omics-2025",
@@ -3127,8 +4316,18 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CoVeNN",
+                "url": "https://github.com/hocdot/CoVeNN"
+            },
+            {
+                "label": "Proof checker",
+                "url": "https://github.com/dynaroars/aptpchecker"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-neurips-2025",
@@ -3241,8 +4440,14 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NeuralSAT",
+                "url": "https://github.com/dynaroars/neuralsat"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "roars-ase-2025",
@@ -3336,8 +4541,14 @@
         ],
         "sourceName": "Qiang Zeng’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~zeng/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "USENIX artifact awards",
+                "url": "https://secartifacts.github.io/usenixsec2025/awards#-distinguished-artifact-awards"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "sakib-clinical-nlp-acl-2025",
@@ -3375,8 +4586,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Springer award (PDF)",
+                "url": "https://mainarke.github.io/assets/awards/cybersecurity-award-2025.pdf"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "zhang-ccs-2025",
@@ -3396,8 +4613,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Xiaokuan Zhang at Mason",
+                "url": "https://cs.gmu.edu/profiles/xzhang46"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "chuxiong-wu-dissertation-defense-2025",
@@ -3435,8 +4658,14 @@
         ],
         "sourceName": "Ziwei Zhu’s homepage",
         "sourceUrl": "https://zziwei.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NSF award 2452129",
+                "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2452129"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "antonios-career-2025",
@@ -3589,8 +4818,14 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NeuralSAT",
+                "url": "https://github.com/dynaroars/neuralsat"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "pathak-mobisys-2025",
@@ -3682,9 +4917,15 @@
             "Network security"
         ],
         "sourceName": "CSIS news archive",
-        "sourceUrl": "https://www.csis.gmu.edu/pages/archive-news.php",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "sourceUrl": "https://csis.gmu.edu/pages/archive-news.php",
+        "relatedLinks": [
+            {
+                "label": "ReDAN award announcement",
+                "url": "https://csis.gmu.edu/pages/news.php?id=20250228095948"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "chen-defenses-2025",
@@ -3722,8 +4963,14 @@
         ],
         "sourceName": "GMU College of Engineering and Computing",
         "sourceUrl": "https://cec.gmu.edu/news/2025-05/george-masons-roars-lab-retains-its-ranking-leader-ai-safety-2024-international-neural",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NeuralSAT",
+                "url": "https://github.com/dynaroars/neuralsat"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-iclr-2025",
@@ -3856,8 +5103,14 @@
         ],
         "sourceName": "Evgenios Kornaropoulos’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~evgenios/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Mason CAREER announcement",
+                "url": "https://cec.gmu.edu/news/2025-01/unlocking-privacy-encrypted-ingenuity-security-expert-receives-nsf-career-award"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "yang-teaching-award-2025",
@@ -3874,8 +5127,14 @@
         ],
         "sourceName": "Lishan Yang’s homepage",
         "sourceUrl": "https://lishanyang.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Lishan Yang at Mason",
+                "url": "https://cs.gmu.edu/profiles/lyang28"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "mohebbi-momeni-track-paper-2025",
@@ -3894,8 +5153,14 @@
         ],
         "sourceName": "CARING Lab",
         "sourceUrl": "https://mohebbilab.cec.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CARING Lab researchers",
+                "url": "https://mohebbilab.cec.gmu.edu/personnel/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "mohebbi-asee-eop-grant-2025",
@@ -3913,8 +5178,14 @@
         ],
         "sourceName": "CARING Lab",
         "sourceUrl": "https://mohebbilab.cec.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CARING Lab courses",
+                "url": "https://mohebbilab.cec.gmu.edu/publications-2/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-nairr-pilot-award-2025",
@@ -4045,8 +5316,14 @@
         ],
         "sourceName": "ACL Anthology",
         "sourceUrl": "https://aclanthology.org/2024.acl-long.777",
-        "lastModified": "2026-11-16",
-        "lastVerified": "2026-11-16"
+        "relatedLinks": [
+            {
+                "label": "DialectBench",
+                "url": "https://github.com/ffaisal93/DialectBench"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "lybarger-pcori-depression-2024",
@@ -4159,8 +5436,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CCS award (PDF)",
+                "url": "https://mainarke.github.io/assets/awards/ccs24-award.pdf"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "torabi-ev-charging-security-2024",
@@ -4196,9 +5479,15 @@
             "Network security"
         ],
         "sourceName": "CSIS news archive",
-        "sourceUrl": "https://www.csis.gmu.edu/pages/archive-news.php",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "sourceUrl": "https://csis.gmu.edu/pages/archive-news.php",
+        "relatedLinks": [
+            {
+                "label": "IWQoS award recipients",
+                "url": "https://iwqos2024.ieee-iwqos.org/program/award"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "zhu-cci-award-2024",
@@ -4215,8 +5504,14 @@
         ],
         "sourceName": "Ziwei Zhu’s homepage",
         "sourceUrl": "https://zziwei.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CCI funded projects",
+                "url": "https://news.vt.edu/articles/2024/06/cci-inclusive-cybersecurity-funded-projects.html"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "lybarger-nih-aim-ahead-2024",
@@ -4295,8 +5590,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "ICSE award (PDF)",
+                "url": "https://mainarke.github.io/assets/awards/sigsoft-award-2024.pdf"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-iclr-spotlight-2024",
@@ -4333,8 +5634,14 @@
         ],
         "sourceName": "Lishan Yang’s homepage",
         "sourceUrl": "https://lishanyang.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "GPU reliability paper (PDF)",
+                "url": "https://lishanyang.github.io/CLUSTER24_Yang.pdf"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "yang-ai4edu-cybertraining-2024",
@@ -4352,8 +5659,14 @@
         ],
         "sourceName": "Lishan Yang’s homepage",
         "sourceUrl": "https://lishanyang.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NSF award 2417718",
+                "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2417718"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "thomas-latoza-teaching-recognition-2024",
@@ -4408,8 +5721,14 @@
         ],
         "sourceName": "CARING Lab",
         "sourceUrl": "https://mohebbilab.cec.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CARING Lab researchers",
+                "url": "https://mohebbilab.cec.gmu.edu/personnel/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "lam-research-rising-star-2024",
@@ -4463,8 +5782,14 @@
         ],
         "sourceName": "Aditya Johri’s homepage",
         "sourceUrl": "https://mason.gmu.edu/~johri/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "AERA Division I awards",
+                "url": "https://www.aera.net/Division-I/Awards"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "cragl-phd-defenses-2024",
@@ -4579,8 +5904,14 @@
         ],
         "sourceName": "ROARS Lab",
         "sourceUrl": "https://roars.dev/#news",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NeuralSAT",
+                "url": "https://github.com/dynaroars/neuralsat"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "johnson-equity-collaboration-2023",
@@ -4617,8 +5948,14 @@
         ],
         "sourceName": "Xiaokuan Zhang’s homepage",
         "sourceUrl": "https://mainarke.github.io/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Academic grant recipients",
+                "url": "https://blog.ethereum.org/2023/06/28/academic-grants-round-23"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "shishika-dtr-win-2023",
@@ -4692,8 +6029,14 @@
         ],
         "sourceName": "CARING Lab",
         "sourceUrl": "https://mohebbilab.cec.gmu.edu/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CARING Lab researchers",
+                "url": "https://mohebbilab.cec.gmu.edu/personnel/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-cisco-faculty-award-2023",
@@ -4786,8 +6129,14 @@
         ],
         "sourceName": "Evgenios Kornaropoulos’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~evgenios/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "CCI project",
+                "url": "https://cyberinitiative.org/research/funded-projects/2023-funded-projects/2023-interactions-humans-machines/health-care-identification.html"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "liu-neurips-spotlights-2022",
@@ -4823,8 +6172,14 @@
         ],
         "sourceName": "Evgenios Kornaropoulos’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~evgenios/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Meta award recipients",
+                "url": "https://research.facebook.com/blog/2022/9/announcing-the-winners-of-the-meta-towards-trustworthy-products-in-ar-vr-and-smart-devices-and-security-research-requests-for-proposals/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "pathak-mobisys-best-paper-2022",
@@ -4860,8 +6215,14 @@
         ],
         "sourceName": "Evgenios Kornaropoulos’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~evgenios/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NSF award 2154732",
+                "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2154732"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "baldimtsi-career-2022",
@@ -4974,8 +6335,14 @@
         ],
         "sourceName": "Aditya Johri’s homepage",
         "sourceUrl": "https://mason.gmu.edu/~johri/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Mason teaching award recipients",
+                "url": "https://stearnscenter.gmu.edu/recognition/teaching-awards/teaching-excellence-awards/"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "johnson-google-research-scholar-2022",
@@ -5200,8 +6567,14 @@
         ],
         "sourceName": "Aditya Johri’s homepage",
         "sourceUrl": "https://mason.gmu.edu/~johri/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Fulbright scholar profile",
+                "url": "https://fulbrightscholars.org/grantee/aditya-johri"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "chen-defenses-2020",
@@ -5256,8 +6629,14 @@
         ],
         "sourceName": "Stearns Center",
         "sourceUrl": "https://stearnscenter.gmu.edu/recognition/teaching-awards/teaching-excellence-awards/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "Qi Wei at Mason",
+                "url": "https://content.gmu.edu/profiles/qwei2"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "thomas-latoza-nsf-career-2019",
@@ -5329,9 +6708,15 @@
             "Security"
         ],
         "sourceName": "CSIS news archive",
-        "sourceUrl": "https://www.csis.gmu.edu/pages/archive-news.php",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "sourceUrl": "https://csis.gmu.edu/pages/archive-news.php",
+        "relatedLinks": [
+            {
+                "label": "Container security grant",
+                "url": "https://csis.gmu.edu/pages/news.php?id=20180821154454"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "sun-nsf-programmable-security-2018",
@@ -5347,9 +6732,15 @@
             "Network security"
         ],
         "sourceName": "CSIS news archive",
-        "sourceUrl": "https://www.csis.gmu.edu/pages/archive-news.php",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "sourceUrl": "https://csis.gmu.edu/pages/archive-news.php",
+        "relatedLinks": [
+            {
+                "label": "Workshop grant",
+                "url": "https://csis.gmu.edu/pages/news.php?id=20180821155244"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "shehu-teaching-excellence-2018",
@@ -5578,7 +6969,13 @@
         ],
         "sourceName": "GMU SPARC news",
         "sourceUrl": "https://sparc.cs.gmu.edu/news.jsp",
-        "lastModified": "2026-11-05",
+        "relatedLinks": [
+            {
+                "label": "Mason teaching award recipients",
+                "url": "https://stearnscenter.gmu.edu/recognition/teaching-awards/teaching-excellence-awards/"
+            }
+        ],
+        "lastModified": "2026-12-19",
         "lastVerified": "2026-11-05"
     },
     {
@@ -5935,8 +7332,14 @@
         ],
         "sourceName": "Frank Wang’s homepage",
         "sourceUrl": "https://people.cs.gmu.edu/~xwangc/",
-        "lastModified": "2026-11-05",
-        "lastVerified": "2026-11-05"
+        "relatedLinks": [
+            {
+                "label": "NSF award 0845042",
+                "url": "https://www.nsf.gov/awardsearch/show-award?AWD_ID=0845042"
+            }
+        ],
+        "lastModified": "2026-12-19",
+        "lastVerified": "2026-12-19"
     },
     {
         "id": "songqing-chen-nsf-career-2008",
@@ -6292,14 +7695,20 @@
             "Jacob Henley",
             "Eileen Roesler"
         ],
+        "students": [
+            "JP Tiger",
+            "Paige Williamson",
+            "Neha Kannan",
+            "Jacob Henley"
+        ],
         "tags": [
             "HRI",
             "Student Design Competition"
         ],
         "sourceName": "HRI 2026 awards",
         "sourceUrl": "https://humanrobotinteraction.org/2026/award-nominees/",
-        "lastModified": "2026-12-04",
-        "lastVerified": "2026-12-04"
+        "lastModified": "2026-12-17",
+        "lastVerified": "2026-12-17"
     },
     {
         "id": "liu-amazon-research-award-2026",
