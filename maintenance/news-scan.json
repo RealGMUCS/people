@@ -1,8 +1,8 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-12-17",
+    "lastModified": "2026-12-19",
     "summary": {
-        "stories": 370,
+        "stories": 378,
         "earliestYear": "1994",
         "latestYear": "2026",
         "facultyWithStories": 79,
@@ -750,10 +750,10 @@
             "note": "Backfill 2026-12-04: compared every listed honor with awards.json; nothing missing."
         },
         {
-            "url": "https://www.csis.gmu.edu/pages/archive-news.php",
-            "checked": "2026-11-05",
+            "url": "https://csis.gmu.edu/pages/archive-news.php",
+            "checked": "2026-12-19",
             "status": "checked",
-            "note": "Supplemental archive or institutional source reviewed for dated milestones."
+            "note": "The www host no longer resolves here. Checked the archive and the individual announcements for the two 2018 grants and the 2024 and 2025 paper awards."
         },
         {
             "url": "https://cs.gmu.edu/media/uploads/19-gmu_annual_report__final_hyperlinked_-_copy.pdf",
@@ -1345,9 +1345,9 @@
         },
         {
             "url": "https://cnslab.cs.gmu.edu",
-            "checked": "2026-12-04",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Deep re-read 2026-12-04: news page stops in 2019; no new items."
+            "note": "Deep re-read 2026-12-14 (WebFetch): newest item is Oct 2019; nothing recent."
         },
         {
             "url": "https://people.cs.gmu.edu/~johnsonb/docs/CV.pdf",
@@ -1441,9 +1441,9 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~kosecka",
-            "checked": "2026-11-23",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Read via WebFetch 2026-11-23 (thin page): service roles only (ECCV 2026 General Chair); no eligible news."
+            "note": "Thin page read via WebFetch 2026-12-14: ECCV 2026 general chair and TPAMI AEiC are service roles; no news."
         },
         {
             "url": "https://people.cs.gmu.edu/~menasce",
@@ -1471,9 +1471,9 @@
         },
         {
             "url": "https://github.com/MingruiLiu-ML-Lab",
-            "checked": "2026-11-16",
-            "status": "unavailable",
-            "note": "HTTP 403; Wayback unreachable. Retry next run."
+            "checked": "2026-12-14",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-14 (WebFetch; curl gets 403): only repo labels for ICML/ICLR 2026, already covered by stories."
         },
         {
             "url": "https://content.gmu.edu/news/2025-10/george-mason-faculty-awarded-14-grants-4-va",
@@ -1495,9 +1495,9 @@
         },
         {
             "url": "https://ateniese.github.io",
-            "checked": "2026-12-04",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Deep re-read 2026-12-04: no new items; honors listed on the page are already in awards.json."
+            "note": "Deep re-read 2026-12-14: bio and press list; honors already in awards.json; nothing new."
         },
         {
             "url": "https://mohebbilab.cec.gmu.edu",
@@ -1561,13 +1561,13 @@
         },
         {
             "url": "https://craigyuyu.github.io/home/honors.html",
-            "checked": "2026-12-11",
+            "checked": "2026-12-14",
             "status": "checked",
-            "note": "Read 2026-12-11 (linked from the group page): Best Poster Award, Construction Research Congress 2026 added as a story; other honors already in awards.json; IDIA P3 Faculty Fellowship 2023 has no matching awards category."
+            "note": "Baseline read 2026-12-14: every honor since 2020 already in awards.json/news.json."
         },
         {
             "url": "https://sites.google.com/view/songminkim",
-            "checked": "2026-12-11",
+            "checked": "2026-12-14",
             "status": "checked",
             "note": "Backfill 2026-12-11: ICDCS 2018 Best Paper (at GMU) added to awards.json; MobiSys 2022/2024 awards are from his KAIST years (he left GMU in 2019) and were skipped."
         },
@@ -1774,6 +1774,132 @@
             "checked": "2026-12-17",
             "status": "checked",
             "note": "CCI accelerator overview reviewed for faculty participation."
+        },
+        {
+            "url": "https://mingrliu.github.io",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-18 (plus news.html): three ICLR 2027 papers added as a story; every other item already a story."
+        },
+        {
+            "url": "https://ivlab.cs.gmu.edu",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-18: STTR Phase I and CAREER already stories; ART feature is a profile, not news."
+        },
+        {
+            "url": "https://kentonmurray.com",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-18: move to Mason is a hire notice; ICLR spotlights predate Mason; CV page is a template stub."
+        },
+        {
+            "url": "https://luzhc.github.io",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-18: EMNLP 2026 paper and CSCW 2026 honorable mention already stories; chair roles are service."
+        },
+        {
+            "url": "https://maieutic-nlp.github.io/website",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Deep re-read 2026-12-18: news is the lab move to Mason and pre-Mason ACL items; nothing to add."
+        },
+        {
+            "url": "https://zziwei.github.io",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Backfill read 2026-12-18 (plus CV): EMNLP 2026 Outstanding Paper and ACL 2026 SAC Highlight added to awards.json; GCI project added as a story."
+        },
+        {
+            "url": "https://ziyuyao.org",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Backfill read 2026-12-18 (home, awards): Aletheia’s Quest and the GCI project added as stories; Microsoft AFMR 2023 added to awards.json; pre-Mason awards left out."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~zduric",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Backfill read 2026-12-18 (homepage, Vitae PDF, official profile): only a 2009 best poster award; service roles are not news."
+        },
+        {
+            "url": "https://cs.gmu.edu/about/news",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Read 2026-12-18: every dated item from Oct 21 to Dec 15 already a story or a profile/hire notice."
+        },
+        {
+            "url": "https://cec.gmu.edu/news",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: mouse-brain atlas (Ascoli, not CS), speech-restoration model (Cyber Security Engineering faculty), NASA Landolt senior-design team (ECE, advised by Peter Pachowicz); Google ambassador story already present."
+        },
+        {
+            "url": "https://www.gmu.edu/news/all",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: no CS faculty or students named in the new items."
+        },
+        {
+            "url": "https://cec.gmu.edu/research/grants",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: new entries name no roster faculty (Zhang, Raz, Sikdar, Jones); feed reported none."
+        },
+        {
+            "url": "https://lishanyang.github.io",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18 (home and CV): CCI Cyber Research Pipeline grant is undated, held; ICSE 2027 paper still held."
+        },
+        {
+            "url": "https://tvn.roars.dev/cv/cv.pdf",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: every award and grant on the CV already in awards.json or news.json."
+        },
+        {
+            "url": "https://roars.dev",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: ICLR 2027, NeurIPS 2026, CVPR 2026 Highlight and FSE 2026 items already stories."
+        },
+        {
+            "url": "https://siminchen.site/uploads/MyCV.pdf",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: awards are from Columbia (prior employer), left out; Tinker grant undated."
+        },
+        {
+            "url": "https://robotixx.cs.gmu.edu",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: Best Student Presenter and HEAI best poster already stories; remaining lines are old archive entries."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~zeng",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: lines are older USENIX Security notes already covered."
+        },
+        {
+            "url": "https://mohebbilab.cec.gmu.edu",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Watch 2026-12-18: IISE sustainability teaching award already a story."
+        },
+        {
+            "url": "https://aletheias-quest.github.io/winners.html",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Read 2026-12-18: GMU-Veritaserum white-box winner (mean AUROC 0.8511); story added."
+        },
+        {
+            "url": "https://www.gmu.edu/news/2026-05/george-mason-funds-seven-gci-catalyst-research-projects-driving-bold-solutions",
+            "checked": "2026-12-18",
+            "status": "checked",
+            "note": "Read 2026-12-18: seven GCI catalyst projects; four stories added for projects with roster faculty."
         }
     ],
     "facultyWithoutSources": [
@@ -1786,10 +1912,10 @@
         },
         {
             "person": "Archange Destiné",
-            "checked": "2026-12-11",
-            "query": "\"Archange Destiné\" George Mason University computer science",
+            "checked": "2026-12-18",
+            "query": "\"Archange Destiné\" George Mason University",
             "status": "searched",
-            "note": "Re-searched 2026-12-11: GMU CEC profile, Scholar, LinkedIn only; no personal or lab site."
+            "note": "Searched 2026-12-18: GMU CEC profile and syllabi only; no lab or personal site."
         },
         {
             "person": "Sapna Gambhir",
@@ -1849,10 +1975,10 @@
         },
         {
             "person": "Angkul Kongmunvattana",
-            "checked": "2026-11-05",
-            "query": "\"Angkul Kongmunvattana\" GMU news award grant lab",
+            "checked": "2026-12-18",
+            "query": "\"Angkul Kongmunvattana\" George Mason University",
             "status": "searched",
-            "note": "Searched university profiles/news and primary institutional sources; only dated, identity-matched milestones were published."
+            "note": "Searched 2026-12-18: GMU profile, catalog, Scholar and LinkedIn only; no lab or personal site."
         },
         {
             "person": "Juan (Judy) Luo",
@@ -1891,10 +2017,10 @@
         },
         {
             "person": "Binqian (Bella) Yin",
-            "checked": "2026-11-05",
-            "query": "\"Binqian (Bella) Yin\" GMU news award grant lab",
+            "checked": "2026-12-18",
+            "query": "\"Binqian (Bella) Yin\" George Mason University",
             "status": "searched",
-            "note": "Searched university profiles/news and primary institutional sources; only dated, identity-matched milestones were published."
+            "note": "Searched 2026-12-18: GMU profiles, SIGCSE 2025 and ORCID only; no lab or personal site."
         },
         {
             "person": "Özlem Uzuner",
@@ -2539,7 +2665,21 @@
         }
     ],
     "webSearches": {
-        "Amarda Shehu": "2026-12-17",
+        "Aditya Johri": "2026-12-18",
+        "Ahmed Bin Zaman": "2026-12-18",
+        "Alex Brodsky": "2026-12-18",
+        "Amarda Shehu": "2026-12-18",
+        "Amihai Motro": "2026-12-18",
+        "Andrian Marcus": "2026-12-18",
+        "Angkul Kongmunvattana": "2026-12-18",
+        "Antonios Anastasopoulos": "2026-12-18",
+        "Archange Destiné": "2026-12-18",
+        "Arun Sood": "2026-12-18",
+        "Binqian (Bella) Yin": "2026-12-18",
+        "Bo Han": "2026-12-18",
+        "Brittany Johnson-Matthews": "2026-12-18",
+        "Carlotta Domeniconi": "2026-12-18",
+        "Craig Yu": "2026-12-18",
         "Missy Cummings": "2026-12-17"
     }
 }

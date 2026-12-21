@@ -1622,6 +1622,7 @@ a.award-person:hover {
 .news-summary {
   margin: 0.5rem 0 0.65rem;
 }
+.news-related,
 .news-people {
   font-size: var(--text-sm);
   margin-bottom: 0.7rem;
@@ -1637,6 +1638,7 @@ a.award-person:hover {
 .news-footer {
   justify-content: space-between;
 }
+.news-related a,
 .news-footer a {
   color: var(--bamboo-green);
   overflow-wrap: anywhere;
