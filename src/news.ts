@@ -30,6 +30,25 @@ const keywordMap = Object.fromEntries(scopes.map(key => [key, (item: SearchableN
 const keywordMeta = Object.fromEntries(scopes.map(key => [key, { label: key[0]!.toUpperCase() + key.slice(1) }]));
 const values = (key: string) => [...new Set(items.flatMap(item => key === 'person' || key === 'name' ? item.people : key === 'student' ? item.students : key === 'topic' ? item.tags : [newsField(item, key)]))];
 
+async function copyPost(button: HTMLButtonElement) {
+    const card = button.closest('article')!;
+    const share = card.querySelector<HTMLAnchorElement>('.news-share[href^="https://www.linkedin.com/"]')!;
+    const post = new URL(share.href).searchParams.get('text')!;
+    try {
+        await navigator.clipboard.writeText(post);
+        button.setAttribute('aria-label', 'Copied');
+        setTimeout(() => button.setAttribute('aria-label', 'Copy post'), 2500);
+    } catch {
+        const draft = document.createElement('textarea');
+        draft.readOnly = true;
+        draft.value = post;
+        draft.setAttribute('aria-label', 'Copy this post');
+        button.after(draft);
+        draft.select();
+        draft.addEventListener('blur', () => draft.remove(), { once: true });
+    }
+}
+
 function reset() {
     facultyGroup.value = 'cs';
     category.value = year.value = 'all';
@@ -104,6 +123,8 @@ function init() {
     document.getElementById('clear-news-filters')!.addEventListener('click', reset);
     results.addEventListener('click', event => {
         const target = event.target as HTMLElement;
+        const copy = target.closest<HTMLButtonElement>('.news-copy');
+        if (copy) void copyPost(copy);
         const topic = target.closest<HTMLElement>('[data-news-topic]')?.dataset.newsTopic;
         if (topic) { search?.setSearchValue(`topic: ${topic}`); render(); }
         if (target.closest('[data-news-reset]')) reset();

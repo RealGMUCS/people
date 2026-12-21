@@ -3,11 +3,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { renderNews } from '../scripts/render-news.ts';
 import { escapeHtml } from '../src/utils.ts';
-import { csNewsFacultyNames, filterNews, formatNewsDate, validNewsDate, validateNews } from '../src/news-data.ts';
+import { csNewsFacultyNames, filterNews, formatNewsDate, newsLinkKey, validNewsDate, validateNews } from '../src/news-data.ts';
 import type { NewsItem } from '../src/news-data.ts';
 
 const items = JSON.parse(fs.readFileSync('public/news.json', 'utf8')) as NewsItem[];
-const faculty = new Set((JSON.parse(fs.readFileSync('public/faculty.json', 'utf8')) as Record<string, string>[]).map(row => `${row['First Name']} ${row['Last Name']}`));
+const facultyRows = JSON.parse(fs.readFileSync('public/faculty.json', 'utf8')) as Record<string, string>[];
+const studentRows = JSON.parse(fs.readFileSync('public/students.json', 'utf8')) as Record<string, string>[];
+const roster = new Map([...studentRows, ...facultyRows].map(row => [`${row['First Name']} ${row['Last Name']}`, row]));
+const faculty = new Set(facultyRows.map(row => `${row['First Name']} ${row['Last Name']}`));
 
 test('CS news includes student and shared milestones tied to CS faculty, excluding affiliate-only stories', () => {
     const rows = ['Tenured', 'Teaching', 'Emeritus', 'Research', 'Affiliate', 'Staff'].map(type => ({
@@ -36,6 +39,15 @@ test('news data has sourced stories with valid dates, categories, IDs, and facul
     assert.match(errors, /invalid event\/announcement date/);
     assert.match(errors, /invalid source URL/);
     assert.match(errors, /match a faculty record/);
+});
+
+test('related links have labels and distinct web destinations', () => {
+    const story = items[0];
+    for (const relatedLinks of [[], [null], [{ label: '', url: 'https://example.org' }],
+        [{ label: 'Code', url: 'javascript:alert(1)' }], [{ label: 'Source', url: story.sourceUrl }]]) {
+        const candidate = { ...story, relatedLinks };
+        assert.match(validateNews([candidate], faculty).join(' '), /related link|relatedLinks/);
+    }
 });
 
 test('news preserves source date precision and orders mixed-precision dates consistently', () => {
@@ -75,11 +87,82 @@ test('news HTML and collection metadata contain every story in the same order', 
         assert.ok(card.includes(escapeHtml(item.title)));
         assert.ok(card.includes(escapeHtml(item.summary)));
         assert.ok(card.includes(`href="${escapeHtml(item.sourceUrl)}"`));
+        const destinations = new Set([newsLinkKey(item.sourceUrl)]);
+        for (const link of item.relatedLinks ?? []) {
+            assert.ok(card.includes(`href="${escapeHtml(link.url)}"`));
+            assert.ok(card.includes(escapeHtml(link.label)));
+            destinations.add(newsLinkKey(link.url));
+        }
+        for (const [field, icon] of [['Website', 'personal-site-link'], ['Lab Website', 'lab-site-link']]) {
+            for (const name of item.people) {
+                const site = roster.get(name)?.[field];
+                if (!site) continue;
+                assert.ok(card.includes(`class="${icon}" href="${escapeHtml(site)}"`));
+                destinations.add(newsLinkKey(site));
+            }
+        }
+        const share = card.match(/class="news-share" href="([^"]+)"/);
+        assert.ok(share);
+        const url = new URL(share[1].replaceAll('&amp;', '&').replaceAll('&#39;', "'"));
+        assert.equal(url.origin + url.pathname, 'https://www.linkedin.com/feed/');
+        assert.equal(url.searchParams.get('shareActive'), 'true');
+        const post = url.searchParams.get('text')!;
+        assert.ok(post.startsWith(`${item.title}\n\n${item.summary}\n\n`));
+        assert.ok(post.endsWith(`Source: ${item.sourceUrl}`));
+        const posted = (post.match(/https?:\/\/\S+/g) ?? []).map(newsLinkKey);
+        assert.deepEqual(new Set(posted), destinations, item.id);
+        assert.equal(posted.length, destinations.size, item.id);
+        const shares = [...card.matchAll(/class="news-share" href="([^"]+)"/g)];
+        assert.equal(shares.length, 8);
+        const [facebook, whatsapp, telegram, reddit] = shares.slice(4).map(match =>
+            new URL(match[1].replaceAll('&amp;', '&').replaceAll('&#39;', "'")));
+        assert.equal(facebook.origin + facebook.pathname, 'https://www.facebook.com/sharer/sharer.php');
+        assert.equal(facebook.searchParams.get('u'), item.sourceUrl);
+        assert.equal(whatsapp.hostname, 'wa.me');
+        assert.equal(whatsapp.searchParams.get('text'), post);
+        assert.equal(telegram.origin + telegram.pathname, 'https://t.me/share/url');
+        assert.equal(telegram.searchParams.get('url'), item.sourceUrl);
+        assert.equal(telegram.searchParams.get('text'), post.split('\n\nSource: ')[0]);
+        assert.equal(reddit.origin + reddit.pathname, 'https://www.reddit.com/submit');
+        assert.equal(reddit.searchParams.get('url'), item.sourceUrl);
+        assert.equal(reddit.searchParams.get('title'), item.title);
+        for (const [index, endpoint, limit] of [
+            [1, 'https://x.com/intent/tweet?text=', 280],
+            [2, 'https://share.joinmastodon.org/#text=', 500],
+            [3, 'https://bsky.app/intent/compose?text=', 300],
+        ] as const) {
+            const href = shares[index][1].replaceAll('&#39;', "'");
+            assert.ok(href.startsWith(endpoint));
+            const draft = decodeURIComponent(href.slice(endpoint.length));
+            assert.ok(draft.startsWith(item.title), item.id);
+            assert.ok(draft.endsWith(item.sourceUrl));
+            assert.ok((limit === 280 ? draft.replace(/https?:\/\/\S+/g, ' '.repeat(23)) : draft).length <= limit);
+            const links = draft.match(/https?:\/\/\S+/g) ?? [];
+            for (const link of links) assert.ok(destinations.has(newsLinkKey(link)));
+            const project = item.relatedLinks?.[0];
+            if (project && [item.title, project.url, item.sourceUrl].join('\n\n').length <= limit) {
+                assert.ok(draft.includes(project.url), item.id);
+            }
+        }
         const entry = metadata.mainEntity.itemListElement[i];
         assert.equal(entry.url, `${metadata.url}#${item.id}`);
         assert.equal(entry.name, item.title);
         assert.equal(entry.position, i + 1);
     });
+});
+
+test('LinkedIn suggestions include only people in the story with roster profiles', () => {
+    const html = renderNews(fs.readFileSync('news.html', 'utf8'), process.cwd());
+    const roster: Record<string, string>[] = ['faculty', 'students'].flatMap(file =>
+        JSON.parse(fs.readFileSync(`public/${file}.json`, 'utf8')));
+    for (const card of html.match(/<article\b[\s\S]*?<\/article>/g)!) {
+        const story = items.find(item => card.includes(`id="${item.id}"`))!;
+        const profiles = roster.filter(row => row.LinkedIn && story.people.includes(`${row['First Name']} ${row['Last Name']}`));
+        const panel = card.match(/<details class="news-mentions">[\s\S]*?<\/details>/)?.[0] ?? '';
+        assert.equal(Boolean(panel), profiles.length > 0);
+        assert.equal(panel.match(/<a /g)?.length ?? 0, new Set(profiles.map(row => row.LinkedIn)).size);
+        for (const row of profiles) assert.ok(panel.includes(`href="${escapeHtml(row.LinkedIn)}"`));
+    }
 });
 
 test('student stories can stand alone and remain searchable under the CS default', () => {
