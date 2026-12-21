@@ -35,8 +35,8 @@
                 "Huzefa Rangwala"
             ],
             "sourceUrl": "https://rangwala.github.io/",
-            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source. 2026-12-04: retried (web search); a search found no GMU or Smithsonian page for the fellowships; the Scholar profile spells it 'Lawrence Cranberg' (not 'Cranberry'); still self-reported only. 2026-12-11: retried; cina.gmu.edu and Scholar repeat the homepage claims (spelling \"Cranberry\" in two sources, \"Cranberg\" in the roster notes); still no GMU or Smithsonian source naming the awards.",
-            "lastTried": "2026-12-11"
+            "reason": "Self-reported on his homepage; the awarding body of the 2018 Outstanding Researcher Award and the fellowship name's spelling are unconfirmed, and no category fits. Hold for a GMU or Smithsonian source. 2026-12-04: retried (web search); a search found no GMU or Smithsonian page for the fellowships; the Scholar profile spells it 'Lawrence Cranberg' (not 'Cranberry'); still self-reported only. 2026-12-11: retried; cina.gmu.edu and Scholar repeat the homepage claims (spelling \"Cranberry\" in two sources, \"Cranberg\" in the roster notes); still no GMU or Smithsonian source naming the awards. Search 2026-12-18 confirmed the fellowship name varies (Cranberg vs Cranberry on profiles) and still found no official list with years.",
+            "lastTried": "2026-12-18"
         },
         {
             "title": "Ziwei Zhu: WSDM 2027 paper (Interpretable Classification via a Rule Network with Selective Logical Operators)",
@@ -53,8 +53,8 @@
                 "Lishan Yang"
             ],
             "sourceUrl": "https://lishanyang.github.io/",
-            "reason": "Homepage lists it as ICSE 2027 (5.0% acceptance); the ICSE 2027 research-track page did not list it on 2026-11-30 and the track/cycle is unconfirmed. Hold until the conference program or DOI confirms a research-track paper. 2026-12-11: retried by title and authors; no ICSE 2027 listing or DOI found (only a FORGE 2027 profile).",
-            "lastTried": "2026-12-11"
+            "reason": "Homepage lists it as ICSE 2027 (5.0% acceptance); the ICSE 2027 research-track page did not list it on 2026-11-30 and the track/cycle is unconfirmed. Hold until the conference program or DOI confirms a research-track paper. 2026-12-11: retried by title and authors; no ICSE 2027 listing or DOI found (only a FORGE 2027 profile). Rechecked 2026-12-18: CV and homepage still list it as ICSE 2027; a search found no program or DOI (only an anonymized replication package).",
+            "lastTried": "2026-12-18"
         },
         {
             "title": "Peter Denning (former): ACM Fellow, ACM Distinguished Service Award (1989), SIGCSE Outstanding Educator (1999), 2002 GMU SITE Best Teacher and Teaching Excellence Awards",
@@ -62,8 +62,8 @@
                 "Peter Denning"
             ],
             "sourceUrl": "https://nps.edu/faculty-profiles/-/cv/pjd",
-            "reason": "Only search snippets of his NPS CV were available (the CV text did not load) and the ACM Fellow year conflicts (1993 on the NPS CV, 1994 in the ACM database; awards.acm.org returned 403). Only awards won during his GMU years (1991-2002), such as the two 2002 Mason awards, would qualify. Hold until the NPS CV or ACM page can be read. 2026-12-11: retried; the ACM Distinguished Service Award (1989) is confirmed by a 1999 ACM citation page (http://denninginstitute.com/pjd/citations/pjdoca99.html); ACM Fellow is 1994 on ACM text and 1993 on the Academy of Europe page; the 2002 Mason Best Teacher award has a single source. Still held for the ACM page.",
-            "lastTried": "2026-12-11"
+            "reason": "Only search snippets of his NPS CV were available (the CV text did not load) and the ACM Fellow year conflicts (1993 on the NPS CV, 1994 in the ACM database; awards.acm.org returned 403). Only awards won during his GMU years (1991-2002), such as the two 2002 Mason awards, would qualify. Hold until the NPS CV or ACM page can be read. 2026-12-11: retried; the ACM Distinguished Service Award (1989) is confirmed by a 1999 ACM citation page (http://denninginstitute.com/pjd/citations/pjdoca99.html); ACM Fellow is 1994 on ACM text and 1993 on the Academy of Europe page; the 2002 Mason Best Teacher award has a single source. Still held for the ACM page. Search 2026-12-18: his biography and Wikidata give ACM Fellow 1994, the NPS CV 1993; ACM awards page returned 403. Still conflicting.",
+            "lastTried": "2026-12-18"
         },
         {
             "title": "Songqing Chen: Volgenau (VSE) Rising Star Faculty Research Award, CS Rising Star Faculty Research Award, and three CS Outstanding Research Awards",
@@ -71,17 +71,8 @@
                 "Songqing Chen"
             ],
             "sourceUrl": "https://people.cs.gmu.edu/~sqchen/shortbio.html",
-            "reason": "His short bio names the awards without years (the official profile says three Outstanding Research Awards); no CV found. Hold until a CV or the department award lists give years. Added 2026-12-11.",
-            "lastTried": "2026-12-11"
-        },
-        {
-            "title": "Thomas LaToza: Distinguished Research Award, Information Processing Society of Japan (2020), and VL/HCC best paper honorable mentions (2019)",
-            "people": [
-                "Thomas LaToza"
-            ],
-            "sourceUrl": "https://people.cs.gmu.edu/~tlatoza/latoza-cv.pdf",
-            "reason": "CV lists them; the IPSJ award is attached to an ESEC/FSE industry paper and no IPSJ page was found; honorable mentions are not a category in awards.json. Added 2026-12-11.",
-            "lastTried": "2026-12-11"
+            "reason": "His short bio names the awards without years (the official profile says three Outstanding Research Awards); no CV found. Hold until a CV or the department award lists give years. Added 2026-12-11. Search 2026-12-18: Mason profile lists the awards without years; CEC awards-and-fellows page returns 403 and Wayback was unreachable.",
+            "lastTried": "2026-12-18"
         },
         {
             "title": "Yue Cheng (former): IEEE CS TCHPC Early Career Researchers Award for Excellence in HPC (2022) and Meta Research Award (2022)",
@@ -109,6 +100,42 @@
             "sourceUrl": "https://sites.google.com/site/vivianmotti/resume",
             "reason": "2026-12-14: Only a photo caption on her site; the awarding body and year of conferral are not stated. Hold for a Mason source.",
             "lastTried": "2026-12-14"
+        },
+        {
+            "title": "Lishan Yang: CCI Cyber Research Pipeline Program (Track B) grant, \"Trustworthy Agentic AI for Cyber-Physical Systems\" (2027)",
+            "people": [
+                "Lishan Yang"
+            ],
+            "sourceUrl": "https://lishanyang.github.io/CV_LishanYang.pdf",
+            "reason": "Homepage and CV list CCI #HN-2Q27-075 as lead-PI with Homa Alemzadeh (UVA) and Evgenia Smirni (William & Mary); CV gives total $120K, her share $40K. The only date is the year 2027 and the CEC grants list has no entry, so no announcement date. Held until a dated CCI or CEC source appears. Added 2026-12-18.",
+            "lastTried": "2026-12-18"
+        },
+        {
+            "title": "Carlotta Domeniconi: AI-in-Gov Council Summer 2026 project \"Modeling Adaptive Migrant Smuggling Networks across Legal Regimes with Machine Learning\" (PI; co-PI Guadalupe Correa-Cabrera)",
+            "people": [
+                "Carlotta Domeniconi"
+            ],
+            "sourceUrl": "https://aigovcouncil.gmu.edu/summer-2026-ai-in-gov-research-projects/",
+            "reason": "The page has no publication date and no funding amount or funder; held until dated. Found in the 2026-12-18 web search. Added 2026-12-18.",
+            "lastTried": "2026-12-18"
+        },
+        {
+            "title": "Brittany Johnson-Matthews: Google Academic Research Award \"For Us By Us: AI Assistants for the Black Lived Experience\" (with Angela D. R. Smith)",
+            "people": [
+                "Brittany Johnson-Matthews"
+            ],
+            "sourceUrl": "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/",
+            "reason": "Google lists the award under Society-Centered AI with no year (page has 2024-2026 tabs). Held until the round is confirmed. Found in the 2026-12-18 web search. Added 2026-12-18.",
+            "lastTried": "2026-12-18"
+        },
+        {
+            "title": "Simin Chen: Tinker Research Grant, solo PI, \"Towards Trustworthy and Efficient Kernel Synthesis in Agentic LLM Systems\"",
+            "people": [
+                "Simin Chen"
+            ],
+            "sourceUrl": "https://siminchen.site/uploads/MyCV.pdf",
+            "reason": "New CV line (2026-12-18) with no date or amount, and unclear whether it was awarded at Columbia or Mason. Held until dated.",
+            "lastTried": "2026-12-18"
         }
     ],
     "discrepancies": [
@@ -186,6 +213,19 @@
                 "Kun Sun"
             ],
             "reason": "2026-12-14: The NDSS 2024 Distinguished Paper Award is confirmed on https://www.ndss-symposium.org/ndss2024/ , but for \"Eavesdropping on Controller Acoustic Emanation for Keystroke Inference Attack in Virtual Reality\" (Luo, Nguyen, Farooq, Sun, Yan), not a paper called Heimdall; awards.json already has that row (Kun Sun, 2024). No news story: the award is outside the 18-month window."
+        },
+        {
+            "people": [
+                "Ziyu Yao"
+            ],
+            "reason": "Awards at Ohio State (BIBM 2021 best paper, Rising Stars in EECS 2020, student presentation and fellowship honors) predate her Mason appointment and are left out under the earlier-employer rule; awards to her students (travel awards, GTA awards, a workshop honorable mention) are not news. 2026-12-18."
+        },
+        {
+            "people": [
+                "Ziwei Zhu",
+                "Antonios Anastasopoulos"
+            ],
+            "reason": "EMNLP 2026 Outstanding Paper is on the official awards page, but the ACL 2026 SAC Highlight for VIGNETTE is listed only on author pages; it was added to awards.json for Zhu only (CV and homepage). 2026-12-18."
         }
     ],
     "historicalCoverage": "Coverage is uneven because some faculty maintain deep news archives and others publish little news or have inaccessible/dead pages. Empty searches are not evidence that a person has no achievements.",
@@ -233,6 +273,12 @@
             "resolved": "2026-12-11",
             "outcome": "awards: Özlem Uzuner, Other Lifetime Achievement Awards, Fellow ACMI 2018",
             "evidence": "AMIA announcement of the 2018 fellow class (inducted November 2018): https://amia.org/news-publications/18-fellows-be-inducted-american-college-medical-informatics; ACMI 2018 cohort article: https://pmc.ncbi.nlm.nih.gov/articles/PMC7647249/"
+        },
+        {
+            "title": "Thomas LaToza: Distinguished Research Award, Information Processing Society of Japan (2020), and VL/HCC best paper honorable mentions (2019)",
+            "resolved": "2026-12-18",
+            "outcome": "awards.json: Thomas LaToza, Other Research Awards, Distinguished Research Award, Information Processing Society of Japan, 2020",
+            "evidence": "LaToza CV https://people.cs.gmu.edu/~tlatoza/latoza-cv.pdf lists the 2020 award on its Honors and Awards page and on the ESEC/FSE 2020 industry paper \"Can microtask programming work in industry?\" (ESEC/FSE 2020 industry track listing: https://2020.esec-fse.org/track/esecfse-2020-industry-papers). No IPSJ page found; the year is from the CV. Honorable mentions are not a category."
         }
     ]
 }
