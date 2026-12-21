@@ -32,10 +32,11 @@ export interface NewsItem {
     tags: string[];
     sourceName: string;
     sourceUrl: string;
+    relatedLinks?: { label: string; url: string }[];
     lastModified: string;
     lastVerified: string;
 }
-export const NEWS_FIELDS = ['id', 'title', 'summary', 'date', 'category', 'people', 'students', 'tags', 'sourceName', 'sourceUrl', 'lastModified', 'lastVerified'];
+export const NEWS_FIELDS = ['id', 'title', 'summary', 'date', 'category', 'people', 'students', 'tags', 'sourceName', 'sourceUrl', 'relatedLinks', 'lastModified', 'lastVerified'];
 
 // A source may give a year, a month, or a day. Never manufacture date precision.
 export function validNewsDate(value: string): boolean {
@@ -87,6 +88,11 @@ export function filterNews<T extends SearchableNews>(items: T[], options: { quer
     });
 }
 
+// Treat a homepage and its news fragment as one destination.
+export function newsLinkKey(url: string): string {
+    return url.split('#')[0].replace(/\/$/, '');
+}
+
 export function validateNews(data: unknown, facultyNames: Set<string>): string[] {
     if (!Array.isArray(data)) return ['news.json must contain an array'];
     const errors: string[] = [];
@@ -97,9 +103,9 @@ export function validateNews(data: unknown, facultyNames: Set<string>): string[]
         if (!row || typeof row !== 'object' || Array.isArray(row)) {
             errors.push(`${prefix}: expected an object`); return;
         }
-        const fields = NEWS_FIELDS.filter(key => key !== 'students' || Object.hasOwn(row, key));
+        const fields = NEWS_FIELDS.filter(key => !['students', 'relatedLinks'].includes(key) || Object.hasOwn(row, key));
         if (Object.keys(row).join('|') !== fields.join('|')) errors.push(`${prefix}: fields must match NEWS_FIELDS in order`);
-        for (const key of fields.filter(k => !['people', 'students', 'tags'].includes(k))) {
+        for (const key of fields.filter(k => !['people', 'students', 'tags', 'relatedLinks'].includes(k))) {
             if (typeof row[key] !== 'string' || !row[key].trim()) errors.push(`${prefix}: ${key} must be a nonempty string`);
         }
         if (typeof row.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.id) || ids.has(row.id)) errors.push(`${prefix}: invalid or duplicate id`);
@@ -123,6 +129,22 @@ export function validateNews(data: unknown, facultyNames: Set<string>): string[]
             const url = new URL(row.sourceUrl);
             if (!['http:', 'https:'].includes(url.protocol)) throw new Error();
         } catch { errors.push(`${prefix}: invalid source URL`); }
+        if (Object.hasOwn(row, 'relatedLinks')) {
+            const seen = new Set([newsLinkKey(String(row.sourceUrl))]);
+            if (!Array.isArray(row.relatedLinks) || !row.relatedLinks.length) {
+                errors.push(`${prefix}: relatedLinks must be a nonempty array`);
+            } else for (const link of row.relatedLinks) {
+                if (!link || Object.keys(link).join('|') !== 'label|url' ||
+                    typeof link.label !== 'string' || !link.label.trim() ||
+                    typeof link.url !== 'string' || !/^https?:\/\/\S+$/.test(link.url) || !URL.canParse(link.url)) {
+                    errors.push(`${prefix}: invalid related link`);
+                } else {
+                    const key = newsLinkKey(link.url);
+                    if (seen.has(key)) errors.push(`${prefix}: duplicate related link`);
+                    seen.add(key);
+                }
+            }
+        }
         const story = `${row.date}|${normalizeText(String(row.title))}`;
         if (stories.has(story)) errors.push(`${prefix}: duplicate story title and date`);
         stories.add(story);
