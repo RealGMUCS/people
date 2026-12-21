@@ -7746,5 +7746,102 @@
         "sourceUrl": "https://cs.gmu.edu/profiles/smohebbi",
         "lastModified": "2026-12-07",
         "lastVerified": "2026-12-07"
+    },
+    {
+        "id": "lu-chi-2027-deer-lab",
+        "title": "Two DEER Lab papers accepted at CHI 2027",
+        "summary": "Zhicong Lu announced acceptance of a study of what early adopters expect from domestic volumetric AI companions, led by Shiwei Hong with Sanchari Das as a co-author, and a paper on designing experiences of near-death.",
+        "date": "2026-12-18",
+        "category": "paper",
+        "people": [
+            "Zhicong Lu",
+            "Shiwei Hong",
+            "Sanchari Das"
+        ],
+        "tags": [
+            "CHI",
+            "CHI 2027",
+            "DEER Lab",
+            "AI companions",
+            "HCI"
+        ],
+        "sourceName": "Zhicong Lu’s homepage",
+        "sourceUrl": "https://luzhc.github.io",
+        "lastModified": "2026-12-21",
+        "lastVerified": "2026-12-21"
+    },
+    {
+        "id": "xiao-scout-neurips-2026",
+        "title": "SCOUT occlusion-aware planning paper at NeurIPS 2026",
+        "summary": "Amir Hossain Raj and Xuesu Xiao present SCOUT, which plans manipulation in clutter by combining an LLM, object-centric scene models and learned world-model rollouts, as a poster at NeurIPS 2026 on December 11.",
+        "date": "2026-12",
+        "category": "paper",
+        "people": [
+            "Xuesu Xiao",
+            "Amir Hossain Raj"
+        ],
+        "tags": [
+            "NeurIPS",
+            "NeurIPS 2026",
+            "Robot planning",
+            "RobotiXX"
+        ],
+        "sourceName": "NeurIPS 2026",
+        "sourceUrl": "https://neurips.cc/virtual/2026/poster/154022",
+        "relatedLinks": [
+            {
+                "label": "SCOUT on arXiv",
+                "url": "https://arxiv.org/abs/2611.01600"
+            }
+        ],
+        "lastModified": "2026-12-21",
+        "lastVerified": "2026-12-21"
+    },
+    {
+        "id": "yang-iclr-2027-prisonbreak",
+        "title": "PrisonBreak bit-flip jailbreak paper listed at ICLR 2027",
+        "summary": "Lishan Yang and Yu Sun are among the authors of PrisonBreak, which shows that flipping at most twenty-five targeted bits in a model’s weights can jailbreak a large language model.",
+        "date": "2026-12",
+        "category": "paper",
+        "people": [
+            "Lishan Yang",
+            "Yu Sun"
+        ],
+        "tags": [
+            "ICLR",
+            "ICLR 2027",
+            "LLM security",
+            "Hardware faults"
+        ],
+        "sourceName": "Lishan Yang’s homepage",
+        "sourceUrl": "https://lishanyang.github.io",
+        "relatedLinks": [
+            {
+                "label": "PrisonBreak on arXiv",
+                "url": "https://arxiv.org/abs/2412.07192"
+            }
+        ],
+        "lastModified": "2026-12-21",
+        "lastVerified": "2026-12-21"
+    },
+    {
+        "id": "wijesekera-datalytica-digital-twin-2025",
+        "title": "Duminda Wijesekera receives Datalytica funding for a factory digital twin",
+        "summary": "Datalytica, LLC provided $50,000 for LIDAR mapping of a steel plant and a digital twin of the factory, with camera placement coordinated with Datalytica’s modeling team.",
+        "date": "2025-09-23",
+        "category": "grant",
+        "people": [
+            "Duminda Wijesekera"
+        ],
+        "tags": [
+            "Datalytica",
+            "Digital twin",
+            "LIDAR",
+            "Industry funding"
+        ],
+        "sourceName": "George Mason University (EurekAlert)",
+        "sourceUrl": "https://www.eurekalert.org/news-releases/1099425",
+        "lastModified": "2026-12-21",
+        "lastVerified": "2026-12-21"
     }
 ]
