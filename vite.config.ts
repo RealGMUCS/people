@@ -28,16 +28,6 @@ const lastUpdatedLabel = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/New_York',
 }).format(new Date(lastUpdated));
 const siteUpdated = `Updated <time datetime="${lastUpdated}">${lastUpdatedLabel}</time>`;
-const buildTimestamp = process.env.VITE_BUILD_TIME || new Date().toISOString();
-const buildLabel = new Intl.DateTimeFormat('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric',
-    hour: 'numeric',
-    minute: '2-digit',
-    timeZone: 'UTC',
-    timeZoneName: 'short',
-}).format(new Date(buildTimestamp));
 
 export default defineConfig({
     base: '/people/',
@@ -49,14 +39,11 @@ export default defineConfig({
         {
             name: 'site-updated',
             transformIndexHtml: (html) =>
-                html.replace(/(<p class="site-subtitle">[\s\S]*?)<\/p>/, `$1 · <span class="site-updated">${siteUpdated}</span></p>`),
+                html
+                    .replace('</head>', `    <meta name="gmu-build" content="${commit}" />\n</head>`)
+                    .replace(/(<p class="site-subtitle">[\s\S]*?)<\/p>/, `$1 · <span class="site-updated">${siteUpdated}</span></p>`),
         },
     ],
-    define: {
-        __BUILD_COMMIT__: JSON.stringify(commit),
-        __BUILD_TIMESTAMP__: JSON.stringify(buildTimestamp),
-        __BUILD_LABEL__: JSON.stringify(buildLabel),
-    },
     build: {
         rollupOptions: {
             input: {

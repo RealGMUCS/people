@@ -1,4 +1,14 @@
+User-agent: Googlebot
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /people/portraits/
+Disallow: /people/submit.html?
+Disallow: /people/index.html?
+
 User-agent: *
 Allow: /
+Disallow: /people/submit.html?
+Disallow: /people/index.html?
 
+Sitemap: https://realgmucs.github.io/sitemap.xml
 Sitemap: https://realgmucs.github.io/people/sitemap.xml
