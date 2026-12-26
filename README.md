@@ -7,7 +7,7 @@ all their UI code (`src/common.ts`, `src/style.css`) and data loading
 (`src/data.ts`).
 
 The look and search behavior are shared with
-[VietProfs](https://github.com/dynaroars/vietprofs) (and CS Picks):
+[VietProfs](https://vietprofs.roars.dev/) (and CS Picks):
 `src/vietprofs/` holds verbatim copies of its `roars-ui.css` (design tokens,
 search box, suggestions, help popover, tags, floating buttons), `search-kit.ts`
 (suggestions, scope chips, commands), and `back-to-top.ts`.
