@@ -10,58 +10,16 @@
  * GMU CS specific components.
  */
 
-/* ─── Base, header, profile pages (from VietProfs style.css) ─────────────── */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  background-color: var(--bg-color);
-  color: var(--text-primary);
-  font-family: var(--font-body);
-  line-height: 1.6;
-}
-
-.command-output,
+/* ─── Base, header, profile pages (shared reset/layout/header come from vietprofs/roars-ui.css) ── */
 .record-id,
 .roster-metadata,
 .raw-record {
   font-family: var(--font-mono);
 }
 
-#app {
-  max-width: 880px;
-  margin: 0 auto;
-  padding: 2rem 1.5rem 4rem;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * {
-    /* biome-ignore lint/complexity/noImportantStyles: honor reduced motion across all components */
-    transition: none !important;
-    /* biome-ignore lint/complexity/noImportantStyles: honor reduced motion across all components */
-    animation: none !important;
-  }
-}
-
-.icon-link:focus-visible,
-.submission-link:focus-visible,
-.back-to-top:focus-visible {
+.submission-link:focus-visible {
   outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
-}
-
-header {
-  margin-bottom: 1.25rem;
-}
-
-h1 {
-  font-family: var(--font-heading);
-  font-size: var(--text-3xl);
-  font-weight: 800;
-  letter-spacing: -0.02em;
 }
 
 .raw-record summary {
@@ -71,19 +29,6 @@ h1 {
 }
 
 @media (max-width: 560px) {
-  #app {
-    padding: 2rem 1rem 3rem;
-  }
-
-  h1 {
-    font-size: 1.85rem;
-  }
-
-  .header-icons,
-  .header-icons a {
-    display: none;
-  }
-
   .search-suggestion-panel {
     width: 100%;
   }
@@ -110,14 +55,12 @@ h1 {
   display: inline-flex;
   align-items: center;
   padding: 0.25rem 0.65rem;
-  border-radius: var(--radius-full);
   font-size: var(--text-xs);
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
   background: var(--bamboo-green);
   color: #ffffff;
-  transition: background-color 0.2s ease;
 }
 
 .submission-link:hover,
@@ -653,11 +596,14 @@ h1 {
 
 .entry {
   position: relative;
-  padding: 0.9rem 0.75rem;
-  box-shadow: 0 0 0 0.5px var(--border-color);
-  border-radius: var(--radius-md);
+  padding: 0.75rem 0.65rem;
+  border-bottom: 1px solid var(--border-color);
   content-visibility: auto;
   contain-intrinsic-size: auto 130px;
+}
+
+.entry:hover {
+  background: var(--hover-bg);
 }
 
 .entry-with-portrait {
