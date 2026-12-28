@@ -38,6 +38,52 @@
         "lastVerified": "2026-12-18"
     },
     {
+        "id": "lybarger-shawon-patient-simulator-2026",
+        "title": "Study tests how health literacy affects an AI antidepressant decision aid",
+        "summary": "A patient simulator led by Md Tanvir Rouf Shawon in Kevin Lybarger and Farrokh Alemi’s project found that an AI decision aid matched patients’ descriptions to medical terms 47.6% of the time with limited health literacy and 81.9% with proficient literacy. The study appears in JMIR AI.",
+        "date": "2026-11-23",
+        "category": "research",
+        "people": [
+            "Kevin Lybarger",
+            "Md Tanvir Rouf Shawon"
+        ],
+        "tags": [
+            "Health AI",
+            "Clinical NLP",
+            "PCORI",
+            "JMIR AI"
+        ],
+        "sourceName": "George Mason University news release (EurekAlert)",
+        "sourceUrl": "https://www.eurekalert.org/news-releases/1153058",
+        "relatedLinks": [
+            {
+                "label": "JMIR AI paper",
+                "url": "https://ai.jmir.org/2026/1/e100772"
+            }
+        ],
+        "lastModified": "2026-12-27",
+        "lastVerified": "2026-12-27"
+    },
+    {
+        "id": "domeniconi-ai-in-gov-smuggling-networks-2026",
+        "title": "AI-in-Gov Council features machine learning study of smuggling networks",
+        "summary": "Carlotta Domeniconi leads a Summer 2026 AI-in-Gov Council project, with Guadalupe Correa-Cabrera of the Schar School, that uses language models and knowledge graphs to analyze human smuggling networks described in public case law.",
+        "date": "2026-09-29",
+        "category": "research",
+        "people": [
+            "Carlotta Domeniconi"
+        ],
+        "tags": [
+            "AI-in-Gov Council",
+            "Machine learning",
+            "Knowledge graphs"
+        ],
+        "sourceName": "George Mason AI-in-Gov Council",
+        "sourceUrl": "https://aigovcouncil.gmu.edu/summer-2026-ai-in-gov-research-projects/",
+        "lastModified": "2026-12-27",
+        "lastVerified": "2026-12-27"
+    },
+    {
         "id": "johri-nsf-ai-literacy-2025",
         "title": "NSF funds Aditya Johri’s project on AI literacy for engineering undergraduates",
         "summary": "NSF awarded George Mason $430,000 for Aditya Johri’s project to develop AI literacy among undergraduate engineering and technology students through case-based instruction.",
@@ -371,6 +417,25 @@
         ],
         "lastModified": "2026-12-19",
         "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "johnson-matthews-google-academic-research-award-2024",
+        "title": "Google Academic Research Award supports culturally informed AI assistants",
+        "summary": "Google lists Brittany Johnson-Matthews and Angela D. R. Smith of UT Austin among its 2024 Google Academic Research Award recipients for “For Us By Us: AI Assistants for the Black Lived Experience.”",
+        "date": "2024",
+        "category": "grant",
+        "people": [
+            "Brittany Johnson-Matthews"
+        ],
+        "tags": [
+            "Google",
+            "Google Academic Research Award",
+            "Human-centered AI"
+        ],
+        "sourceName": "Google Research",
+        "sourceUrl": "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2024",
+        "lastModified": "2026-12-27",
+        "lastVerified": "2026-12-27"
     },
     {
         "id": "shehu-virginia-ai-task-force-2024",
