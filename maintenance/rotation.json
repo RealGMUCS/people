@@ -3,11 +3,11 @@
     "check": {
         "faculty": {
             "size": 10,
-            "next": "kenneth-de-jong"
+            "next": "lannan-lisa-luo"
         },
         "students": {
             "size": 20,
-            "next": "bobby-chab"
+            "next": "chase-morgan"
         }
     },
     "honors": {
@@ -20,7 +20,7 @@
     "discover": {
         "advisors": {
             "size": 6,
-            "next": "fei-li"
+            "next": "grigory-yaroslavtsev"
         }
     },
     "former": {

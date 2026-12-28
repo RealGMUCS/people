@@ -145,6 +145,15 @@
             "sourceUrl": "https://lishanyang.github.io/CV_LishanYang.pdf",
             "reason": "2026-12-24: listed on her CV as TPDS 2026 with no DOI; a Crossref lookup did not answer. Confirm the DOI and month before writing a paper story.",
             "lastTried": "2026-12-24"
+        },
+        {
+            "title": "Lishan Yang: IPDPS 2027 papers PHOENIX and SensiRank",
+            "people": [
+                "Lishan Yang"
+            ],
+            "sourceUrl": "https://lishanyang.github.io",
+            "reason": "Homepage (seen 2026-12-24, re-read 2026-12-28) lists both as IPDPS 2027 with a 17% acceptance rate. IPDPS is not in the playbook §3 venue list or TOP_VENUE, and second-tier venues need an award; held by the 2026-12-28 audit until the owner says whether IPDPS counts as a flagship venue.",
+            "lastTried": "2026-12-28"
         }
     ],
     "discrepancies": [
