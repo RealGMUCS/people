@@ -1,17 +1,17 @@
 {
     "scope": "Roster-wide historical discovery pass: attempted all 119 distinct listed faculty/lab URLs, reviewed linked archives, searched missing-homepage faculty, and supplemented with university, funder, conference, and professional-society records. Sources without readable content are explicitly flagged. This is a substantial curated archive, not a guarantee that every historical event has been recovered.",
-    "lastModified": "2026-12-21",
+    "lastModified": "2026-12-24",
     "summary": {
-        "stories": 382,
+        "stories": 384,
         "earliestYear": "1994",
         "latestYear": "2026",
         "facultyWithStories": 80,
-        "storySources": 189,
+        "storySources": 191,
         "listedSourcesAttempted": 119,
         "facultyWithoutUrlsSearched": 18,
         "sourceOutcomes": {
-            "checked": 254,
-            "unavailable": 11,
+            "checked": 256,
+            "unavailable": 12,
             "redirected": 2
         }
     },
@@ -24,9 +24,9 @@
         },
         {
             "url": "https://nlp.cs.gmu.edu/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "2026-12-24: Deep re-read: 2026 news items (EMNLP, COLM, two defenses, Kenton Murray joining) are covered or routine."
         },
         {
             "url": "https://ivlab.cs.gmu.edu",
@@ -150,9 +150,9 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~brodsky",
-            "checked": "2026-11-05",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "2026-12-24: Deep re-read: static page last updated around 2018; nothing new."
         },
         {
             "url": "https://people.cs.gmu.edu/~sqchen/",
@@ -204,9 +204,9 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~carlotta/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "2026-12-24: Deep re-read incl. students and DMML pages: no new items; hidden spam links found (Issue #122)."
         },
         {
             "url": "https://people.cs.gmu.edu/~zduric",
@@ -240,9 +240,9 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~bohan/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "2026-12-24: Deep re-read incl. students, bio and talks pages: publications already covered; no dated news."
         },
         {
             "url": "https://alignment.lab.gmu.edu/",
@@ -366,9 +366,9 @@
         },
         {
             "url": "https://github.com/MingruiLiu-ML-Lab",
-            "checked": "2026-12-21",
+            "checked": "2026-12-24",
             "status": "unavailable",
-            "note": "2026-12-21: http 403 on retry and in the watch; stays due."
+            "note": "2026-12-24: http 403 on watch and retry; stays due."
         },
         {
             "url": "https://luzhc.github.io",
@@ -474,9 +474,9 @@
         },
         {
             "url": "http://hamzamughal.com/",
-            "checked": "2026-11-20",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Backfill read: TA awards only; not news."
+            "note": "2026-12-24: Watch: course-semester lines only; no news."
         },
         {
             "url": "https://tvn.roars.dev/",
@@ -540,9 +540,9 @@
         },
         {
             "url": "https://people.cs.gmu.edu/~ashehu/",
-            "checked": "2026-11-05",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Homepage/lab content and dated milestones reviewed; routine publications, travel, and pre-Mason achievements omitted."
+            "note": "2026-12-24: Deep re-read: profile page only, no dated news."
         },
         {
             "url": "https://people.cs.gmu.edu/~simon/",
@@ -618,9 +618,9 @@
         },
         {
             "url": "https://lishanyang.github.io",
-            "checked": "2026-12-21",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Watch 2026-12-21: ICLR 2027 PrisonBreak story added; ICSE 2027 paper and AMD cluster award held in news-evidence.json."
+            "note": "2026-12-24: Watch: two IPDPS 2027 papers added as one story."
         },
         {
             "url": "https://yscacaca.github.io/",
@@ -630,9 +630,9 @@
         },
         {
             "url": "https://ziyuyao.org",
-            "checked": "2026-12-18",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Backfill read 2026-12-18 (home, awards): Aletheia’s Quest and the GCI project added as stories; Microsoft AFMR 2023 added to awards.json; pre-Mason awards left out."
+            "note": "2026-12-24: Watch: MathVC CHI 2027 acceptance added as a story."
         },
         {
             "url": "https://ziyuyao.org/group/",
@@ -738,9 +738,9 @@
         },
         {
             "url": "https://cs.gmu.edu/about/news",
-            "checked": "2026-12-21",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "2026-12-21: new-faculty features (Chen, Reichert, Murray) are profiles, not news; DivNet story already in news.json."
+            "note": "2026-12-24: Listing checked: no story with a CS tie that is not already covered or previously excluded."
         },
         {
             "url": "https://cs.gmu.edu/people/faculty/awards-and-honors",
@@ -780,9 +780,9 @@
         },
         {
             "url": "https://www.phpathak.com/all-news",
-            "checked": "2026-11-05",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Supplemental archive or institutional source reviewed for dated milestones."
+            "note": "2026-12-24: Watch got a bot-check page; read with WebFetch, newest item March 2026 (covered)."
         },
         {
             "url": "https://gjstein.com/news/",
@@ -1290,9 +1290,9 @@
         },
         {
             "url": "https://cec.gmu.edu/news",
-            "checked": "2026-12-21",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "2026-12-21: AI speech-restoration (Cyber Security Engineering, AAAI), signal-processing scholarships (ECE) and traffic competition (civil engineering) have no roster connection."
+            "note": "2026-12-24: Listing checked: no story with a CS tie that is not already covered or previously excluded."
         },
         {
             "url": "https://cs.gmu.edu/news",
@@ -1332,21 +1332,21 @@
         },
         {
             "url": "https://drive.google.com/file/d/1PrWhYkrii0GOBW1xjJCcOb2JbB3xyz2I/view?usp=sharing",
-            "checked": "2026-11-16",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Sanchari Das CV downloaded and read; honors predate Mason or are nominations; no awards row."
+            "note": "2026-12-24: Read via export: no new item found beyond service and nominations."
         },
         {
             "url": "https://drive.google.com/file/d/1MmtuV_XSIu6dVVjwxWyM_Kas1sYL-L03/view?usp=sharing",
-            "checked": "2026-11-16",
+            "checked": "2026-12-24",
             "status": "unavailable",
-            "note": "Kornaropoulos CV: Google Drive refuses download; homepage read instead."
+            "note": "2026-12-24: Google Drive refuses the download; CV not read."
         },
         {
             "url": "https://mason.gmu.edu/~jtalaver/web/resume",
-            "checked": "2026-11-16",
+            "checked": "2026-12-24",
             "status": "unavailable",
-            "note": "HTTP 403; Wayback unreachable (000). Retry next run."
+            "note": "2026-12-24: http 403 on watch and retry; stays due."
         },
         {
             "url": "https://content.gmu.edu/news/2025-10/george-mason-faculty-awarded-14-grants-4-va",
@@ -1374,9 +1374,9 @@
         },
         {
             "url": "https://www.gmu.edu/news/all",
-            "checked": "2026-12-21",
+            "checked": "2026-12-24",
             "status": "checked",
-            "note": "Watch 2026-12-21: CES 2027, winter graduation, NASA Landolt ECE senior design and mouse-brain stories have no CS faculty or roster student; none added."
+            "note": "2026-12-24: Listing checked: no story with a CS tie that is not already covered or previously excluded."
         },
         {
             "url": "https://cs.gmu.edu/profiles/lluo4",
@@ -1617,6 +1617,24 @@
             "checked": "2026-12-18",
             "status": "checked",
             "note": "Read 2026-12-18: seven GCI catalyst projects; four stories added for projects with roster faculty."
+        },
+        {
+            "url": "https://lishanyang.github.io/CV_LishanYang.pdf",
+            "checked": "2026-12-24",
+            "status": "checked",
+            "note": "2026-12-24: Watch: renumbered publication list; IPDPS story added, TPDS article held."
+        },
+        {
+            "url": "https://kentonmurray.com/cv.html",
+            "checked": "2026-12-24",
+            "status": "unavailable",
+            "note": "2026-12-24: Bot-check page on watch and WebFetch."
+        },
+        {
+            "url": "https://people.cs.gmu.edu/~gjstein/news/",
+            "checked": "2026-12-24",
+            "status": "checked",
+            "note": "2026-12-24: Follow-up to web search: IROS 2026 acceptance added as a story."
         }
     ],
     "facultyWithoutSources": [
@@ -2412,6 +2430,21 @@
         "Fang-Yi Yu": "2026-12-21",
         "Fei Li": "2026-12-21",
         "Foteini Baldimtsi": "2026-12-21",
-        "Ghada Abdelmoumin": "2026-12-21"
+        "Ghada Abdelmoumin": "2026-12-21",
+        "Giuseppe Ateniese": "2026-12-24",
+        "Gregory Stein": "2026-12-24",
+        "Gurdip Singh": "2026-12-24",
+        "Hakan Aydin": "2026-12-24",
+        "Hamza Mughal": "2026-12-24",
+        "Harry Wechsler": "2026-12-24",
+        "Hassan Gomaa": "2026-12-24",
+        "Heidi Reichert": "2026-12-24",
+        "Henry Hamburger": "2026-12-24",
+        "Ivan Avramovic": "2026-12-24",
+        "Jan Allbeck": "2026-12-24",
+        "Jana Košecká": "2026-12-24",
+        "Jessica Lin": "2026-12-24",
+        "Jinwei Ye": "2026-12-24",
+        "John Otten": "2026-12-24"
     }
 }

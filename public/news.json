@@ -1,5 +1,65 @@
 [
     {
+        "id": "yao-mathvc-chi-2027",
+        "title": "MathVC simulated-peer study accepted at CHI 2027",
+        "summary": "Wenhan Lyu, Murong Yue, Jennifer Suh, Yixuan Zhang, and Ziyu Yao study how LLM-simulated peers can support collaborative math problem solving for middle school students. The group announces the paper's acceptance to ACM CHI 2027.",
+        "date": "2026-12",
+        "category": "paper",
+        "people": [
+            "Ziyu Yao",
+            "Murong Yue"
+        ],
+        "tags": [
+            "CHI",
+            "Human-AI interaction",
+            "Education"
+        ],
+        "sourceName": "Ziyu Yao’s homepage",
+        "sourceUrl": "https://ziyuyao.org",
+        "relatedLinks": [
+            {
+                "label": "MathVC project",
+                "url": "https://ziyu-yao-nlp-lab.github.io/MathVC-NSF.github.io/"
+            },
+            {
+                "label": "arXiv preprint",
+                "url": "https://arxiv.org/abs/2404.06711"
+            }
+        ],
+        "lastModified": "2026-12-24",
+        "lastVerified": "2026-12-24"
+    },
+    {
+        "id": "stein-object-search-iros-2026",
+        "title": "LLM-informed object search paper accepted at IROS 2026",
+        "summary": "Abhishek Paudel, Abhish Khanal, Raihan Islam Arnob, Shahriar Hossain, and Gregory Stein combine LLM estimates with model-based planning to help robots search partially known environments. The paper was accepted to IEEE/RSJ IROS 2026.",
+        "date": "2026-09",
+        "category": "paper",
+        "people": [
+            "Gregory Stein",
+            "Abhishek Paudel",
+            "Abhish Khanal",
+            "Raihan Islam Arnob",
+            "Shahriar Hossain"
+        ],
+        "tags": [
+            "IROS",
+            "Robotics",
+            "LLM",
+            "Planning"
+        ],
+        "sourceName": "Gregory Stein’s lab news",
+        "sourceUrl": "https://people.cs.gmu.edu/~gjstein/news/",
+        "relatedLinks": [
+            {
+                "label": "arXiv preprint",
+                "url": "https://arxiv.org/abs/2603.23800"
+            }
+        ],
+        "lastModified": "2026-12-24",
+        "lastVerified": "2026-12-24"
+    },
+    {
         "id": "lu-chi-2027-deer-lab",
         "title": "Two DEER Lab papers accepted at CHI 2027",
         "summary": "Zhicong Lu announced acceptance of a study of what early adopters expect from domestic volumetric AI companions, led by Shiwei Hong with Sanchari Das as a co-author, and a paper on designing experiences of near-death.",
