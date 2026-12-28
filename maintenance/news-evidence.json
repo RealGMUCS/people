@@ -8,8 +8,8 @@
                 "Shima Mohebbi"
             ],
             "sourceUrl": "https://mohebbilab.cec.gmu.edu",
-            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi. 2026-12-14: retried (web search); still unconfirmed (no INFORMS PSOR slate naming her; INFORMS 2027 slate and board pages do not list her).",
-            "lastTried": "2026-12-14"
+            "reason": "Lab homepage item (seen 2026-11-12) gives no date and no link; hold until a dated INFORMS source is found. 2026-11-20: web search again found no PSOR slate or DAS cluster roster naming her; still undated. 2026-11-27: search again found no PSOR slate naming her. 2026-11-30: INFORMS PSOR home/officers pages fetched; no mention of her. 2026-12-04: retried (web search); a search found only a student's LinkedIn post (not an INFORMS source) naming a PSOR communications role; no PSOR slate naming Mohebbi. 2026-12-14: retried (web search); still unconfirmed (no INFORMS PSOR slate naming her; INFORMS 2027 slate and board pages do not list her). 2026-12-21: retried (web search); still unconfirmed (no INFORMS PSOR slate or 2027 results naming her).",
+            "lastTried": "2026-12-21"
         },
         {
             "title": "NSF funds Kai Zeng’s secure ISAC work (resource grid obfuscation)",
@@ -17,8 +17,8 @@
                 "Kai Zeng"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/grants",
-            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-11-30: NSF Award API search by PI at George Mason since 2026-06-01 again found nothing; the entry is exactly $25,000 (not over the news threshold). 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry. 2026-12-14: retried (web search; NSF Award API by PI name and institution); still unconfirmed (no NSF record; no source naming the project).",
-            "lastTried": "2026-12-14"
+            "reason": "CEC grants list (posted 2026-06-29) shows NSF funding for “Secure ISAC in NextG through Resource Grid Obfuscation”, $25,000 anticipated. No matching record in the NSF Award API (keyword search, 2026-11-13); likely a supplement or subaward. Hold until the NSF record or an announcement confirms what it is. 2026-11-20: NSF Award API keyword searches (resource grid, ISAC, obfuscation, Zeng at George Mason) again returned nothing relevant. 2026-11-30: NSF Award API search by PI at George Mason since 2026-06-01 again found nothing; the entry is exactly $25,000 (not over the news threshold). 2026-12-04: retried (web search); no NSF record or announcement found beyond the CEC grants list entry. 2026-12-14: retried (web search; NSF Award API by PI name and institution); still unconfirmed (no NSF record; no source naming the project). 2026-12-21: retried (web search); still unconfirmed (no NSF record or announcement naming the project).",
+            "lastTried": "2026-12-21"
         },
         {
             "title": "Gheorghe Tecuci: Volgenau School of Engineering Outstanding Research Faculty Award (2005)",
@@ -26,8 +26,8 @@
                 "Gheorghe Tecuci"
             ],
             "sourceUrl": "https://cec.gmu.edu/research/awards-and-fellows",
-            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-11-30: page still returns 403. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read. 2026-12-14: retried (web search); still unconfirmed (cec.gmu.edu awards page still 403 and its sitemasonry mirror unreachable; cs.gmu.edu/about/faculty-awards 404).",
-            "lastTried": "2026-12-14"
+            "reason": "A search result snippet attributes the award and year 2005 to the CEC awards-and-fellows page, but the page itself returns 'Access denied' to automated reads (2026-11-20) and the Wayback Machine is blocked. Hold until the page or another primary source can be read, then add an awards.json row (Mason Awards). 2026-11-27: search again attributes it to the CEC awards-and-fellows page (cec.sitemasonry.gmu.edu, not reachable from this environment); cs.gmu.edu/people/faculty/awards-and-honors does not list it. 2026-11-30: page still returns 403. 2026-12-04: retried (web search); the Learning Agents Center news page (lac.gmu.edu/news) returned 503 and the CEC awards page 403; search snippets still attribute the 2005 award to both, but neither could be read. 2026-12-14: retried (web search); still unconfirmed (cec.gmu.edu awards page still 403 and its sitemasonry mirror unreachable; cs.gmu.edu/about/faculty-awards 404). 2026-12-21: retried (web search); still unconfirmed (a search snippet of the CEC awards-and-fellows mirror lists the 2005 award with a garbled description; cec.sitemasonry.gmu.edu does not resolve from this environment).",
+            "lastTried": "2026-12-21"
         },
         {
             "title": "Huzefa Rangwala: Lawrence Cranberry Faculty Fellow (2019-2024), Smithsonian Institution Fellow (2021), Outstanding Researcher Award (2018)",
@@ -44,8 +44,8 @@
                 "Ziwei Zhu"
             ],
             "sourceUrl": "https://zziwei.github.io/",
-            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news). 2026-12-14: retried (web search); still unconfirmed (arXiv 2408.11918 names no venue; no WSDM 2027 accepted-papers list found).",
-            "lastTried": "2026-12-14"
+            "reason": "Homepage (seen 2026-11-27) reports acceptance to WSDM 2027 without stating the track; hold until the WSDM 2027 accepted-papers list confirms a full research-track paper. The companion BigData 2026 paper is marked Short (not news). 2026-12-14: retried (web search); still unconfirmed (arXiv 2408.11918 names no venue; no WSDM 2027 accepted-papers list found). 2026-12-21: retried (web search); still unconfirmed (no WSDM 2027 accepted-papers list found; arXiv 2408.11918v2 names no venue).",
+            "lastTried": "2026-12-21"
         },
         {
             "title": "Lishan Yang: ICSE 2027 paper “Naturally Resilient Code” (with Bohan Zhang, Guanpeng Li)",
@@ -73,15 +73,6 @@
             "sourceUrl": "https://people.cs.gmu.edu/~sqchen/shortbio.html",
             "reason": "His short bio names the awards without years (the official profile says three Outstanding Research Awards); no CV found. Hold until a CV or the department award lists give years. Added 2026-12-11. Search 2026-12-18: Mason profile lists the awards without years; CEC awards-and-fellows page returns 403 and Wayback was unreachable.",
             "lastTried": "2026-12-18"
-        },
-        {
-            "title": "Yue Cheng (former): IEEE CS TCHPC Early Career Researchers Award for Excellence in HPC (2022) and Meta Research Award (2022)",
-            "people": [
-                "Yue Cheng"
-            ],
-            "sourceUrl": "https://tddg.github.io/",
-            "reason": "2026-12-14: Self-reported on his UVA homepage (both dated Sep 2022). The roster has him leaving GMU in 2022; hold until a source shows the awards were received while at Mason (month of the move, or the award body's announcement). The Amazon Research Award is dated Oct 2020 in his news list but 2021 in his bio; hold for the same reason. Samsung GRO 2023 is at UVA and not eligible.",
-            "lastTried": "2026-12-14"
         },
         {
             "title": "Wing Lam: George Mason University Outstanding Research Rising Star Award (2024)",
@@ -136,6 +127,24 @@
             "sourceUrl": "https://siminchen.site/uploads/MyCV.pdf",
             "reason": "New CV line (2026-12-18) with no date or amount, and unclear whether it was awarded at Columbia or Mason. Held until dated.",
             "lastTried": "2026-12-18"
+        },
+        {
+            "title": "Lishan Yang: ICSE 2027 paper \"Naturally Resilient Code: Zero-Overhead Source-Level Choices for Reducing Silent Data Corruption\"",
+            "people": [
+                "Lishan Yang"
+            ],
+            "sourceUrl": "https://lishanyang.github.io",
+            "reason": "Homepage and CV (seen 2026-12-21) list it as ICSE 2027 with a 5.0% acceptance rate; the ICSE 2027 research-track page on conf.researchr.org does not list it and no accepted-papers list or arXiv entry confirms the track. Hold until the accepted list confirms a research-track paper.",
+            "lastTried": "2026-12-21"
+        },
+        {
+            "title": "Lishan Yang: AMD University Program AI & HPC Cluster Award (2027), sole PI, 500 normalized node hours",
+            "people": [
+                "Lishan Yang"
+            ],
+            "sourceUrl": "https://lishanyang.github.io",
+            "reason": "Homepage and CV (seen 2026-12-21) give only the year 2027 and an in-kind compute allocation with no announcement; hold for a dated AMD or Mason source.",
+            "lastTried": "2026-12-21"
         }
     ],
     "discrepancies": [
@@ -226,6 +235,26 @@
                 "Antonios Anastasopoulos"
             ],
             "reason": "EMNLP 2026 Outstanding Paper is on the official awards page, but the ACL 2026 SAC Highlight for VIGNETTE is listed only on author pages; it was added to awards.json for Zhu only (CV and homepage). 2026-12-18."
+        },
+        {
+            "people": [
+                "Yue Cheng"
+            ],
+            "reason": "IEEE CS TCHPC Early Career Researchers Award was announced 2022-09-28 with his University of Virginia affiliation (https://tc.computer.org/tchpc/?p=192); his CV gives GMU 2017 to August 2022, so the awards were conferred after the move and are not Mason honors. The Meta Research Award is likewise a UVA item (https://engineering.virginia.edu/blogs/yue-cheng-notches-ieee-and-meta-research-awards). 2026-12-21."
+        },
+        {
+            "people": [
+                "Xuesu Xiao",
+                "Tong Xu",
+                "Alexandyr Card"
+            ],
+            "reason": "CV (2026-12-21) lists Tong Xu (PhD) and Alexandyr Card (MS, thesis VISNAV) as defending in Fall 2026; no date and no conferral, so no graduation story. Hold for a dated source."
+        },
+        {
+            "people": [
+                "Zhicong Lu"
+            ],
+            "reason": "Homepage also lists an IMWUT 2026 paper (end-of-life data breakdowns) and an ASSETS 2026 paper without an announcement date; not added. 2026-12-21."
         }
     ],
     "historicalCoverage": "Coverage is uneven because some faculty maintain deep news archives and others publish little news or have inaccessible/dead pages. Empty searches are not evidence that a person has no achievements.",
