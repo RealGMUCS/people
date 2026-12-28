@@ -62,11 +62,11 @@ Monday audit; Sunday's `news` run continues after it (see the `news` section).
 
 | Key | Routine id | Model | Cron (UTC) | ET | Section |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| `audit` | `trig_01UpDXZQtP4zEejMb1y1LJkB` | Opus 5.5 | `30 10 * * 1` | Mon 6:30 AM | [Auditor](#auditor-audit) |
-| `discover` | `trig_01Xy8pVn2cAJBesVKNwc7dy9` | Sonnet 5.5 | `0 5 * * 0` | Sun 1 AM | [Discover new people](#discover-new-people-discover) |
-| `check` | `trig_013zYmGzofKWFyiRDtqPEmzb` | Sonnet 5.5 | `0 8 * * 0` | Sun 4 AM | [Check roster info](#check-roster-info-check) |
-| `portraits` | `trig_01CTVLVcucbsvw6BXgJVmD8i` | Sonnet 5.5 | `0 14 * * 0` | Sun 10 AM | [Portraits](#portraits-portraits) |
-| `news` | `trig_018FaffrhjVztsyDLXdWU6mR` | Sonnet 5.5 | `0 2 * * 1,5` | Sun, Thu 10 PM | [Faculty news and honors](#faculty-news-and-honors-news) |
+| `audit` | `trig_01UpDXZQtP4zEejMb1y1LJkB` | Opus 5.6 | `30 10 * * 1` | Mon 6:30 AM | [Auditor](#auditor-audit) |
+| `discover` | `trig_01Xy8pVn2cAJBesVKNwc7dy9` | Sonnet 5.6 | `0 5 * * 0` | Sun 1 AM | [Discover new people](#discover-new-people-discover) |
+| `check` | `trig_013zYmGzofKWFyiRDtqPEmzb` | Sonnet 5.6 | `0 8 * * 0` | Sun 4 AM | [Check roster info](#check-roster-info-check) |
+| `portraits` | `trig_01CTVLVcucbsvw6BXgJVmD8i` | Sonnet 5.6 | `0 14 * * 0` | Sun 10 AM | [Portraits](#portraits-portraits) |
+| `news` | `trig_018FaffrhjVztsyDLXdWU6mR` | Sonnet 5.6 | `0 2 * * 1,5` | Sun, Thu 10 PM | [Faculty news and honors](#faculty-news-and-honors-news) |
 
 The former weekly `honors` routine (`trig_01SQXJsBb2M9kdM6GvHGPsTK`, Sun 11:00 UTC) is disabled
 since 2026-11-05; `news` does its work. Routines can only be deleted in the web UI.

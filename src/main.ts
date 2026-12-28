@@ -190,7 +190,7 @@ async function init() {
         render();
     });
 
-    const commitStr = typeof __BUILD_COMMIT__ !== 'undefined' ? __BUILD_COMMIT__ : 'dev';
+    const commitStr = document.querySelector('meta[name="gmu-build"]')?.getAttribute('content') || 'dev';
     console.info(`%cGMU CS Directory ${commitStr}`, 'color:#006633;font-weight:bold;font-size:16px');
     console.info('The roster is open source: https://github.com/RealGMUCS/people');
     console.info('Try typing “help” or “query plan” into search.');

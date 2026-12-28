@@ -238,7 +238,7 @@ function renderFacultyProfile(f: FacultyEntry) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${escapeHtml(description)}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="${canonicalUrl}">
@@ -431,7 +431,7 @@ function renderStudentProfile(s: StudentEntry, facultyBySlug: Map<string, Facult
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${escapeHtml(description)}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="${canonicalUrl}">
@@ -663,11 +663,29 @@ async function main() {
   ]);
 
   if (!development) {
-    const sitemapUrls = [
-      ...facultyList.map(f => `  <url>\n    <loc>${siteUrl}/people/${f.slug}.html</loc>\n    <lastmod>${f.lastModified || '2026-09-15'}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`),
-      ...studentList.map(s => `  <url>\n    <loc>${siteUrl}/people/${s.slug}.html</loc>\n    <lastmod>${s.lastModified || '2026-09-15'}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`),
-    ];
-    const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${siteUrl}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>${siteUrl}/students.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>${siteUrl}/news.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>${siteUrl}/submit.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>\n${sitemapUrls.join('\n')}\n</urlset>\n`;
+    const currentFaculty = facultyList.filter(f => !f.former);
+    const facultyFallback = `<div class="prerendered-directory"><p>George Mason University Computer Science directory of ${currentFaculty.length} current faculty and staff (${facultyList.length} total including emeritus and former members).</p><ul>${currentFaculty.slice(0, 60).map(f => `<li><strong>${escapeHtml(`${f.firstName} ${f.lastName}`.trim())}</strong>${f.rank || f.category ? ` — ${escapeHtml(f.rank || f.category)}` : ''}${f.interests.length ? ` (${escapeHtml(f.interests.slice(0, 3).join(', '))})` : ''}</li>`).join('')}</ul></div>`;
+    const indexPath = resolve(output, 'index.html');
+    const builtIndex = await readFile(indexPath, 'utf8');
+    await writeFile(
+      indexPath,
+      builtIndex.replace('<section id="faculty-results" class="roster"></section>', `<section id="faculty-results" class="roster">${facultyFallback}</section>`),
+      'utf8',
+    );
+
+    const phdCount = studentList.filter(s => /phd/i.test(s.degree)).length;
+    const msCount = studentList.filter(s => /\bms\b|master/i.test(s.degree)).length;
+    const studentFallback = `<div class="prerendered-directory"><p>George Mason University Computer Science directory of ${studentList.length} graduate students and alumni (${phdCount} PhD, ${msCount} MS), including advisors, dissertations, research topics, and career placements.</p><ul>${studentList.slice(0, 40).map(s => `<li><strong>${escapeHtml(`${s.firstName} ${s.lastName}`.trim())}</strong>${s.degree ? ` (${escapeHtml(s.degree)})` : ''}${s.currentJob ? ` — ${escapeHtml(s.currentJob)}` : s.advisor ? ` — Advisor: ${escapeHtml(s.advisor)}` : ''}</li>`).join('')}</ul></div>`;
+    const studentsPath = resolve(output, 'students.html');
+    const builtStudents = await readFile(studentsPath, 'utf8');
+    await writeFile(
+      studentsPath,
+      builtStudents.replace('<section id="faculty-results" class="roster"></section>', `<section id="faculty-results" class="roster">${studentFallback}</section>`),
+      'utf8',
+    );
+
+    const today = new Date().toISOString().slice(0, 10);
+    const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${siteUrl}/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>${siteUrl}/students.html</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>${siteUrl}/news.html</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n</urlset>\n`;
     await writeFile(resolve(output, 'sitemap.xml'), sitemap, 'utf8');
   }
 
