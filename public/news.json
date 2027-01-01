@@ -30,6 +30,59 @@
         "lastVerified": "2026-12-24"
     },
     {
+        "id": "chen-han-ismar-vr-harassment-2026",
+        "title": "Study of harassment in virtual reality published at ISMAR 2026",
+        "summary": "Jin Zhou, Bo Han, Songqing Chen, and collaborators examine the emotional impact of gendered embodiment when harassment happens in VR. The paper appears at IEEE ISMAR 2026.",
+        "date": "2026-10",
+        "category": "paper",
+        "people": [
+            "Songqing Chen",
+            "Bo Han",
+            "Jin Zhou"
+        ],
+        "tags": [
+            "ISMAR",
+            "Virtual reality",
+            "Online safety"
+        ],
+        "sourceName": "Songqing Chen’s homepage",
+        "sourceUrl": "https://people.cs.gmu.edu/~sqchen",
+        "relatedLinks": [
+            {
+                "label": "Paper",
+                "url": "https://doi.org/10.1109/ismar70079.2026.00086"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
+        "id": "xiao-heai-iros-best-paper-2026",
+        "title": "Xuesu Xiao’s work wins best paper at an IROS 2026 embodied AI workshop",
+        "summary": "Xuesu Xiao’s CV reports a Best Paper Award at the 2nd Workshop on Human-aware Embodied AI, held at IROS 2026.",
+        "date": "2026-09",
+        "category": "paper-award",
+        "people": [
+            "Xuesu Xiao"
+        ],
+        "tags": [
+            "IROS",
+            "Best paper",
+            "Embodied AI",
+            "Robotics"
+        ],
+        "sourceName": "Xuesu Xiao’s CV",
+        "sourceUrl": "https://people.cs.gmu.edu/~xiao/xuesu_website_files/CV_Xiao.pdf",
+        "relatedLinks": [
+            {
+                "label": "Workshop",
+                "url": "https://heai-iros26-workshop.github.io/"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
         "id": "stein-object-search-iros-2026",
         "title": "LLM-informed object search paper accepted at IROS 2026",
         "summary": "Abhishek Paudel, Abhish Khanal, Raihan Islam Arnob, Shahriar Hossain, and Gregory Stein combine LLM estimates with model-based planning to help robots search partially known environments. The paper was accepted to IEEE/RSJ IROS 2026.",
@@ -135,6 +188,173 @@
         ],
         "lastModified": "2026-12-21",
         "lastVerified": "2026-12-21"
+    },
+    {
+        "id": "card-lowi-icra-presentation-2026",
+        "title": "Alexandyr Card wins best student presentation at an ICRA 2026 workshop",
+        "summary": "Alexandyr Card received the Best Student Presentation Award at the Workshop on Long-term Deployments in the Wild at ICRA 2026.",
+        "date": "2026-06",
+        "category": "student-achievement",
+        "people": [
+            "Alexandyr Card"
+        ],
+        "students": [
+            "Alexandyr Card"
+        ],
+        "tags": [
+            "ICRA",
+            "Presentation award",
+            "Robotics"
+        ],
+        "sourceName": "Xuesu Xiao’s CV",
+        "sourceUrl": "https://people.cs.gmu.edu/~xiao/xuesu_website_files/CV_Xiao.pdf",
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
+        "id": "chen-han-chi-immersive-analytics-2026",
+        "title": "Immersive scientific data analytics study published at CHI 2026",
+        "summary": "Fahim Arsad Nafis, Songqing Chen, Bo Han, and collaborators study collaborative immersive visualization of high-dimensional scientific data through the views of domain experts. The paper appears at ACM CHI 2026.",
+        "date": "2026-04",
+        "category": "paper",
+        "people": [
+            "Songqing Chen",
+            "Bo Han",
+            "Fahim Arsad Nafis"
+        ],
+        "tags": [
+            "CHI",
+            "Immersive analytics",
+            "Visualization"
+        ],
+        "sourceName": "Songqing Chen’s homepage",
+        "sourceUrl": "https://people.cs.gmu.edu/~sqchen",
+        "relatedLinks": [
+            {
+                "label": "Paper",
+                "url": "https://doi.org/10.1145/3772318.3791203"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
+        "id": "zhou-chen-triton-sanitizer-asplos-2026",
+        "title": "Triton-Sanitizer memory checker for GPU code published at ASPLOS 2026",
+        "summary": "Hao Wu, Songqing Chen, Keren Zhou, and collaborators present a device-independent memory sanitizer for the Triton GPU programming language. The paper appears at ASPLOS 2026.",
+        "date": "2026-03",
+        "category": "paper",
+        "people": [
+            "Keren Zhou",
+            "Songqing Chen",
+            "Hao Wu"
+        ],
+        "tags": [
+            "ASPLOS",
+            "GPU",
+            "Triton",
+            "Memory safety"
+        ],
+        "sourceName": "Songqing Chen’s homepage",
+        "sourceUrl": "https://people.cs.gmu.edu/~sqchen",
+        "relatedLinks": [
+            {
+                "label": "Paper",
+                "url": "https://doi.org/10.1145/3779212.3790241"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
+        "id": "xiao-acme-social-navigation-ijrr-2026",
+        "title": "ACME social-navigation dataset accepted to IJRR",
+        "summary": "Xuesu Xiao, lab members, and an international group of collaborators built a dataset of robot social navigation across cultures and robot types. It was accepted by The International Journal of Robotics Research.",
+        "date": "2026",
+        "category": "paper",
+        "people": [
+            "Xuesu Xiao",
+            "Duc M. Nguyen",
+            "Amirreza Payandeh"
+        ],
+        "tags": [
+            "IJRR",
+            "Social navigation",
+            "Robotics",
+            "Dataset"
+        ],
+        "sourceName": "Xuesu Xiao’s homepage",
+        "sourceUrl": "https://people.cs.gmu.edu/~xiao/",
+        "relatedLinks": [
+            {
+                "label": "ACME project",
+                "url": "https://raoshashank.github.io/acme-socnav-dataset/"
+            },
+            {
+                "label": "Dataset",
+                "url": "https://huggingface.co/datasets/acmesocnavdataset/ACME-dataset"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
+        "id": "notebookos-asplos-2026",
+        "title": "NotebookOS GPU notebook platform published at ASPLOS 2026",
+        "summary": "Benjamin Carver, Jingyuan Zhang, Yue Cheng, and collaborators built a replicated notebook platform that allocates GPUs on demand for interactive model training. The paper appears at ASPLOS 2026.",
+        "date": "2025-12",
+        "category": "paper",
+        "people": [
+            "Yue Cheng",
+            "Benjamin Carver",
+            "Jingyuan Zhang",
+            "Haoliang Wang"
+        ],
+        "tags": [
+            "ASPLOS",
+            "Notebooks",
+            "GPU"
+        ],
+        "sourceName": "Yue Cheng’s homepage",
+        "sourceUrl": "https://tddg.github.io",
+        "relatedLinks": [
+            {
+                "label": "Paper",
+                "url": "https://doi.org/10.1145/3760250.3762230"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
+    },
+    {
+        "id": "chen-cheng-ipfs-imc-2025",
+        "title": "IPFS performance trade-off study published at IMC 2025",
+        "summary": "Ruizhe Shi, Songqing Chen, Bo Han, Yue Cheng, and collaborators measure the trade-offs between decentralization and performance in the IPFS peer-to-peer file system. The paper appears at ACM IMC 2025.",
+        "date": "2025-10",
+        "category": "paper",
+        "people": [
+            "Songqing Chen",
+            "Bo Han",
+            "Yue Cheng",
+            "Ruizhe Shi",
+            "Ruizhi Cheng",
+            "Yuqi Fu"
+        ],
+        "tags": [
+            "IMC",
+            "IPFS",
+            "Measurement"
+        ],
+        "sourceName": "Yue Cheng’s homepage",
+        "sourceUrl": "https://tddg.github.io",
+        "relatedLinks": [
+            {
+                "label": "Paper",
+                "url": "https://doi.org/10.1145/3730567.3764453"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
     },
     {
         "id": "wijesekera-datalytica-digital-twin-2025",
@@ -528,6 +748,32 @@
         ],
         "lastModified": "2026-12-19",
         "lastVerified": "2026-12-19"
+    },
+    {
+        "id": "carver-phd-defense-2025",
+        "title": "Benjamin Carver defends dissertation on serverless computing",
+        "summary": "Benjamin Carver successfully defended a Ph.D. dissertation advised by Yue Cheng. The lab announced that Carver would join Meta as a research scientist.",
+        "date": "2025-07",
+        "category": "graduation",
+        "people": [
+            "Yue Cheng",
+            "Benjamin Carver"
+        ],
+        "tags": [
+            "PhD",
+            "Serverless computing",
+            "Meta"
+        ],
+        "sourceName": "Yue Cheng’s homepage",
+        "sourceUrl": "https://tddg.github.io",
+        "relatedLinks": [
+            {
+                "label": "Benjamin Carver",
+                "url": "https://scusemua.github.io/"
+            }
+        ],
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
     },
     {
         "id": "shehu-virginia-ai-task-force-2024",
@@ -2492,7 +2738,7 @@
     {
         "id": "zeng-mobisys-2026",
         "title": "Neural network diversification published at MobiSys 2026",
-        "summary": "Ying Meng’s MobiSys 2026 paper turns a single model into trillions of orthogonal variants to defeat attacks.",
+        "summary": "Ying Meng’s and Qiang Zeng’s MobiSys 2026 paper turns a single model into many variants so that one adversarial audio attack does not work on all of them.",
         "date": "2026",
         "category": "paper",
         "people": [
@@ -2507,12 +2753,20 @@
         "sourceUrl": "https://people.cs.gmu.edu/~zeng/",
         "relatedLinks": [
             {
+                "label": "George Mason article",
+                "url": "https://cs.gmu.edu/news/2026-10/one-ai-model-trillions-variants-breaking-mass-attacks-voice-assistants"
+            },
+            {
+                "label": "DivNet project",
+                "url": "https://divnet-gmu.github.io/"
+            },
+            {
                 "label": "Qiang Zeng’s students",
                 "url": "https://people.cs.gmu.edu/~zeng/students.html"
             }
         ],
-        "lastModified": "2026-12-19",
-        "lastVerified": "2026-12-19"
+        "lastModified": "2026-12-31",
+        "lastVerified": "2026-12-31"
     },
     {
         "id": "robotixx-iros-corl-2026",
